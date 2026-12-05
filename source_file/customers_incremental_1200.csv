@@ -1,0 +1,1201 @@
+﻿CustomerID,CustomerName,Email,Phone,City,State,CustomerSegment,CustomerStatus,SignupDateTime,LastUpdatedDateTime
+CUST01001,Kavya Banerjee,customer1001.kavya.banerjee@example.com,+916874434314,Lucknow,Uttar Pradesh,Corporate,Active,2024-07-21 11:25:45,2026-11-16 13:43:58
+CUST01002,Kavya Banerjee,customer1002.kavya.banerjee@sample.org,+916233359314,Delhi,Delhi,Small Business,Active,2024-01-04 04:44:01,2026-11-22 09:02:19
+CUST01003,Saanvi Mukherjee,customer1003.saanvi.mukherjee@demo.net,+919096829271,Delhi,Delhi,Corporate,Active,2025-06-02 01:56:56,2026-11-06 01:17:24
+CUST01004,Diya Nair,customer1004.diya.nair@example.com,+917781036256,Jaipur,Rajasthan,Corporate,Active,2026-07-21 08:29:24,2026-11-22 11:29:48
+CUST01005,Sai Mukherjee,customer1005.sai.mukherjee@sample.org,+918509165597,Chennai,Tamil Nadu,Retail,Active,2024-05-12 09:53:11,2026-11-19 07:26:42
+CUST01006,Diya Patel,customer1006.diya.patel@demo.net,+918267094034,Bengaluru,Karnataka,Retail,Active,2025-03-17 00:54:11,2026-11-17 22:25:12
+CUST01007,Vivaan Mehta,customer1007.vivaan.mehta@example.com,+918548660820,Ahmedabad,Gujarat,Enterprise,Active,2024-04-10 18:24:47,2026-11-03 05:16:59
+CUST01008,Diya Roy,customer1008.diya.roy@sample.org,+917470183285,Delhi,Delhi,Retail,Prospect,2023-12-12 10:01:38,2026-11-13 02:48:18
+CUST01009,Ishaan Kapoor,customer1009.ishaan.kapoor@demo.net,+918388106808,Delhi,Delhi,Enterprise,Active,2023-03-27 14:57:20,2026-11-27 11:37:01
+CUST01010,Krishna Nair,customer1010.krishna.nair@example.com,+917608978340,Chennai,Tamil Nadu,Retail,Active,2023-11-08 02:04:41,2026-11-07 14:15:14
+CUST01011,Myra Gupta,customer1011.myra.gupta@sample.org,+917193273746,Ahmedabad,Gujarat,Corporate,Active,2026-02-05 19:41:51,2026-11-29 07:50:22
+CUST01012,Ayaan Jain,customer1012.ayaan.jain@demo.net,+917129923692,Lucknow,Uttar Pradesh,Retail,Active,2025-05-20 18:13:35,2026-11-12 21:07:04
+CUST01013,Krishna Mehta,customer1013.krishna.mehta@example.com,+918077634608,Pune,Maharashtra,Enterprise,Active,2025-05-02 19:01:55,2026-11-29 09:18:24
+CUST01014,Ayaan Banerjee,customer1014.ayaan.banerjee@sample.org,+918799865492,Bhubaneswar,Odisha,Retail,Prospect,2024-01-27 07:58:29,2026-11-04 23:12:43
+CUST01015,Myra Mehta,customer1015.myra.mehta@demo.net,+919724541144,Bhubaneswar,Odisha,Corporate,Active,2024-12-14 18:04:55,2026-11-25 03:23:53
+CUST01016,Ishaan Das,customer1016.ishaan.das@example.com,+918316743228,Bhubaneswar,Odisha,Small Business,Active,2023-06-26 14:30:07,2026-12-03 17:08:42
+CUST01017,Ananya Roy,customer1017.ananya.roy@sample.org,+918464275836,Pune,Maharashtra,Enterprise,Active,2024-03-15 05:55:42,2026-11-27 10:06:09
+CUST01018,Kavya Kapoor,customer1018.kavya.kapoor@demo.net,+919869975725,Chennai,Tamil Nadu,Small Business,Prospect,2024-12-09 04:18:32,2026-11-24 04:42:55
+CUST01019,Aarav Nair,customer1019.aarav.nair@example.com,+917183972966,Mumbai,Maharashtra,Enterprise,Active,2023-07-07 16:27:32,2026-11-29 07:32:37
+CUST01020,Ira Mehta,customer1020.ira.mehta@sample.org,+919354303389,Bhubaneswar,Odisha,Small Business,Prospect,2024-07-31 07:15:15,2026-11-20 22:50:33
+CUST01021,Aarav Dutta,customer1021.aarav.dutta@demo.net,+918268170245,Kochi,Kerala,Retail,Active,2023-11-10 08:04:30,2026-11-25 11:48:15
+CUST01022,Vivaan Verma,customer1022.vivaan.verma@example.com,+917011914582,Lucknow,Uttar Pradesh,Small Business,Inactive,2024-04-07 15:58:11,2026-11-23 17:54:19
+CUST01023,Priya Das,customer1023.priya.das@sample.org,+919629016652,Chennai,Tamil Nadu,Small Business,Active,2025-04-26 17:54:24,2026-11-23 09:05:43
+CUST01024,Krishna Das,customer1024.krishna.das@demo.net,+918668908781,Pune,Maharashtra,Corporate,Active,2024-05-29 09:36:24,2026-11-16 13:16:43
+CUST01025,Diya Banerjee,customer1025.diya.banerjee@example.com,+919355925029,Bhubaneswar,Odisha,Retail,Inactive,2024-11-17 13:11:28,2026-11-24 19:45:30
+CUST01026,Arjun Roy,customer1026.arjun.roy@sample.org,+916460303949,Kolkata,West Bengal,Corporate,Active,2025-02-12 05:19:09,2026-11-08 15:15:33
+CUST01027,Reyansh Iyer,customer1027.reyansh.iyer@demo.net,+918268946725,Pune,Maharashtra,Retail,Active,2023-02-21 17:39:43,2026-11-09 21:23:36
+CUST01028,Riya Banerjee,customer1028.riya.banerjee@example.com,+918653842496,Bhubaneswar,Odisha,Retail,Active,2024-09-18 14:34:20,2026-11-25 23:45:08
+CUST01029,Krishna Khan,customer1029.krishna.khan@sample.org,+916441530344,Bhubaneswar,Odisha,Corporate,Active,2026-10-06 18:48:30,2026-11-12 18:02:50
+CUST01030,Ishaan Sen,customer1030.ishaan.sen@demo.net,+918688439980,Hyderabad,Telangana,Small Business,Inactive,2025-04-15 01:10:59,2026-11-14 03:27:02
+CUST01031,Ira Chatterjee,customer1031.ira.chatterjee@example.com,+917528211459,Jaipur,Rajasthan,Retail,Active,2025-10-08 11:56:38,2026-12-04 21:25:04
+CUST01032,Ira Reddy,customer1032.ira.reddy@sample.org,+919748635340,Hyderabad,Telangana,Corporate,Active,2026-02-22 13:48:35,2026-11-24 13:31:19
+CUST01033,Krishna Roy,customer1033.krishna.roy@demo.net,+919021750889,Pune,Maharashtra,Corporate,Inactive,2025-11-04 02:31:32,2026-11-22 16:20:24
+CUST01034,Reyansh Banerjee,customer1034.reyansh.banerjee@example.com,+919301607046,Kochi,Kerala,Retail,Prospect,2024-02-12 15:38:11,2026-11-02 01:46:55
+CUST01035,Kavya Iyer,customer1035.kavya.iyer@sample.org,+916637720007,Jaipur,Rajasthan,Enterprise,Inactive,2024-05-19 00:01:05,2026-11-21 12:55:17
+CUST01036,Reyansh Khan,customer1036.reyansh.khan@demo.net,+917367367804,Lucknow,Uttar Pradesh,Enterprise,Inactive,2026-05-05 08:10:01,2026-12-03 22:28:46
+CUST01037,Riya Jain,customer1037.riya.jain@example.com,+916968958612,Delhi,Delhi,Enterprise,Prospect,2026-08-02 04:23:43,2026-11-04 08:55:21
+CUST01038,Vihaan Dutta,customer1038.vihaan.dutta@sample.org,+918616125497,Bhubaneswar,Odisha,Corporate,Active,2024-03-08 10:37:36,2026-11-30 15:33:03
+CUST01039,Aarohi Roy,customer1039.aarohi.roy@demo.net,+916782594181,Chennai,Tamil Nadu,Retail,Active,2023-05-12 14:06:11,2026-11-12 02:17:53
+CUST01040,Priya Chatterjee,customer1040.priya.chatterjee@example.com,+917918728317,Kolkata,West Bengal,Small Business,Active,2025-07-12 02:56:12,2026-11-19 09:13:48
+CUST01041,Diya Patel,customer1041.diya.patel@sample.org,+916751607374,Kochi,Kerala,Small Business,Prospect,2024-12-21 01:44:17,2026-11-19 05:48:41
+CUST01042,Vivaan Chatterjee,customer1042.vivaan.chatterjee@demo.net,+916923840862,Bengaluru,Karnataka,Enterprise,Active,2026-08-05 13:14:32,2026-11-03 18:16:50
+CUST01043,Vivaan Reddy,customer1043.vivaan.reddy@example.com,+916486993925,Hyderabad,Telangana,Enterprise,Active,2023-06-24 21:12:28,2026-11-13 22:04:46
+CUST01044,Vihaan Rao,customer1044.vihaan.rao@sample.org,+919194831068,Bengaluru,Karnataka,Small Business,Active,2025-09-30 10:14:37,2026-12-01 20:15:18
+CUST01045,Krishna Das,customer1045.krishna.das@demo.net,+916535433440,Jaipur,Rajasthan,Small Business,Prospect,2025-10-20 16:13:51,2026-11-20 08:18:35
+CUST01046,Saanvi Roy,customer1046.saanvi.roy@example.com,+916774705976,Lucknow,Uttar Pradesh,Enterprise,Prospect,2026-07-16 18:41:53,2026-12-01 02:46:28
+CUST01047,Vivaan Sharma,customer1047.vivaan.sharma@sample.org,+916626595161,Ahmedabad,Gujarat,Enterprise,Active,2026-09-08 08:10:37,2026-11-12 04:06:38
+CUST01048,Aarav Sharma,customer1048.aarav.sharma@demo.net,+918431738710,Ahmedabad,Gujarat,Corporate,Active,2024-10-05 20:45:31,2026-11-18 21:12:01
+CUST01049,Vivaan Roy,customer1049.vivaan.roy@example.com,+919053244242,Jaipur,Rajasthan,Enterprise,Active,2023-06-07 08:39:56,2026-11-03 10:06:06
+CUST01050,Ishaan Roy,customer1050.ishaan.roy@sample.org,+917816978543,Kochi,Kerala,Enterprise,Active,2025-12-03 20:23:33,2026-11-08 02:32:43
+CUST01051,Ira Mehta,customer1051.ira.mehta@demo.net,+917944509055,Delhi,Delhi,Corporate,Active,2026-08-01 00:30:55,2026-11-28 05:13:04
+CUST01052,Vivaan Banerjee,customer1052.vivaan.banerjee@example.com,+919943094762,Delhi,Delhi,Corporate,Prospect,2025-10-21 04:08:25,2026-11-04 03:57:36
+CUST01053,Diya Gupta,customer1053.diya.gupta@sample.org,+919259498666,Mumbai,Maharashtra,Small Business,Prospect,2023-12-26 16:38:54,2026-11-12 23:11:00
+CUST01054,Diya Dutta,customer1054.diya.dutta@demo.net,+916396167044,Bhubaneswar,Odisha,Retail,Active,2026-10-05 23:51:36,2026-11-17 05:36:34
+CUST01055,Aarav Das,customer1055.aarav.das@example.com,+917980333721,Hyderabad,Telangana,Enterprise,Inactive,2024-09-24 04:44:21,2026-11-15 15:46:09
+CUST01056,Krishna Patel,customer1056.krishna.patel@sample.org,+918786279312,Lucknow,Uttar Pradesh,Small Business,Active,2026-08-31 04:21:14,2026-11-17 19:29:21
+CUST01057,Priya Rao,customer1057.priya.rao@demo.net,+919903950151,Kochi,Kerala,Retail,Prospect,2024-10-21 21:40:03,2026-11-11 13:54:36
+CUST01058,Aadhya Reddy,customer1058.aadhya.reddy@example.com,+919862702859,Hyderabad,Telangana,Small Business,Active,2026-03-16 10:29:47,2026-11-17 09:30:51
+CUST01059,Krishna Nair,customer1059.krishna.nair@sample.org,+916054117256,Hyderabad,Telangana,Corporate,Active,2025-11-12 08:25:38,2026-11-03 05:02:04
+CUST01060,Aditya Patel,customer1060.aditya.patel@demo.net,+916233524609,Bengaluru,Karnataka,Retail,Prospect,2024-08-01 16:04:21,2026-11-15 22:40:13
+CUST01061,Saanvi Sen,customer1061.saanvi.sen@example.com,+919052684697,Bhubaneswar,Odisha,Retail,Active,2025-04-26 07:10:00,2026-11-15 14:22:13
+CUST01062,Reyansh Banerjee,customer1062.reyansh.banerjee@sample.org,+917582695838,Bengaluru,Karnataka,Corporate,Active,2023-03-26 16:48:24,2026-11-02 11:48:06
+CUST01063,Ananya Sen,customer1063.ananya.sen@demo.net,+917396639011,Kochi,Kerala,Small Business,Active,2026-08-23 01:47:35,2026-12-05 03:20:34
+CUST01064,Ishaan Patel,customer1064.ishaan.patel@example.com,+918775306391,Delhi,Delhi,Small Business,Active,2023-01-22 02:36:31,2026-11-04 01:07:11
+CUST01065,Reyansh Jain,customer1065.reyansh.jain@sample.org,+918075218346,Ahmedabad,Gujarat,Corporate,Active,2025-04-19 11:14:51,2026-11-07 09:10:13
+CUST01066,Ira Iyer,customer1066.ira.iyer@demo.net,+919567862711,Chennai,Tamil Nadu,Retail,Active,2025-08-12 17:55:14,2026-11-16 15:17:54
+CUST01067,Aarohi Reddy,customer1067.aarohi.reddy@example.com,+918144475685,Kochi,Kerala,Corporate,Inactive,2025-08-24 22:07:56,2026-11-29 07:20:40
+CUST01068,Ananya Banerjee,customer1068.ananya.banerjee@sample.org,+917895305819,Bhubaneswar,Odisha,Small Business,Active,2024-11-02 03:31:44,2026-11-16 15:26:47
+CUST01069,Krishna Mukherjee,customer1069.krishna.mukherjee@demo.net,+919436972518,Bhubaneswar,Odisha,Corporate,Active,2023-02-07 03:21:25,2026-12-05 11:23:35
+CUST01070,Priya Sharma,customer1070.priya.sharma@example.com,+918273989580,Kochi,Kerala,Enterprise,Active,2025-04-06 14:23:41,2026-11-05 17:53:07
+CUST01071,Priya Mukherjee,customer1071.priya.mukherjee@sample.org,+918529328453,Ahmedabad,Gujarat,Retail,Active,2024-06-12 17:16:00,2026-11-06 08:43:23
+CUST01072,Ishaan Chatterjee,customer1072.ishaan.chatterjee@demo.net,+918351171404,Kochi,Kerala,Corporate,Active,2023-01-14 10:04:54,2026-11-30 18:34:33
+CUST01073,Sai Reddy,customer1073.sai.reddy@example.com,+918531413073,Hyderabad,Telangana,Retail,Active,2023-01-16 07:22:35,2026-12-04 12:59:08
+CUST01074,Ira Khan,customer1074.ira.khan@sample.org,+919211404503,Ahmedabad,Gujarat,Small Business,Inactive,2026-01-10 01:33:54,2026-11-03 18:23:16
+CUST01075,Ira Nair,customer1075.ira.nair@demo.net,+916311589978,Jaipur,Rajasthan,Enterprise,Active,2024-12-04 21:50:29,2026-11-08 22:31:36
+CUST01076,Krishna Mehta,customer1076.krishna.mehta@example.com,+917900537159,Bhubaneswar,Odisha,Small Business,Active,2024-11-18 08:13:07,2026-11-16 02:29:40
+CUST01077,Diya Iyer,customer1077.diya.iyer@sample.org,+918348346151,Bengaluru,Karnataka,Small Business,Active,2025-01-21 13:17:28,2026-11-19 08:31:07
+CUST01078,Krishna Singh,customer1078.krishna.singh@demo.net,+918571515062,Kolkata,West Bengal,Small Business,Active,2026-07-21 14:26:27,2026-11-12 01:01:01
+CUST01079,Aarohi Rao,customer1079.aarohi.rao@example.com,+919023110910,Pune,Maharashtra,Retail,Prospect,2023-04-20 17:51:30,2026-11-10 09:24:24
+CUST01080,Saanvi Kapoor,customer1080.saanvi.kapoor@sample.org,+917668493077,Mumbai,Maharashtra,Retail,Prospect,2026-07-30 19:15:28,2026-11-22 05:29:46
+CUST01081,Reyansh Rao,customer1081.reyansh.rao@demo.net,+917141653099,Hyderabad,Telangana,Corporate,Active,2024-01-09 03:28:30,2026-11-21 15:02:52
+CUST01082,Ananya Sen,customer1082.ananya.sen@example.com,+918878473116,Lucknow,Uttar Pradesh,Retail,Active,2026-09-01 10:27:05,2026-11-15 19:13:00
+CUST01083,Ishaan Roy,customer1083.ishaan.roy@sample.org,+918591516896,Pune,Maharashtra,Enterprise,Inactive,2025-05-08 12:28:15,2026-11-28 20:03:56
+CUST01084,Aarav Das,customer1084.aarav.das@demo.net,+917925609717,Lucknow,Uttar Pradesh,Enterprise,Active,2024-07-04 04:49:05,2026-11-25 17:33:55
+CUST01085,Aditya Mukherjee,customer1085.aditya.mukherjee@example.com,+918418493348,Bhubaneswar,Odisha,Retail,Active,2024-12-18 15:54:18,2026-11-06 17:38:11
+CUST01086,Vivaan Jain,customer1086.vivaan.jain@sample.org,+917314662228,Ahmedabad,Gujarat,Corporate,Active,2025-10-03 06:05:22,2026-12-01 07:53:54
+CUST01087,Diya Iyer,customer1087.diya.iyer@demo.net,+918688315796,Hyderabad,Telangana,Enterprise,Inactive,2025-10-31 20:00:33,2026-11-13 05:49:28
+CUST01088,Ayaan Mehta,customer1088.ayaan.mehta@example.com,+918311193156,Chennai,Tamil Nadu,Small Business,Prospect,2023-05-20 01:04:06,2026-11-09 01:11:45
+CUST01089,Ira Reddy,customer1089.ira.reddy@sample.org,+917122955174,Hyderabad,Telangana,Corporate,Active,2026-05-24 20:35:53,2026-11-28 16:41:10
+CUST01090,Kavya Mukherjee,customer1090.kavya.mukherjee@demo.net,+917293198876,Pune,Maharashtra,Retail,Inactive,2026-11-16 11:25:53,2026-11-12 13:47:02
+CUST01091,Arjun Singh,customer1091.arjun.singh@example.com,+916350239912,Ahmedabad,Gujarat,Small Business,Prospect,2025-08-05 05:36:08,2026-11-03 08:32:40
+CUST01092,Aditya Kapoor,customer1092.aditya.kapoor@sample.org,+916032199299,Ahmedabad,Gujarat,Small Business,Active,2024-01-21 13:38:37,2026-11-12 19:40:03
+CUST01093,Diya Chatterjee,customer1093.diya.chatterjee@demo.net,+918650353298,Pune,Maharashtra,Enterprise,Active,2026-02-01 00:08:25,2026-11-08 08:28:41
+CUST01094,Riya Jain,customer1094.riya.jain@example.com,+916567458064,Bhubaneswar,Odisha,Enterprise,Prospect,2024-12-07 02:17:29,2026-11-30 20:52:18
+CUST01095,Vivaan Sen,customer1095.vivaan.sen@sample.org,+918513036048,Pune,Maharashtra,Retail,Active,2024-04-01 10:49:05,2026-11-28 00:02:59
+CUST01096,Aarohi Roy,customer1096.aarohi.roy@demo.net,+916999078868,Bengaluru,Karnataka,Retail,Inactive,2025-02-21 20:22:15,2026-11-03 04:03:57
+CUST01097,Ayaan Verma,customer1097.ayaan.verma@example.com,+919389319847,Bhubaneswar,Odisha,Corporate,Prospect,2025-04-25 03:58:28,2026-11-30 23:41:28
+CUST01098,Diya Patel,customer1098.diya.patel@sample.org,+918911573253,Chennai,Tamil Nadu,Enterprise,Active,2025-10-29 01:10:09,2026-12-01 08:20:33
+CUST01099,Aarav Mehta,customer1099.aarav.mehta@demo.net,+919106102516,Ahmedabad,Gujarat,Retail,Active,2025-05-22 16:26:35,2026-11-04 17:00:04
+CUST01100,Krishna Gupta,customer1100.krishna.gupta@example.com,+918580349571,Kolkata,West Bengal,Retail,Inactive,2023-12-22 19:06:25,2026-11-21 12:29:13
+CUST01101,Arjun Singh,customer1101.arjun.singh@sample.org,+917813908432,Bhubaneswar,Odisha,Retail,Active,2025-10-09 22:23:42,2026-12-03 20:27:56
+CUST01102,Vivaan Jain,customer1102.vivaan.jain@demo.net,+919899651358,Ahmedabad,Gujarat,Small Business,Active,2026-05-07 12:04:45,2026-11-01 17:02:11
+CUST01103,Arjun Reddy,customer1103.arjun.reddy@example.com,+919965704410,Ahmedabad,Gujarat,Enterprise,Active,2023-07-27 12:04:12,2026-11-29 17:12:54
+CUST01104,Aditya Das,customer1104.aditya.das@sample.org,+917826140613,Kochi,Kerala,Small Business,Active,2026-09-10 22:47:54,2026-11-06 09:52:24
+CUST01105,Aadhya Roy,customer1105.aadhya.roy@demo.net,+916676333474,Bengaluru,Karnataka,Corporate,Active,2023-05-04 14:14:39,2026-11-01 11:09:20
+CUST01106,Ira Chatterjee,customer1106.ira.chatterjee@example.com,+917192619283,Delhi,Delhi,Corporate,Inactive,2025-09-30 09:06:14,2026-11-02 22:41:34
+CUST01107,Vivaan Verma,customer1107.vivaan.verma@sample.org,+917836719189,Kochi,Kerala,Corporate,Active,2024-07-27 08:47:59,2026-11-26 10:59:30
+CUST01108,Riya Dutta,customer1108.riya.dutta@demo.net,+916561708797,Chennai,Tamil Nadu,Retail,Inactive,2026-01-08 01:15:29,2026-11-14 18:04:11
+CUST01109,Reyansh Reddy,customer1109.reyansh.reddy@example.com,+918349752913,Pune,Maharashtra,Small Business,Inactive,2024-09-26 22:30:47,2026-11-20 14:40:53
+CUST01110,Ira Rao,customer1110.ira.rao@sample.org,+919179037808,Lucknow,Uttar Pradesh,Corporate,Inactive,2026-05-20 05:22:43,2026-11-11 11:09:23
+CUST01111,Aadhya Reddy,customer1111.aadhya.reddy@demo.net,+918248348960,Mumbai,Maharashtra,Enterprise,Active,2024-12-16 14:04:00,2026-11-18 05:33:47
+CUST01112,Ira Sharma,customer1112.ira.sharma@example.com,+916197597543,Pune,Maharashtra,Small Business,Inactive,2023-10-03 15:06:44,2026-11-10 16:12:39
+CUST01113,Vivaan Nair,customer1113.vivaan.nair@sample.org,+917927298910,Delhi,Delhi,Retail,Active,2023-07-15 14:29:01,2026-11-06 17:26:18
+CUST01114,Aarav Nair,customer1114.aarav.nair@demo.net,+919466577581,Hyderabad,Telangana,Enterprise,Active,2024-07-24 19:42:35,2026-11-12 00:58:11
+CUST01115,Vihaan Iyer,customer1115.vihaan.iyer@example.com,+917644350461,Kolkata,West Bengal,Small Business,Inactive,2023-08-27 15:50:41,2026-11-25 04:41:05
+CUST01116,Ananya Nair,customer1116.ananya.nair@sample.org,+918934537907,Chennai,Tamil Nadu,Enterprise,Inactive,2024-03-14 12:05:23,2026-12-02 14:15:03
+CUST01117,Kavya Sen,customer1117.kavya.sen@demo.net,+919227698632,Hyderabad,Telangana,Small Business,Active,2024-07-03 14:45:57,2026-11-22 22:54:02
+CUST01118,Ayaan Kapoor,customer1118.ayaan.kapoor@example.com,+919503932981,Jaipur,Rajasthan,Retail,Active,2025-07-29 20:08:36,2026-11-28 23:48:12
+CUST01119,Vivaan Gupta,customer1119.vivaan.gupta@sample.org,+918505492585,Kolkata,West Bengal,Enterprise,Prospect,2024-10-06 01:03:20,2026-12-05 04:51:47
+CUST01120,Ananya Khan,customer1120.ananya.khan@demo.net,+917836357656,Bhubaneswar,Odisha,Enterprise,Active,2023-01-15 00:15:55,2026-11-26 02:06:33
+CUST01121,Vihaan Chatterjee,customer1121.vihaan.chatterjee@example.com,+918241782980,Hyderabad,Telangana,Enterprise,Active,2024-05-18 00:06:00,2026-11-22 07:28:39
+CUST01122,Ayaan Mehta,customer1122.ayaan.mehta@sample.org,+918714142456,Mumbai,Maharashtra,Enterprise,Prospect,2023-09-14 10:46:31,2026-11-24 14:17:42
+CUST01123,Aarohi Nair,customer1123.aarohi.nair@demo.net,+918048936101,Pune,Maharashtra,Corporate,Inactive,2026-11-29 08:15:40,2026-12-02 15:34:57
+CUST01124,Saanvi Kapoor,customer1124.saanvi.kapoor@example.com,+916393467446,Delhi,Delhi,Enterprise,Inactive,2026-02-25 14:08:32,2026-11-11 22:33:04
+CUST01125,Arjun Kapoor,customer1125.arjun.kapoor@sample.org,+919918913585,Ahmedabad,Gujarat,Corporate,Active,2023-07-16 06:19:55,2026-11-19 18:14:33
+CUST01126,Riya Khan,customer1126.riya.khan@demo.net,+919388430787,Mumbai,Maharashtra,Enterprise,Inactive,2025-01-12 05:57:32,2026-11-24 19:16:59
+CUST01127,Sai Jain,customer1127.sai.jain@example.com,+918838391626,Jaipur,Rajasthan,Corporate,Inactive,2025-12-24 02:59:08,2026-12-02 08:26:01
+CUST01128,Ira Roy,customer1128.ira.roy@sample.org,+918327045803,Chennai,Tamil Nadu,Enterprise,Inactive,2025-05-27 18:23:35,2026-12-03 14:41:54
+CUST01129,Arjun Khan,customer1129.arjun.khan@demo.net,+917621697359,Chennai,Tamil Nadu,Corporate,Active,2026-03-05 15:19:36,2026-11-07 17:59:47
+CUST01130,Diya Reddy,customer1130.diya.reddy@example.com,+916113371693,Lucknow,Uttar Pradesh,Small Business,Inactive,2026-09-18 10:28:09,2026-12-03 22:14:34
+CUST01131,Aadhya Reddy,customer1131.aadhya.reddy@sample.org,+917487602028,Lucknow,Uttar Pradesh,Corporate,Inactive,2026-11-22 15:19:06,2026-11-06 16:51:42
+CUST01132,Ira Rao,customer1132.ira.rao@demo.net,+919458419196,Jaipur,Rajasthan,Small Business,Active,2026-02-02 08:44:28,2026-11-19 09:04:49
+CUST01133,Riya Roy,customer1133.riya.roy@example.com,+919709187244,Bengaluru,Karnataka,Corporate,Active,2023-12-07 03:38:42,2026-11-14 15:07:05
+CUST01134,Krishna Nair,customer1134.krishna.nair@sample.org,+917455195602,Delhi,Delhi,Corporate,Active,2024-05-25 07:58:10,2026-11-29 13:04:37
+CUST01135,Arjun Banerjee,customer1135.arjun.banerjee@demo.net,+919685182761,Bengaluru,Karnataka,Small Business,Active,2023-06-18 04:46:22,2026-12-04 09:01:41
+CUST01136,Aditya Dutta,customer1136.aditya.dutta@example.com,+919598069406,Mumbai,Maharashtra,Small Business,Active,2025-12-23 17:18:18,2026-11-09 02:30:49
+CUST01137,Aadhya Sharma,customer1137.aadhya.sharma@sample.org,+916731132177,Kochi,Kerala,Retail,Active,2024-07-06 23:33:27,2026-11-29 14:44:57
+CUST01138,Ira Gupta,customer1138.ira.gupta@demo.net,+917095936895,Jaipur,Rajasthan,Retail,Active,2025-07-05 08:40:51,2026-11-06 11:54:47
+CUST01139,Diya Dutta,customer1139.diya.dutta@example.com,+919929438095,Hyderabad,Telangana,Corporate,Active,2026-02-28 05:24:59,2026-11-16 04:28:16
+CUST01140,Sai Sharma,customer1140.sai.sharma@sample.org,+918772909248,Pune,Maharashtra,Small Business,Active,2025-05-24 18:43:57,2026-11-21 22:06:51
+CUST01141,Diya Verma,customer1141.diya.verma@demo.net,+916030299305,Pune,Maharashtra,Corporate,Active,2026-07-17 20:32:29,2026-12-02 00:55:30
+CUST01142,Vihaan Iyer,customer1142.vihaan.iyer@example.com,+918392802957,Pune,Maharashtra,Small Business,Active,2026-09-06 13:24:28,2026-11-07 18:43:55
+CUST01143,Ananya Khan,customer1143.ananya.khan@sample.org,+919314979925,Delhi,Delhi,Small Business,Active,2025-04-01 03:37:42,2026-12-04 12:17:06
+CUST01144,Myra Reddy,customer1144.myra.reddy@demo.net,+919038223648,Bengaluru,Karnataka,Corporate,Inactive,2025-08-24 14:16:46,2026-11-17 03:59:42
+CUST01145,Riya Rao,customer1145.riya.rao@example.com,+917442300797,Bengaluru,Karnataka,Small Business,Active,2023-04-14 19:43:00,2026-11-17 10:24:16
+CUST01146,Krishna Verma,customer1146.krishna.verma@sample.org,+919681368627,Chennai,Tamil Nadu,Corporate,Active,2025-02-12 22:26:53,2026-11-23 06:18:12
+CUST01147,Ishaan Sen,customer1147.ishaan.sen@demo.net,+918013172105,Kolkata,West Bengal,Enterprise,Active,2023-07-17 16:18:23,2026-11-14 12:03:19
+CUST01148,Myra Iyer,customer1148.myra.iyer@example.com,+916498863745,Ahmedabad,Gujarat,Small Business,Active,2024-04-24 06:25:03,2026-12-02 11:20:59
+CUST01149,Vivaan Dutta,customer1149.vivaan.dutta@sample.org,+917996119636,Mumbai,Maharashtra,Retail,Prospect,2023-03-14 13:08:31,2026-12-01 07:23:34
+CUST01150,Riya Chatterjee,customer1150.riya.chatterjee@demo.net,+917002636326,Hyderabad,Telangana,Enterprise,Active,2025-03-27 16:05:31,2026-11-06 18:29:11
+CUST01151,Vihaan Das,customer1151.vihaan.das@example.com,+917701748343,Kolkata,West Bengal,Enterprise,Prospect,2025-08-13 01:30:42,2026-11-23 08:27:04
+CUST01152,Aarohi Jain,customer1152.aarohi.jain@sample.org,+916644476213,Bhubaneswar,Odisha,Enterprise,Inactive,2025-04-21 00:20:02,2026-11-25 13:46:44
+CUST01153,Vihaan Mehta,customer1153.vihaan.mehta@demo.net,+916681039269,Kolkata,West Bengal,Enterprise,Prospect,2023-03-16 15:26:15,2026-11-06 09:57:25
+CUST01154,Aarav Khan,customer1154.aarav.khan@example.com,+918675829862,Delhi,Delhi,Small Business,Active,2023-02-24 14:35:01,2026-11-21 00:58:41
+CUST01155,Aditya Chatterjee,customer1155.aditya.chatterjee@sample.org,+919962397715,Delhi,Delhi,Retail,Active,2026-01-31 23:18:58,2026-12-02 15:13:44
+CUST01156,Reyansh Sharma,customer1156.reyansh.sharma@demo.net,+919364545555,Ahmedabad,Gujarat,Corporate,Active,2025-11-18 10:32:16,2026-12-01 05:58:26
+CUST01157,Ira Reddy,customer1157.ira.reddy@example.com,+916465804689,Pune,Maharashtra,Small Business,Active,2023-02-27 01:11:46,2026-11-05 21:53:25
+CUST01158,Diya Sen,customer1158.diya.sen@sample.org,+916566802353,Bengaluru,Karnataka,Enterprise,Active,2025-04-12 07:17:27,2026-11-23 19:41:28
+CUST01159,Riya Verma,customer1159.riya.verma@demo.net,+918783225948,Hyderabad,Telangana,Small Business,Active,2024-03-06 02:17:03,2026-11-02 21:12:23
+CUST01160,Aadhya Iyer,customer1160.aadhya.iyer@example.com,+918364387328,Pune,Maharashtra,Retail,Active,2023-12-25 07:31:36,2026-12-02 09:33:55
+CUST01161,Aarohi Kapoor,customer1161.aarohi.kapoor@sample.org,+919101207921,Jaipur,Rajasthan,Small Business,Active,2026-03-27 14:34:29,2026-11-22 22:05:45
+CUST01162,Arjun Nair,customer1162.arjun.nair@demo.net,+916589711941,Kochi,Kerala,Enterprise,Prospect,2023-11-26 00:35:05,2026-11-22 18:04:04
+CUST01163,Krishna Patel,customer1163.krishna.patel@example.com,+918648218051,Chennai,Tamil Nadu,Corporate,Inactive,2025-06-21 21:38:52,2026-11-05 13:38:54
+CUST01164,Ira Banerjee,customer1164.ira.banerjee@sample.org,+918813128712,Delhi,Delhi,Retail,Prospect,2026-11-01 22:57:11,2026-11-28 01:09:46
+CUST01165,Aditya Roy,customer1165.aditya.roy@demo.net,+918695012226,Kochi,Kerala,Small Business,Prospect,2024-03-24 13:17:58,2026-11-13 03:04:27
+CUST01166,Kavya Sharma,customer1166.kavya.sharma@example.com,+919021887306,Pune,Maharashtra,Retail,Inactive,2026-04-23 00:53:50,2026-12-04 04:37:56
+CUST01167,Aarohi Sen,customer1167.aarohi.sen@sample.org,+918253321437,Ahmedabad,Gujarat,Retail,Active,2024-02-11 12:11:53,2026-12-04 11:44:51
+CUST01168,Priya Verma,customer1168.priya.verma@demo.net,+917300588738,Kochi,Kerala,Retail,Prospect,2024-03-14 08:53:00,2026-11-05 13:01:31
+CUST01169,Vivaan Chatterjee,customer1169.vivaan.chatterjee@example.com,+916569493262,Bengaluru,Karnataka,Corporate,Inactive,2023-05-08 18:06:49,2026-11-05 08:25:10
+CUST01170,Diya Gupta,customer1170.diya.gupta@sample.org,+916869222907,Mumbai,Maharashtra,Enterprise,Prospect,2026-10-08 23:10:10,2026-12-05 01:12:54
+CUST01171,Vivaan Patel,customer1171.vivaan.patel@demo.net,+917024219077,Ahmedabad,Gujarat,Retail,Active,2026-02-28 12:12:57,2026-11-07 23:25:41
+CUST01172,Vihaan Rao,customer1172.vihaan.rao@example.com,+919267606816,Ahmedabad,Gujarat,Retail,Inactive,2025-08-02 22:02:51,2026-11-12 23:12:16
+CUST01173,Sai Jain,customer1173.sai.jain@sample.org,+918675738375,Kolkata,West Bengal,Retail,Prospect,2024-12-28 09:14:12,2026-11-07 03:31:51
+CUST01174,Vivaan Verma,customer1174.vivaan.verma@demo.net,+919415973447,Ahmedabad,Gujarat,Corporate,Active,2023-05-15 11:06:33,2026-11-24 10:59:25
+CUST01175,Ira Nair,customer1175.ira.nair@example.com,+917062311479,Lucknow,Uttar Pradesh,Enterprise,Active,2026-06-22 16:35:03,2026-11-04 10:55:09
+CUST01176,Arjun Patel,customer1176.arjun.patel@sample.org,+917943600969,Bengaluru,Karnataka,Corporate,Active,2024-05-25 19:07:17,2026-11-04 21:15:30
+CUST01177,Aarav Banerjee,customer1177.aarav.banerjee@demo.net,+916792037024,Bengaluru,Karnataka,Small Business,Active,2026-11-23 15:50:17,2026-11-22 13:57:48
+CUST01178,Ayaan Chatterjee,customer1178.ayaan.chatterjee@example.com,+917966393784,Hyderabad,Telangana,Enterprise,Prospect,2024-09-15 07:32:43,2026-11-01 20:58:34
+CUST01179,Ayaan Sharma,customer1179.ayaan.sharma@sample.org,+918257691427,Kolkata,West Bengal,Small Business,Active,2026-04-17 12:59:52,2026-11-14 14:03:35
+CUST01180,Ira Kapoor,customer1180.ira.kapoor@demo.net,+918780624247,Mumbai,Maharashtra,Enterprise,Inactive,2025-04-07 17:35:21,2026-11-25 10:37:49
+CUST01181,Ayaan Patel,customer1181.ayaan.patel@example.com,+917169372196,Jaipur,Rajasthan,Enterprise,Active,2023-05-17 09:17:50,2026-11-17 14:15:20
+CUST01182,Myra Reddy,customer1182.myra.reddy@sample.org,+919645344397,Pune,Maharashtra,Retail,Prospect,2023-08-21 14:32:30,2026-11-06 06:26:19
+CUST01183,Myra Gupta,customer1183.myra.gupta@demo.net,+916298851330,Hyderabad,Telangana,Retail,Active,2026-09-05 08:38:44,2026-11-03 21:19:23
+CUST01184,Aditya Rao,customer1184.aditya.rao@example.com,+917910814377,Bhubaneswar,Odisha,Retail,Active,2025-10-28 06:54:59,2026-12-01 00:20:18
+CUST01185,Aarohi Nair,customer1185.aarohi.nair@sample.org,+917242728948,Delhi,Delhi,Enterprise,Inactive,2025-07-30 09:13:40,2026-11-09 16:44:30
+CUST01186,Aarohi Mukherjee,customer1186.aarohi.mukherjee@demo.net,+918675262949,Kochi,Kerala,Retail,Inactive,2025-08-14 16:29:30,2026-12-01 00:25:33
+CUST01187,Saanvi Reddy,customer1187.saanvi.reddy@example.com,+917468133037,Chennai,Tamil Nadu,Corporate,Active,2025-04-16 02:00:24,2026-11-22 14:01:29
+CUST01188,Krishna Verma,customer1188.krishna.verma@sample.org,+917736010172,Bengaluru,Karnataka,Enterprise,Prospect,2024-05-02 11:33:38,2026-11-11 17:48:17
+CUST01189,Sai Kapoor,customer1189.sai.kapoor@demo.net,+917323030732,Chennai,Tamil Nadu,Enterprise,Prospect,2026-11-21 23:00:17,2026-11-14 17:29:20
+CUST01190,Aarav Mehta,customer1190.aarav.mehta@example.com,+919565513970,Pune,Maharashtra,Enterprise,Active,2026-07-02 03:08:23,2026-12-02 01:11:58
+CUST01191,Ishaan Singh,customer1191.ishaan.singh@sample.org,+918501965856,Kochi,Kerala,Enterprise,Active,2026-09-09 21:37:10,2026-11-27 14:33:39
+CUST01192,Ira Khan,customer1192.ira.khan@demo.net,+918886694458,Pune,Maharashtra,Small Business,Active,2026-07-18 20:51:39,2026-11-21 03:18:58
+CUST01193,Vihaan Reddy,customer1193.vihaan.reddy@example.com,+919003549389,Lucknow,Uttar Pradesh,Corporate,Active,2024-09-15 16:02:34,2026-11-25 07:40:43
+CUST01194,Krishna Khan,customer1194.krishna.khan@sample.org,+919257406479,Hyderabad,Telangana,Enterprise,Active,2025-10-31 19:40:14,2026-11-22 08:03:15
+CUST01195,Myra Mukherjee,customer1195.myra.mukherjee@demo.net,+917860597159,Kolkata,West Bengal,Retail,Inactive,2025-09-13 12:38:42,2026-11-25 16:29:53
+CUST01196,Ayaan Dutta,customer1196.ayaan.dutta@example.com,+916041308573,Jaipur,Rajasthan,Retail,Active,2025-09-30 19:25:16,2026-11-01 16:36:33
+CUST01197,Ananya Kapoor,customer1197.ananya.kapoor@sample.org,+918735406098,Kochi,Kerala,Enterprise,Prospect,2025-11-21 20:44:28,2026-11-12 03:44:18
+CUST01198,Ishaan Nair,customer1198.ishaan.nair@demo.net,+919993894065,Lucknow,Uttar Pradesh,Enterprise,Active,2026-01-03 12:45:20,2026-11-02 00:30:12
+CUST01199,Sai Sen,customer1199.sai.sen@example.com,+919588396180,Hyderabad,Telangana,Retail,Active,2026-05-10 15:03:11,2026-11-01 16:37:27
+CUST01200,Aarohi Rao,customer1200.aarohi.rao@sample.org,+917441524120,Pune,Maharashtra,Retail,Prospect,2026-06-26 09:18:09,2026-12-01 00:47:36
+CUST01201,Saanvi Singh,customer1201.saanvi.singh@demo.net,+917197766624,Kochi,Kerala,Retail,Inactive,2023-01-07 09:33:13,2026-11-04 13:15:30
+CUST01202,Ira Mehta,customer1202.ira.mehta@example.com,+916401521772,Lucknow,Uttar Pradesh,Retail,Active,2025-02-27 12:54:06,2026-11-12 23:28:26
+CUST01203,Vivaan Iyer,customer1203.vivaan.iyer@sample.org,+917635463121,Chennai,Tamil Nadu,Retail,Active,2023-08-17 06:45:53,2026-11-08 16:21:57
+CUST01204,Ishaan Gupta,customer1204.ishaan.gupta@demo.net,+918444870191,Chennai,Tamil Nadu,Retail,Prospect,2023-07-05 10:48:01,2026-11-27 18:54:35
+CUST01205,Ira Jain,customer1205.ira.jain@example.com,+918618486825,Delhi,Delhi,Retail,Active,2025-04-23 03:51:29,2026-11-13 14:42:00
+CUST01206,Kavya Das,customer1206.kavya.das@sample.org,+918923463283,Hyderabad,Telangana,Enterprise,Inactive,2026-07-12 08:16:59,2026-11-23 21:23:01
+CUST01207,Myra Dutta,customer1207.myra.dutta@demo.net,+917211089726,Kochi,Kerala,Retail,Active,2026-01-11 07:29:41,2026-12-01 13:21:14
+CUST01208,Priya Roy,customer1208.priya.roy@example.com,+919397745528,Kolkata,West Bengal,Retail,Active,2024-05-15 08:49:56,2026-11-05 12:31:38
+CUST01209,Aarav Mehta,customer1209.aarav.mehta@sample.org,+916098402626,Pune,Maharashtra,Corporate,Prospect,2025-01-20 04:21:35,2026-11-12 21:18:59
+CUST01210,Vivaan Jain,customer1210.vivaan.jain@demo.net,+916095037073,Bhubaneswar,Odisha,Corporate,Inactive,2023-01-26 22:53:55,2026-11-19 14:26:20
+CUST01211,Aarav Mehta,customer1211.aarav.mehta@example.com,+918100081989,Jaipur,Rajasthan,Corporate,Active,2023-05-18 03:14:10,2026-12-04 18:59:22
+CUST01212,Diya Rao,customer1212.diya.rao@sample.org,+917316225249,Pune,Maharashtra,Corporate,Active,2025-08-03 10:49:10,2026-11-03 12:45:54
+CUST01213,Saanvi Kapoor,customer1213.saanvi.kapoor@demo.net,+919695007525,Delhi,Delhi,Retail,Active,2025-06-27 22:47:14,2026-11-20 11:48:56
+CUST01214,Vivaan Reddy,customer1214.vivaan.reddy@example.com,+919027009033,Chennai,Tamil Nadu,Corporate,Active,2023-05-21 21:41:18,2026-11-13 00:24:17
+CUST01215,Reyansh Dutta,customer1215.reyansh.dutta@sample.org,+916386115347,Bengaluru,Karnataka,Retail,Active,2024-04-17 00:18:30,2026-12-02 08:14:20
+CUST01216,Ananya Nair,customer1216.ananya.nair@demo.net,+918963187736,Ahmedabad,Gujarat,Enterprise,Inactive,2024-07-22 08:09:02,2026-11-04 18:09:32
+CUST01217,Krishna Reddy,customer1217.krishna.reddy@example.com,+917905794962,Bhubaneswar,Odisha,Small Business,Inactive,2026-10-06 18:31:45,2026-11-23 01:17:31
+CUST01218,Aarohi Roy,customer1218.aarohi.roy@sample.org,+919379506382,Ahmedabad,Gujarat,Corporate,Inactive,2023-07-07 13:33:45,2026-11-05 21:37:30
+CUST01219,Priya Verma,customer1219.priya.verma@demo.net,+919068132982,Mumbai,Maharashtra,Small Business,Active,2024-05-03 21:00:26,2026-11-30 15:47:39
+CUST01220,Sai Kapoor,customer1220.sai.kapoor@example.com,+918447637520,Lucknow,Uttar Pradesh,Enterprise,Prospect,2023-08-31 05:41:25,2026-11-14 22:19:22
+CUST01221,Aditya Chatterjee,customer1221.aditya.chatterjee@sample.org,+916823832071,Lucknow,Uttar Pradesh,Small Business,Active,2024-04-01 09:59:41,2026-11-06 18:23:47
+CUST01222,Aditya Patel,customer1222.aditya.patel@demo.net,+917942199591,Hyderabad,Telangana,Corporate,Prospect,2025-01-26 14:56:43,2026-11-13 04:22:52
+CUST01223,Aarav Sharma,customer1223.aarav.sharma@example.com,+916177483617,Jaipur,Rajasthan,Small Business,Active,2024-07-10 11:02:33,2026-11-17 07:14:28
+CUST01224,Aditya Singh,customer1224.aditya.singh@sample.org,+916364462450,Hyderabad,Telangana,Retail,Prospect,2024-03-03 20:03:06,2026-11-28 23:49:56
+CUST01225,Myra Reddy,customer1225.myra.reddy@demo.net,+916875906367,Hyderabad,Telangana,Retail,Inactive,2024-06-27 04:52:23,2026-12-02 08:34:02
+CUST01226,Vivaan Singh,customer1226.vivaan.singh@example.com,+918114119715,Bengaluru,Karnataka,Corporate,Inactive,2025-02-01 17:26:47,2026-11-16 02:40:08
+CUST01227,Priya Mehta,customer1227.priya.mehta@sample.org,+917558660064,Bengaluru,Karnataka,Corporate,Active,2024-07-18 18:22:59,2026-11-18 13:16:07
+CUST01228,Arjun Mehta,customer1228.arjun.mehta@demo.net,+919422558851,Jaipur,Rajasthan,Enterprise,Active,2023-07-10 10:14:24,2026-12-01 07:06:04
+CUST01229,Saanvi Jain,customer1229.saanvi.jain@example.com,+918284578690,Kochi,Kerala,Retail,Active,2026-09-28 21:54:37,2026-11-24 00:18:39
+CUST01230,Sai Mukherjee,customer1230.sai.mukherjee@sample.org,+918194424915,Ahmedabad,Gujarat,Corporate,Prospect,2025-08-06 06:19:08,2026-12-05 02:07:58
+CUST01231,Diya Reddy,customer1231.diya.reddy@demo.net,+917425923042,Bhubaneswar,Odisha,Enterprise,Prospect,2025-05-25 13:08:06,2026-11-22 21:30:08
+CUST01232,Krishna Mukherjee,customer1232.krishna.mukherjee@example.com,+919811694243,Pune,Maharashtra,Enterprise,Active,2026-04-12 00:13:47,2026-11-10 16:44:06
+CUST01233,Kavya Singh,customer1233.kavya.singh@sample.org,+917818899974,Hyderabad,Telangana,Enterprise,Prospect,2023-12-09 03:04:39,2026-11-12 20:45:33
+CUST01234,Priya Rao,customer1234.priya.rao@demo.net,+916092628619,Bhubaneswar,Odisha,Enterprise,Active,2026-03-23 23:58:34,2026-11-12 14:45:34
+CUST01235,Saanvi Patel,customer1235.saanvi.patel@example.com,+919709168037,Mumbai,Maharashtra,Small Business,Active,2026-03-26 10:54:51,2026-12-01 22:01:44
+CUST01236,Saanvi Nair,customer1236.saanvi.nair@sample.org,+916879400630,Mumbai,Maharashtra,Enterprise,Active,2024-02-20 12:40:15,2026-11-20 00:45:58
+CUST01237,Aarav Sharma,customer1237.aarav.sharma@demo.net,+919840353231,Pune,Maharashtra,Small Business,Active,2026-10-05 23:25:02,2026-12-05 06:59:46
+CUST01238,Krishna Chatterjee,customer1238.krishna.chatterjee@example.com,+916780097227,Jaipur,Rajasthan,Enterprise,Active,2025-04-11 17:52:12,2026-11-04 21:09:46
+CUST01239,Saanvi Reddy,customer1239.saanvi.reddy@sample.org,+919587878552,Lucknow,Uttar Pradesh,Enterprise,Inactive,2026-05-25 05:00:27,2026-11-21 02:36:23
+CUST01240,Aadhya Iyer,customer1240.aadhya.iyer@demo.net,+918291286751,Mumbai,Maharashtra,Corporate,Active,2025-11-30 11:32:50,2026-12-03 22:25:08
+CUST01241,Vivaan Jain,customer1241.vivaan.jain@example.com,+916748561021,Mumbai,Maharashtra,Corporate,Active,2024-06-20 07:50:08,2026-11-28 15:47:37
+CUST01242,Reyansh Roy,customer1242.reyansh.roy@sample.org,+919310150732,Bhubaneswar,Odisha,Enterprise,Active,2023-04-06 10:24:39,2026-11-28 14:32:21
+CUST01243,Arjun Singh,customer1243.arjun.singh@demo.net,+919049902141,Delhi,Delhi,Retail,Inactive,2023-06-14 02:38:18,2026-12-01 05:29:37
+CUST01244,Kavya Sharma,customer1244.kavya.sharma@example.com,+919049762238,Hyderabad,Telangana,Retail,Active,2024-03-20 22:54:51,2026-11-27 23:01:44
+CUST01245,Ira Chatterjee,customer1245.ira.chatterjee@sample.org,+919895768332,Lucknow,Uttar Pradesh,Retail,Active,2026-02-06 06:16:07,2026-11-02 22:08:35
+CUST01246,Aarohi Sen,customer1246.aarohi.sen@demo.net,+919081580953,Bhubaneswar,Odisha,Retail,Active,2023-04-05 14:11:16,2026-11-10 21:37:27
+CUST01247,Myra Mehta,customer1247.myra.mehta@example.com,+917550446926,Delhi,Delhi,Corporate,Active,2024-06-21 01:00:35,2026-11-08 04:27:47
+CUST01248,Arjun Iyer,customer1248.arjun.iyer@sample.org,+917748304038,Bengaluru,Karnataka,Enterprise,Active,2024-07-21 00:37:43,2026-11-23 12:46:04
+CUST01249,Krishna Gupta,customer1249.krishna.gupta@demo.net,+919123010290,Bhubaneswar,Odisha,Small Business,Prospect,2026-05-11 15:12:27,2026-11-15 03:20:34
+CUST01250,Priya Nair,customer1250.priya.nair@example.com,+917330828201,Delhi,Delhi,Corporate,Active,2024-03-01 13:42:33,2026-11-27 08:59:09
+CUST01251,Reyansh Dutta,customer1251.reyansh.dutta@sample.org,+917142656833,Lucknow,Uttar Pradesh,Corporate,Prospect,2025-01-12 02:35:58,2026-11-13 05:15:53
+CUST01252,Ishaan Mehta,customer1252.ishaan.mehta@demo.net,+918762512870,Jaipur,Rajasthan,Corporate,Active,2024-02-03 06:25:15,2026-11-30 16:27:32
+CUST01253,Aditya Patel,customer1253.aditya.patel@example.com,+916061165922,Delhi,Delhi,Enterprise,Active,2026-11-09 20:13:43,2026-12-03 08:54:39
+CUST01254,Vihaan Jain,customer1254.vihaan.jain@sample.org,+919749005357,Chennai,Tamil Nadu,Retail,Active,2026-11-12 23:15:08,2026-11-15 19:11:52
+CUST01255,Ira Chatterjee,customer1255.ira.chatterjee@demo.net,+918219051550,Mumbai,Maharashtra,Enterprise,Inactive,2026-06-30 10:29:55,2026-11-17 00:12:59
+CUST01256,Ira Gupta,customer1256.ira.gupta@example.com,+918055042112,Jaipur,Rajasthan,Enterprise,Active,2026-03-27 10:01:16,2026-11-12 07:53:44
+CUST01257,Ayaan Sharma,customer1257.ayaan.sharma@sample.org,+919764620133,Pune,Maharashtra,Enterprise,Prospect,2023-12-11 14:35:28,2026-12-03 00:33:16
+CUST01258,Aarohi Iyer,customer1258.aarohi.iyer@demo.net,+919714045240,Hyderabad,Telangana,Retail,Active,2023-04-13 01:38:05,2026-12-02 06:03:21
+CUST01259,Riya Mukherjee,customer1259.riya.mukherjee@example.com,+917424635472,Chennai,Tamil Nadu,Retail,Active,2026-02-22 07:47:22,2026-12-04 06:57:21
+CUST01260,Riya Rao,customer1260.riya.rao@sample.org,+916018927735,Bengaluru,Karnataka,Enterprise,Prospect,2025-03-24 15:10:32,2026-11-24 14:46:52
+CUST01261,Ira Banerjee,customer1261.ira.banerjee@demo.net,+919877876804,Kolkata,West Bengal,Corporate,Active,2023-07-18 21:33:18,2026-12-04 18:35:34
+CUST01262,Arjun Sharma,customer1262.arjun.sharma@example.com,+916486832317,Kochi,Kerala,Small Business,Active,2026-02-06 11:01:11,2026-11-26 23:13:59
+CUST01263,Ayaan Gupta,customer1263.ayaan.gupta@sample.org,+918737400273,Mumbai,Maharashtra,Retail,Active,2025-12-27 11:01:53,2026-11-26 03:17:57
+CUST01264,Ishaan Dutta,customer1264.ishaan.dutta@demo.net,+917011867200,Hyderabad,Telangana,Retail,Prospect,2024-02-25 23:50:17,2026-12-05 19:50:43
+CUST01265,Arjun Nair,customer1265.arjun.nair@example.com,+917895615714,Kolkata,West Bengal,Small Business,Active,2025-02-11 01:33:28,2026-11-10 00:37:10
+CUST01266,Aditya Khan,customer1266.aditya.khan@sample.org,+916792621675,Delhi,Delhi,Corporate,Active,2026-01-20 14:48:29,2026-11-20 11:29:32
+CUST01267,Aditya Sen,customer1267.aditya.sen@demo.net,+917121493745,Delhi,Delhi,Corporate,Active,2023-11-16 01:56:02,2026-11-01 05:32:42
+CUST01268,Aadhya Jain,customer1268.aadhya.jain@example.com,+916887164041,Delhi,Delhi,Retail,Prospect,2023-01-28 07:42:41,2026-11-13 21:17:12
+CUST01269,Reyansh Mehta,customer1269.reyansh.mehta@sample.org,+917515722341,Lucknow,Uttar Pradesh,Small Business,Prospect,2023-06-05 04:59:26,2026-11-02 02:20:42
+CUST01270,Riya Patel,customer1270.riya.patel@demo.net,+917194847328,Kochi,Kerala,Corporate,Prospect,2023-03-25 09:48:54,2026-11-10 21:06:02
+CUST01271,Vihaan Kapoor,customer1271.vihaan.kapoor@example.com,+916939901044,Ahmedabad,Gujarat,Corporate,Prospect,2026-07-18 14:43:27,2026-11-05 02:17:49
+CUST01272,Arjun Nair,customer1272.arjun.nair@sample.org,+918844548925,Delhi,Delhi,Enterprise,Active,2025-08-15 18:17:10,2026-11-28 04:31:39
+CUST01273,Riya Singh,customer1273.riya.singh@demo.net,+917175016819,Jaipur,Rajasthan,Enterprise,Prospect,2026-08-07 21:53:39,2026-11-07 00:21:08
+CUST01274,Myra Sen,customer1274.myra.sen@example.com,+916442586597,Lucknow,Uttar Pradesh,Enterprise,Active,2025-09-09 23:59:22,2026-11-25 19:26:02
+CUST01275,Ishaan Iyer,customer1275.ishaan.iyer@sample.org,+916818255567,Lucknow,Uttar Pradesh,Enterprise,Active,2026-06-29 21:19:31,2026-11-21 22:04:02
+CUST01276,Diya Reddy,customer1276.diya.reddy@demo.net,+916821063604,Bengaluru,Karnataka,Small Business,Inactive,2024-04-12 08:42:23,2026-11-19 10:52:26
+CUST01277,Krishna Mukherjee,customer1277.krishna.mukherjee@example.com,+918257135332,Lucknow,Uttar Pradesh,Small Business,Prospect,2023-09-22 23:46:23,2026-11-18 03:49:53
+CUST01278,Priya Das,customer1278.priya.das@sample.org,+919356742827,Delhi,Delhi,Small Business,Active,2024-05-06 01:47:22,2026-11-01 16:06:02
+CUST01279,Vivaan Khan,customer1279.vivaan.khan@demo.net,+917903529140,Pune,Maharashtra,Enterprise,Inactive,2023-04-26 08:52:47,2026-11-09 20:37:21
+CUST01280,Kavya Khan,customer1280.kavya.khan@example.com,+919702344237,Hyderabad,Telangana,Retail,Active,2026-04-18 08:47:36,2026-11-07 11:08:53
+CUST01281,Ishaan Kapoor,customer1281.ishaan.kapoor@sample.org,+916365144631,Kolkata,West Bengal,Retail,Inactive,2024-03-14 08:26:36,2026-11-18 16:07:12
+CUST01282,Ayaan Das,customer1282.ayaan.das@demo.net,+916683654016,Bhubaneswar,Odisha,Small Business,Prospect,2026-08-26 09:24:12,2026-11-05 01:15:47
+CUST01283,Myra Rao,customer1283.myra.rao@example.com,+917649289162,Lucknow,Uttar Pradesh,Retail,Prospect,2023-11-21 07:04:08,2026-11-26 11:56:43
+CUST01284,Ira Verma,customer1284.ira.verma@sample.org,+919853446568,Hyderabad,Telangana,Small Business,Active,2023-03-28 17:48:51,2026-11-23 09:52:38
+CUST01285,Arjun Sharma,customer1285.arjun.sharma@demo.net,+916879353617,Kochi,Kerala,Enterprise,Inactive,2026-02-16 06:32:37,2026-11-10 07:46:57
+CUST01286,Ishaan Kapoor,customer1286.ishaan.kapoor@example.com,+918773620978,Hyderabad,Telangana,Small Business,Inactive,2026-06-06 20:13:27,2026-11-12 20:00:49
+CUST01287,Aarohi Verma,customer1287.aarohi.verma@sample.org,+917540378910,Jaipur,Rajasthan,Corporate,Prospect,2026-02-23 19:21:46,2026-11-01 22:53:30
+CUST01288,Riya Sharma,customer1288.riya.sharma@demo.net,+919905798271,Kochi,Kerala,Small Business,Active,2024-08-28 21:35:09,2026-11-11 08:44:20
+CUST01289,Ananya Verma,customer1289.ananya.verma@example.com,+918162729609,Kolkata,West Bengal,Retail,Inactive,2023-07-16 11:54:36,2026-11-13 21:12:51
+CUST01290,Myra Nair,customer1290.myra.nair@sample.org,+918240397653,Chennai,Tamil Nadu,Retail,Active,2024-11-06 09:08:18,2026-11-27 20:49:16
+CUST01291,Aarohi Reddy,customer1291.aarohi.reddy@demo.net,+917102194240,Bengaluru,Karnataka,Small Business,Active,2026-01-20 09:53:44,2026-11-12 20:05:50
+CUST01292,Aarav Nair,customer1292.aarav.nair@example.com,+917062685088,Ahmedabad,Gujarat,Retail,Prospect,2024-07-26 18:35:56,2026-11-08 06:21:48
+CUST01293,Priya Reddy,customer1293.priya.reddy@sample.org,+919850363924,Pune,Maharashtra,Retail,Inactive,2024-02-29 09:27:10,2026-11-19 14:20:04
+CUST01294,Aditya Mukherjee,customer1294.aditya.mukherjee@demo.net,+917022364435,Bhubaneswar,Odisha,Corporate,Inactive,2024-02-10 09:57:59,2026-11-24 11:03:29
+CUST01295,Ayaan Sen,customer1295.ayaan.sen@example.com,+917107383956,Lucknow,Uttar Pradesh,Enterprise,Inactive,2024-12-01 08:05:06,2026-11-11 15:25:30
+CUST01296,Ishaan Dutta,customer1296.ishaan.dutta@sample.org,+918599175199,Ahmedabad,Gujarat,Enterprise,Prospect,2023-08-10 14:33:05,2026-12-02 01:56:22
+CUST01297,Aarav Roy,customer1297.aarav.roy@demo.net,+917430786363,Bengaluru,Karnataka,Enterprise,Inactive,2025-10-11 01:57:27,2026-12-03 04:53:07
+CUST01298,Myra Mukherjee,customer1298.myra.mukherjee@example.com,+916838238946,Bengaluru,Karnataka,Retail,Inactive,2023-05-14 14:39:22,2026-11-19 16:46:32
+CUST01299,Kavya Iyer,customer1299.kavya.iyer@sample.org,+919232007432,Chennai,Tamil Nadu,Retail,Active,2026-09-14 03:06:35,2026-12-05 20:54:51
+CUST01300,Aarav Patel,customer1300.aarav.patel@demo.net,+919569985048,Chennai,Tamil Nadu,Enterprise,Inactive,2024-03-18 14:35:48,2026-11-22 07:09:40
+CUST01301,Diya Reddy,customer1301.diya.reddy@example.com,+919012355704,Hyderabad,Telangana,Corporate,Active,2025-07-02 10:53:49,2026-11-26 23:14:53
+CUST01302,Ayaan Iyer,customer1302.ayaan.iyer@sample.org,+919201381654,Lucknow,Uttar Pradesh,Small Business,Active,2023-11-04 14:25:32,2026-11-07 09:42:43
+CUST01303,Myra Das,customer1303.myra.das@demo.net,+918828950132,Kolkata,West Bengal,Corporate,Prospect,2025-06-25 01:35:14,2026-11-10 17:16:27
+CUST01304,Aadhya Iyer,customer1304.aadhya.iyer@example.com,+918217740965,Chennai,Tamil Nadu,Small Business,Active,2023-06-26 13:05:23,2026-11-07 00:56:35
+CUST01305,Vivaan Mehta,customer1305.vivaan.mehta@sample.org,+919877588246,Mumbai,Maharashtra,Corporate,Active,2024-02-13 22:05:49,2026-12-02 21:03:36
+CUST01306,Aarohi Chatterjee,customer1306.aarohi.chatterjee@demo.net,+919202889147,Hyderabad,Telangana,Corporate,Active,2025-05-20 10:55:18,2026-11-29 10:21:44
+CUST01307,Ira Mehta,customer1307.ira.mehta@example.com,+918910102431,Kolkata,West Bengal,Enterprise,Active,2025-05-16 15:05:43,2026-11-19 09:32:44
+CUST01308,Krishna Verma,customer1308.krishna.verma@sample.org,+917092445452,Pune,Maharashtra,Enterprise,Active,2024-03-22 14:03:13,2026-12-05 18:36:02
+CUST01309,Arjun Jain,customer1309.arjun.jain@demo.net,+918531197140,Pune,Maharashtra,Small Business,Active,2024-01-03 01:06:25,2026-11-20 12:19:10
+CUST01310,Aditya Patel,customer1310.aditya.patel@example.com,+919299645560,Pune,Maharashtra,Small Business,Active,2023-10-11 21:55:28,2026-11-06 13:34:48
+CUST01311,Ira Khan,customer1311.ira.khan@sample.org,+919728514673,Bhubaneswar,Odisha,Corporate,Active,2024-02-18 00:36:45,2026-11-13 02:51:11
+CUST01312,Sai Mukherjee,customer1312.sai.mukherjee@demo.net,+916098557134,Hyderabad,Telangana,Retail,Active,2026-04-02 04:06:46,2026-11-19 18:37:03
+CUST01313,Myra Roy,customer1313.myra.roy@example.com,+919755640666,Lucknow,Uttar Pradesh,Corporate,Active,2025-12-30 07:04:36,2026-11-02 13:37:20
+CUST01314,Kavya Kapoor,customer1314.kavya.kapoor@sample.org,+916281139141,Pune,Maharashtra,Corporate,Active,2024-09-21 08:15:16,2026-11-23 15:15:09
+CUST01315,Diya Dutta,customer1315.diya.dutta@demo.net,+916363068586,Kochi,Kerala,Corporate,Inactive,2025-11-18 17:47:29,2026-12-01 00:53:44
+CUST01316,Aarohi Sharma,customer1316.aarohi.sharma@example.com,+916182762358,Jaipur,Rajasthan,Retail,Prospect,2026-04-24 08:09:01,2026-11-17 15:13:18
+CUST01317,Ishaan Nair,customer1317.ishaan.nair@sample.org,+917147526765,Lucknow,Uttar Pradesh,Small Business,Active,2024-04-23 06:05:23,2026-11-19 20:28:49
+CUST01318,Aarohi Chatterjee,customer1318.aarohi.chatterjee@demo.net,+916789116034,Hyderabad,Telangana,Small Business,Prospect,2024-10-28 03:48:53,2026-12-01 16:47:30
+CUST01319,Ayaan Khan,customer1319.ayaan.khan@example.com,+917966971100,Delhi,Delhi,Small Business,Inactive,2024-09-04 18:18:51,2026-12-01 19:07:54
+CUST01320,Saanvi Nair,customer1320.saanvi.nair@sample.org,+918154369572,Bengaluru,Karnataka,Enterprise,Prospect,2024-09-22 15:38:41,2026-11-30 17:06:22
+CUST01321,Vivaan Mehta,customer1321.vivaan.mehta@demo.net,+916236470020,Delhi,Delhi,Enterprise,Active,2024-10-02 02:49:35,2026-12-05 13:35:48
+CUST01322,Riya Sharma,customer1322.riya.sharma@example.com,+917224065434,Kolkata,West Bengal,Retail,Active,2024-07-27 04:31:08,2026-11-12 13:57:02
+CUST01323,Ayaan Jain,customer1323.ayaan.jain@sample.org,+918611495359,Bhubaneswar,Odisha,Enterprise,Inactive,2024-01-05 18:58:20,2026-11-14 16:19:55
+CUST01324,Vihaan Chatterjee,customer1324.vihaan.chatterjee@demo.net,+919103680078,Kochi,Kerala,Enterprise,Active,2024-02-17 16:02:09,2026-11-05 09:21:19
+CUST01325,Aarav Sen,customer1325.aarav.sen@example.com,+917294625482,Mumbai,Maharashtra,Enterprise,Prospect,2026-02-19 19:06:47,2026-11-27 10:26:31
+CUST01326,Reyansh Mukherjee,customer1326.reyansh.mukherjee@sample.org,+917826695259,Lucknow,Uttar Pradesh,Enterprise,Active,2023-01-08 22:27:13,2026-11-26 05:55:08
+CUST01327,Aditya Das,customer1327.aditya.das@demo.net,+917341074521,Chennai,Tamil Nadu,Enterprise,Prospect,2026-06-18 02:32:24,2026-11-11 11:31:16
+CUST01328,Aarohi Kapoor,customer1328.aarohi.kapoor@example.com,+917048518799,Kolkata,West Bengal,Small Business,Inactive,2025-05-27 21:13:21,2026-11-28 04:39:53
+CUST01329,Sai Dutta,customer1329.sai.dutta@sample.org,+916469980426,Kolkata,West Bengal,Small Business,Prospect,2023-07-24 19:38:16,2026-11-01 23:21:50
+CUST01330,Vivaan Patel,customer1330.vivaan.patel@demo.net,+916880141994,Bengaluru,Karnataka,Enterprise,Active,2023-06-17 04:47:40,2026-11-19 05:39:05
+CUST01331,Ayaan Sen,customer1331.ayaan.sen@example.com,+916408373417,Bengaluru,Karnataka,Retail,Active,2025-04-26 16:19:17,2026-11-16 07:47:03
+CUST01332,Aadhya Verma,customer1332.aadhya.verma@sample.org,+918608181740,Kochi,Kerala,Corporate,Prospect,2023-12-09 04:37:57,2026-11-20 04:19:58
+CUST01333,Aadhya Chatterjee,customer1333.aadhya.chatterjee@demo.net,+917087210570,Hyderabad,Telangana,Enterprise,Active,2025-06-25 08:28:09,2026-11-10 10:49:55
+CUST01334,Vivaan Gupta,customer1334.vivaan.gupta@example.com,+916907718340,Ahmedabad,Gujarat,Enterprise,Inactive,2025-11-10 17:21:46,2026-11-04 06:02:07
+CUST01335,Reyansh Roy,customer1335.reyansh.roy@sample.org,+917756289581,Jaipur,Rajasthan,Corporate,Inactive,2025-01-23 23:42:00,2026-11-20 04:28:30
+CUST01336,Riya Banerjee,customer1336.riya.banerjee@demo.net,+916208173761,Mumbai,Maharashtra,Enterprise,Prospect,2026-10-02 06:59:27,2026-11-02 11:38:33
+CUST01337,Aadhya Jain,customer1337.aadhya.jain@example.com,+917627933125,Bhubaneswar,Odisha,Enterprise,Active,2025-10-13 09:14:57,2026-12-05 18:46:32
+CUST01338,Sai Dutta,customer1338.sai.dutta@sample.org,+916534825399,Ahmedabad,Gujarat,Corporate,Active,2025-06-21 06:36:10,2026-11-05 10:37:14
+CUST01339,Aarav Banerjee,customer1339.aarav.banerjee@demo.net,+917866900118,Chennai,Tamil Nadu,Corporate,Active,2025-10-26 01:43:01,2026-11-11 21:21:34
+CUST01340,Diya Mukherjee,customer1340.diya.mukherjee@example.com,+919002264057,Bhubaneswar,Odisha,Retail,Prospect,2026-09-05 09:52:41,2026-12-04 19:10:23
+CUST01341,Sai Kapoor,customer1341.sai.kapoor@sample.org,+917560290154,Kolkata,West Bengal,Enterprise,Active,2024-06-23 08:30:48,2026-11-28 12:02:05
+CUST01342,Krishna Mukherjee,customer1342.krishna.mukherjee@demo.net,+919442583401,Bengaluru,Karnataka,Corporate,Inactive,2023-04-26 18:22:59,2026-11-29 09:13:05
+CUST01343,Myra Iyer,customer1343.myra.iyer@example.com,+916859443124,Kolkata,West Bengal,Retail,Active,2023-04-02 16:24:43,2026-11-23 15:39:30
+CUST01344,Aarohi Patel,customer1344.aarohi.patel@sample.org,+916791497886,Ahmedabad,Gujarat,Retail,Prospect,2025-01-13 00:06:37,2026-11-13 12:37:03
+CUST01345,Riya Dutta,customer1345.riya.dutta@demo.net,+917446718480,Ahmedabad,Gujarat,Small Business,Prospect,2026-05-06 13:22:48,2026-11-10 10:40:03
+CUST01346,Vivaan Chatterjee,customer1346.vivaan.chatterjee@example.com,+918530435013,Kochi,Kerala,Small Business,Active,2026-11-27 00:02:49,2026-11-14 03:06:26
+CUST01347,Riya Reddy,customer1347.riya.reddy@sample.org,+919190005850,Hyderabad,Telangana,Corporate,Active,2026-07-28 00:34:30,2026-11-08 15:05:13
+CUST01348,Priya Chatterjee,customer1348.priya.chatterjee@demo.net,+917153824590,Hyderabad,Telangana,Enterprise,Prospect,2023-03-13 16:05:40,2026-11-21 01:06:38
+CUST01349,Ira Dutta,customer1349.ira.dutta@example.com,+919318974069,Bhubaneswar,Odisha,Retail,Inactive,2026-10-18 17:19:24,2026-11-10 16:28:06
+CUST01350,Ananya Khan,customer1350.ananya.khan@sample.org,+916646186625,Delhi,Delhi,Retail,Active,2024-07-21 18:14:12,2026-11-27 23:41:00
+CUST01351,Ishaan Khan,customer1351.ishaan.khan@demo.net,+918138401603,Jaipur,Rajasthan,Enterprise,Active,2024-09-17 11:46:50,2026-11-11 08:28:22
+CUST01352,Aadhya Kapoor,customer1352.aadhya.kapoor@example.com,+918815388578,Lucknow,Uttar Pradesh,Retail,Active,2025-07-07 08:32:47,2026-11-11 22:42:28
+CUST01353,Priya Verma,customer1353.priya.verma@sample.org,+917955127691,Kolkata,West Bengal,Enterprise,Active,2023-07-11 05:16:40,2026-11-06 03:38:36
+CUST01354,Sai Sen,customer1354.sai.sen@demo.net,+919021488413,Mumbai,Maharashtra,Small Business,Inactive,2023-06-28 22:29:09,2026-11-14 17:06:27
+CUST01355,Riya Patel,customer1355.riya.patel@example.com,+916661437403,Jaipur,Rajasthan,Small Business,Prospect,2026-07-27 07:34:15,2026-11-25 09:49:26
+CUST01356,Myra Patel,customer1356.myra.patel@sample.org,+916487600454,Mumbai,Maharashtra,Small Business,Inactive,2025-09-17 05:30:34,2026-11-09 15:53:34
+CUST01357,Riya Jain,customer1357.riya.jain@demo.net,+916537955891,Kolkata,West Bengal,Retail,Inactive,2023-08-17 19:56:07,2026-12-05 02:18:08
+CUST01358,Krishna Chatterjee,customer1358.krishna.chatterjee@example.com,+919535618291,Mumbai,Maharashtra,Small Business,Active,2024-04-26 00:36:48,2026-11-06 10:43:57
+CUST01359,Ananya Das,customer1359.ananya.das@sample.org,+918999610536,Chennai,Tamil Nadu,Enterprise,Active,2026-02-15 16:17:44,2026-11-02 02:39:54
+CUST01360,Aadhya Khan,customer1360.aadhya.khan@demo.net,+917064365499,Chennai,Tamil Nadu,Corporate,Active,2026-09-21 19:52:11,2026-11-30 09:48:16
+CUST01361,Diya Rao,customer1361.diya.rao@example.com,+917757251782,Pune,Maharashtra,Corporate,Prospect,2023-10-08 12:58:52,2026-11-05 02:05:17
+CUST01362,Aarav Kapoor,customer1362.aarav.kapoor@sample.org,+918014734023,Lucknow,Uttar Pradesh,Small Business,Active,2023-11-10 22:41:36,2026-11-21 05:25:14
+CUST01363,Vivaan Mehta,customer1363.vivaan.mehta@demo.net,+917921121348,Bengaluru,Karnataka,Corporate,Active,2024-12-01 07:19:53,2026-11-01 01:50:05
+CUST01364,Myra Mehta,customer1364.myra.mehta@example.com,+916289128631,Delhi,Delhi,Retail,Inactive,2023-01-08 15:08:36,2026-11-07 13:30:20
+CUST01365,Ishaan Verma,customer1365.ishaan.verma@sample.org,+918467223069,Delhi,Delhi,Corporate,Active,2026-08-11 09:47:29,2026-11-03 20:33:44
+CUST01366,Saanvi Das,customer1366.saanvi.das@demo.net,+916188361294,Kolkata,West Bengal,Enterprise,Active,2023-01-11 23:23:21,2026-11-27 15:53:58
+CUST01367,Aarohi Iyer,customer1367.aarohi.iyer@example.com,+918638381330,Hyderabad,Telangana,Enterprise,Active,2025-08-18 22:15:34,2026-11-12 21:08:13
+CUST01368,Ira Sen,customer1368.ira.sen@sample.org,+918397186161,Kochi,Kerala,Corporate,Prospect,2024-07-24 00:03:26,2026-11-14 07:33:39
+CUST01369,Kavya Chatterjee,customer1369.kavya.chatterjee@demo.net,+918610231366,Kochi,Kerala,Small Business,Active,2025-05-28 00:58:37,2026-11-19 08:26:36
+CUST01370,Saanvi Mehta,customer1370.saanvi.mehta@example.com,+918270109093,Bengaluru,Karnataka,Corporate,Inactive,2024-03-31 06:25:44,2026-12-02 17:29:07
+CUST01371,Riya Mukherjee,customer1371.riya.mukherjee@sample.org,+917150219268,Mumbai,Maharashtra,Retail,Inactive,2023-08-09 20:34:17,2026-11-18 22:16:43
+CUST01372,Diya Iyer,customer1372.diya.iyer@demo.net,+916046621243,Hyderabad,Telangana,Enterprise,Active,2023-03-09 17:47:56,2026-11-30 06:49:26
+CUST01373,Reyansh Reddy,customer1373.reyansh.reddy@example.com,+919698752240,Kochi,Kerala,Retail,Active,2024-04-09 00:15:54,2026-11-06 05:05:54
+CUST01374,Ira Dutta,customer1374.ira.dutta@sample.org,+916056079210,Kochi,Kerala,Retail,Active,2026-03-08 09:07:43,2026-11-06 01:28:04
+CUST01375,Priya Chatterjee,customer1375.priya.chatterjee@demo.net,+918699649809,Ahmedabad,Gujarat,Enterprise,Active,2026-08-15 02:44:01,2026-11-06 02:39:18
+CUST01376,Arjun Singh,customer1376.arjun.singh@example.com,+916867299112,Mumbai,Maharashtra,Retail,Inactive,2023-06-13 13:08:59,2026-11-29 17:29:40
+CUST01377,Riya Mukherjee,customer1377.riya.mukherjee@sample.org,+917471381363,Delhi,Delhi,Enterprise,Active,2023-09-24 12:37:27,2026-11-14 08:11:06
+CUST01378,Ishaan Reddy,customer1378.ishaan.reddy@demo.net,+918909300185,Pune,Maharashtra,Corporate,Prospect,2024-06-21 11:47:31,2026-11-01 10:16:11
+CUST01379,Ananya Dutta,customer1379.ananya.dutta@example.com,+918765183439,Bengaluru,Karnataka,Small Business,Active,2025-02-14 13:25:11,2026-11-01 16:32:51
+CUST01380,Vihaan Kapoor,customer1380.vihaan.kapoor@sample.org,+918453856288,Bhubaneswar,Odisha,Enterprise,Prospect,2024-03-02 00:51:09,2026-11-28 17:51:33
+CUST01381,Sai Nair,customer1381.sai.nair@demo.net,+917550422072,Chennai,Tamil Nadu,Corporate,Inactive,2026-05-18 00:49:35,2026-11-29 09:41:05
+CUST01382,Vihaan Kapoor,customer1382.vihaan.kapoor@example.com,+917814646126,Pune,Maharashtra,Corporate,Inactive,2026-11-03 14:12:22,2026-11-27 14:37:18
+CUST01383,Vihaan Rao,customer1383.vihaan.rao@sample.org,+916468272028,Pune,Maharashtra,Small Business,Prospect,2026-05-15 22:45:30,2026-11-06 21:34:00
+CUST01384,Vivaan Dutta,customer1384.vivaan.dutta@demo.net,+919089521176,Chennai,Tamil Nadu,Retail,Prospect,2025-10-13 22:13:45,2026-11-25 04:44:38
+CUST01385,Diya Kapoor,customer1385.diya.kapoor@example.com,+918513397765,Mumbai,Maharashtra,Retail,Active,2025-07-24 19:19:34,2026-11-07 07:45:56
+CUST01386,Sai Reddy,customer1386.sai.reddy@sample.org,+916684430879,Lucknow,Uttar Pradesh,Retail,Inactive,2024-12-02 06:26:49,2026-11-11 23:53:15
+CUST01387,Arjun Das,customer1387.arjun.das@demo.net,+917296793670,Jaipur,Rajasthan,Retail,Active,2024-10-08 09:22:02,2026-11-18 16:07:48
+CUST01388,Sai Mehta,customer1388.sai.mehta@example.com,+918536813692,Mumbai,Maharashtra,Corporate,Active,2026-10-18 16:37:15,2026-11-13 09:22:19
+CUST01389,Ira Das,customer1389.ira.das@sample.org,+916762927957,Ahmedabad,Gujarat,Retail,Active,2026-01-21 23:53:17,2026-11-26 20:13:02
+CUST01390,Aadhya Mehta,customer1390.aadhya.mehta@demo.net,+916524028398,Kochi,Kerala,Enterprise,Active,2024-02-21 11:25:17,2026-11-11 21:10:26
+CUST01391,Reyansh Mehta,customer1391.reyansh.mehta@example.com,+918930713890,Kolkata,West Bengal,Corporate,Active,2025-04-02 08:36:56,2026-11-28 06:44:33
+CUST01392,Krishna Reddy,customer1392.krishna.reddy@sample.org,+916978439118,Lucknow,Uttar Pradesh,Enterprise,Active,2025-06-22 10:19:03,2026-11-20 06:05:37
+CUST01393,Ananya Patel,customer1393.ananya.patel@demo.net,+917800409588,Kolkata,West Bengal,Corporate,Prospect,2023-04-17 10:05:31,2026-11-15 17:57:24
+CUST01394,Kavya Mehta,customer1394.kavya.mehta@example.com,+917656053343,Ahmedabad,Gujarat,Enterprise,Active,2025-10-20 12:02:38,2026-11-26 16:25:57
+CUST01395,Diya Nair,customer1395.diya.nair@sample.org,+918680067714,Ahmedabad,Gujarat,Small Business,Active,2025-10-07 18:56:14,2026-11-01 04:31:02
+CUST01396,Ira Kapoor,customer1396.ira.kapoor@demo.net,+917483440795,Bhubaneswar,Odisha,Retail,Active,2025-02-01 09:32:58,2026-11-19 18:57:26
+CUST01397,Reyansh Gupta,customer1397.reyansh.gupta@example.com,+918735657685,Bengaluru,Karnataka,Corporate,Prospect,2024-02-11 12:56:26,2026-11-11 13:43:59
+CUST01398,Krishna Singh,customer1398.krishna.singh@sample.org,+919461659971,Kochi,Kerala,Retail,Active,2023-12-21 00:15:17,2026-11-09 02:49:59
+CUST01399,Ayaan Singh,customer1399.ayaan.singh@demo.net,+916968166983,Lucknow,Uttar Pradesh,Corporate,Active,2025-03-22 20:11:20,2026-11-28 06:17:43
+CUST01400,Krishna Sharma,customer1400.krishna.sharma@example.com,+916916293957,Chennai,Tamil Nadu,Small Business,Active,2026-08-15 12:47:42,2026-11-18 10:17:10
+CUST01401,Myra Verma,customer1401.myra.verma@sample.org,+918420178973,Lucknow,Uttar Pradesh,Corporate,Prospect,2024-08-15 11:31:31,2026-11-29 17:30:45
+CUST01402,Ananya Sharma,customer1402.ananya.sharma@demo.net,+919095721104,Chennai,Tamil Nadu,Small Business,Prospect,2025-05-06 11:14:52,2026-11-30 22:50:44
+CUST01403,Ayaan Dutta,customer1403.ayaan.dutta@example.com,+917740509247,Kolkata,West Bengal,Enterprise,Active,2024-02-10 01:02:02,2026-12-03 10:15:28
+CUST01404,Diya Verma,customer1404.diya.verma@sample.org,+918738629679,Kolkata,West Bengal,Enterprise,Inactive,2024-01-05 12:38:59,2026-11-04 15:55:36
+CUST01405,Priya Rao,customer1405.priya.rao@demo.net,+919091155247,Kolkata,West Bengal,Enterprise,Inactive,2023-03-31 02:08:08,2026-11-13 11:17:53
+CUST01406,Saanvi Khan,customer1406.saanvi.khan@example.com,+916027522559,Hyderabad,Telangana,Retail,Active,2026-10-18 21:59:49,2026-11-24 09:59:01
+CUST01407,Vivaan Chatterjee,customer1407.vivaan.chatterjee@sample.org,+917092888541,Lucknow,Uttar Pradesh,Small Business,Active,2023-07-21 14:09:37,2026-11-15 05:55:46
+CUST01408,Kavya Reddy,customer1408.kavya.reddy@demo.net,+919562869141,Kochi,Kerala,Corporate,Prospect,2026-11-01 16:26:10,2026-12-05 21:52:53
+CUST01409,Aditya Sharma,customer1409.aditya.sharma@example.com,+919653776296,Delhi,Delhi,Enterprise,Active,2025-04-01 22:38:19,2026-11-14 06:24:07
+CUST01410,Ishaan Rao,customer1410.ishaan.rao@sample.org,+918654522152,Jaipur,Rajasthan,Small Business,Active,2025-07-11 17:16:14,2026-11-09 20:35:30
+CUST01411,Saanvi Verma,customer1411.saanvi.verma@demo.net,+917903137547,Jaipur,Rajasthan,Small Business,Active,2024-11-20 11:58:04,2026-11-04 22:36:38
+CUST01412,Diya Reddy,customer1412.diya.reddy@example.com,+916608629801,Delhi,Delhi,Corporate,Active,2024-03-03 17:57:39,2026-11-01 01:28:23
+CUST01413,Krishna Gupta,customer1413.krishna.gupta@sample.org,+918560254488,Bengaluru,Karnataka,Small Business,Inactive,2024-03-02 11:39:01,2026-11-08 11:43:42
+CUST01414,Reyansh Sharma,customer1414.reyansh.sharma@demo.net,+917302136105,Ahmedabad,Gujarat,Enterprise,Inactive,2025-09-01 04:08:29,2026-11-05 03:26:56
+CUST01415,Ayaan Rao,customer1415.ayaan.rao@example.com,+916173025612,Bengaluru,Karnataka,Retail,Active,2026-02-08 17:26:26,2026-11-12 12:55:21
+CUST01416,Aarohi Kapoor,customer1416.aarohi.kapoor@sample.org,+918580592526,Chennai,Tamil Nadu,Small Business,Active,2026-03-30 07:17:27,2026-11-04 08:55:26
+CUST01417,Diya Kapoor,customer1417.diya.kapoor@demo.net,+918354656260,Kochi,Kerala,Corporate,Active,2024-05-30 14:27:45,2026-11-28 21:01:35
+CUST01418,Sai Sharma,customer1418.sai.sharma@example.com,+919788264418,Hyderabad,Telangana,Small Business,Active,2024-03-15 05:13:36,2026-12-02 01:35:08
+CUST01419,Aditya Patel,customer1419.aditya.patel@sample.org,+918687761188,Kolkata,West Bengal,Enterprise,Active,2025-02-17 18:07:16,2026-11-16 21:20:43
+CUST01420,Ayaan Jain,customer1420.ayaan.jain@demo.net,+918628893592,Pune,Maharashtra,Corporate,Active,2025-07-05 09:55:42,2026-11-26 10:12:38
+CUST01421,Aarav Mehta,customer1421.aarav.mehta@example.com,+919290129000,Kochi,Kerala,Enterprise,Prospect,2024-11-22 12:17:18,2026-11-20 23:06:21
+CUST01422,Priya Sen,customer1422.priya.sen@sample.org,+919435002035,Hyderabad,Telangana,Retail,Active,2026-04-02 14:51:03,2026-11-27 01:34:09
+CUST01423,Kavya Sen,customer1423.kavya.sen@demo.net,+918873761028,Delhi,Delhi,Corporate,Inactive,2024-12-13 05:20:24,2026-11-02 14:27:20
+CUST01424,Aarav Mukherjee,customer1424.aarav.mukherjee@example.com,+917257452613,Kolkata,West Bengal,Enterprise,Active,2023-01-17 11:25:24,2026-11-09 02:53:48
+CUST01425,Diya Sharma,customer1425.diya.sharma@sample.org,+919017272046,Lucknow,Uttar Pradesh,Small Business,Inactive,2023-03-16 15:07:50,2026-11-22 18:09:04
+CUST01426,Sai Kapoor,customer1426.sai.kapoor@demo.net,+919079893910,Bengaluru,Karnataka,Retail,Active,2026-06-20 14:56:01,2026-11-29 06:41:20
+CUST01427,Aarav Sharma,customer1427.aarav.sharma@example.com,+918524266170,Pune,Maharashtra,Enterprise,Prospect,2026-05-26 13:48:39,2026-12-03 23:10:24
+CUST01428,Sai Chatterjee,customer1428.sai.chatterjee@sample.org,+916453115308,Bhubaneswar,Odisha,Corporate,Active,2026-03-25 17:19:39,2026-11-18 13:29:08
+CUST01429,Diya Singh,customer1429.diya.singh@demo.net,+918928339800,Bengaluru,Karnataka,Retail,Active,2026-01-02 17:04:31,2026-11-04 23:08:38
+CUST01430,Krishna Dutta,customer1430.krishna.dutta@example.com,+918183851885,Mumbai,Maharashtra,Small Business,Active,2026-03-10 18:51:52,2026-11-14 20:07:10
+CUST01431,Saanvi Singh,customer1431.saanvi.singh@sample.org,+916831021797,Lucknow,Uttar Pradesh,Retail,Active,2026-03-11 12:17:17,2026-12-04 11:45:25
+CUST01432,Sai Singh,customer1432.sai.singh@demo.net,+916033354665,Hyderabad,Telangana,Small Business,Inactive,2026-08-20 08:08:49,2026-11-14 21:27:18
+CUST01433,Aditya Rao,customer1433.aditya.rao@example.com,+919045798061,Bhubaneswar,Odisha,Enterprise,Active,2024-03-11 20:49:05,2026-11-08 03:19:54
+CUST01434,Ishaan Rao,customer1434.ishaan.rao@sample.org,+916825795497,Pune,Maharashtra,Retail,Active,2023-07-07 17:44:21,2026-11-11 13:49:14
+CUST01435,Ishaan Mehta,customer1435.ishaan.mehta@demo.net,+917446864493,Mumbai,Maharashtra,Small Business,Active,2023-05-20 14:58:58,2026-11-05 06:58:50
+CUST01436,Aarav Das,customer1436.aarav.das@example.com,+917752441794,Delhi,Delhi,Small Business,Active,2025-05-01 12:15:52,2026-11-07 11:07:02
+CUST01437,Aarohi Verma,customer1437.aarohi.verma@sample.org,+919887854366,Pune,Maharashtra,Enterprise,Active,2023-04-24 17:42:17,2026-11-25 03:40:45
+CUST01438,Vihaan Das,customer1438.vihaan.das@demo.net,+917374661065,Kolkata,West Bengal,Corporate,Inactive,2026-04-05 23:12:50,2026-12-05 07:39:02
+CUST01439,Vihaan Patel,customer1439.vihaan.patel@example.com,+916628850127,Pune,Maharashtra,Small Business,Inactive,2026-01-03 21:07:44,2026-12-01 17:38:51
+CUST01440,Saanvi Banerjee,customer1440.saanvi.banerjee@sample.org,+917309470126,Chennai,Tamil Nadu,Retail,Active,2026-07-29 01:23:50,2026-11-07 21:19:21
+CUST01441,Krishna Verma,customer1441.krishna.verma@demo.net,+918266029801,Ahmedabad,Gujarat,Corporate,Active,2024-01-14 08:49:54,2026-11-09 03:35:18
+CUST01442,Aarav Jain,customer1442.aarav.jain@example.com,+919157567741,Lucknow,Uttar Pradesh,Retail,Inactive,2024-10-03 20:29:10,2026-11-21 03:27:02
+CUST01443,Vivaan Roy,customer1443.vivaan.roy@sample.org,+916672134562,Chennai,Tamil Nadu,Corporate,Active,2023-12-24 22:15:09,2026-11-14 08:32:49
+CUST01444,Aadhya Banerjee,customer1444.aadhya.banerjee@demo.net,+916530120046,Mumbai,Maharashtra,Retail,Inactive,2025-10-01 00:24:52,2026-11-25 01:25:30
+CUST01445,Priya Dutta,customer1445.priya.dutta@example.com,+916026700998,Kolkata,West Bengal,Small Business,Active,2023-07-26 01:51:21,2026-11-15 14:05:58
+CUST01446,Kavya Banerjee,customer1446.kavya.banerjee@sample.org,+918284560553,Kochi,Kerala,Corporate,Active,2025-11-24 12:19:04,2026-11-11 01:52:12
+CUST01447,Aarohi Nair,customer1447.aarohi.nair@demo.net,+919312824992,Bengaluru,Karnataka,Retail,Active,2025-01-25 14:43:21,2026-11-05 14:36:16
+CUST01448,Priya Mehta,customer1448.priya.mehta@example.com,+917765909683,Ahmedabad,Gujarat,Corporate,Prospect,2023-07-26 09:51:18,2026-11-14 17:57:26
+CUST01449,Aarohi Reddy,customer1449.aarohi.reddy@sample.org,+918971662959,Lucknow,Uttar Pradesh,Corporate,Prospect,2026-09-15 18:44:31,2026-12-05 07:30:39
+CUST01450,Diya Patel,customer1450.diya.patel@demo.net,+917710127672,Jaipur,Rajasthan,Retail,Active,2024-05-19 08:52:01,2026-11-11 16:50:57
+CUST01451,Ishaan Singh,customer1451.ishaan.singh@example.com,+918507330802,Hyderabad,Telangana,Small Business,Inactive,2024-08-12 03:07:06,2026-12-01 07:26:25
+CUST01452,Arjun Sen,customer1452.arjun.sen@sample.org,+916974549377,Lucknow,Uttar Pradesh,Small Business,Active,2025-10-31 19:21:45,2026-11-16 03:57:43
+CUST01453,Kavya Mukherjee,customer1453.kavya.mukherjee@demo.net,+919116762110,Jaipur,Rajasthan,Corporate,Active,2025-09-26 05:20:28,2026-11-14 05:55:14
+CUST01454,Kavya Iyer,customer1454.kavya.iyer@example.com,+918882789551,Mumbai,Maharashtra,Corporate,Active,2026-02-18 11:08:19,2026-12-02 01:31:30
+CUST01455,Aadhya Nair,customer1455.aadhya.nair@sample.org,+916889296334,Jaipur,Rajasthan,Small Business,Active,2023-06-25 19:53:57,2026-11-08 20:45:15
+CUST01456,Ira Mukherjee,customer1456.ira.mukherjee@demo.net,+918152067469,Kolkata,West Bengal,Corporate,Prospect,2025-09-02 11:28:34,2026-11-27 00:52:22
+CUST01457,Vivaan Chatterjee,customer1457.vivaan.chatterjee@example.com,+916011225559,Chennai,Tamil Nadu,Retail,Prospect,2025-07-08 11:01:45,2026-11-25 12:51:52
+CUST01458,Reyansh Verma,customer1458.reyansh.verma@sample.org,+917782125862,Lucknow,Uttar Pradesh,Corporate,Active,2026-07-19 08:23:40,2026-11-19 10:44:13
+CUST01459,Reyansh Gupta,customer1459.reyansh.gupta@demo.net,+917231471007,Delhi,Delhi,Corporate,Active,2023-12-30 02:59:46,2026-11-23 09:25:15
+CUST01460,Arjun Patel,customer1460.arjun.patel@example.com,+916193883618,Ahmedabad,Gujarat,Small Business,Prospect,2026-05-05 09:50:21,2026-11-29 13:00:21
+CUST01461,Saanvi Jain,customer1461.saanvi.jain@sample.org,+919989484378,Bengaluru,Karnataka,Enterprise,Inactive,2024-05-18 00:06:30,2026-11-11 21:45:02
+CUST01462,Kavya Dutta,customer1462.kavya.dutta@demo.net,+916606637002,Mumbai,Maharashtra,Corporate,Active,2023-07-01 21:33:58,2026-11-20 17:48:54
+CUST01463,Aarohi Reddy,customer1463.aarohi.reddy@example.com,+916164415121,Jaipur,Rajasthan,Small Business,Inactive,2023-04-02 19:11:03,2026-11-14 15:41:08
+CUST01464,Ayaan Sen,customer1464.ayaan.sen@sample.org,+919002150296,Delhi,Delhi,Corporate,Active,2025-03-24 21:15:10,2026-11-16 01:04:02
+CUST01465,Krishna Mukherjee,customer1465.krishna.mukherjee@demo.net,+919996855292,Chennai,Tamil Nadu,Enterprise,Active,2024-05-31 05:47:13,2026-11-22 21:20:06
+CUST01466,Priya Singh,customer1466.priya.singh@example.com,+918803179401,Ahmedabad,Gujarat,Corporate,Inactive,2024-12-02 12:49:17,2026-11-17 02:15:09
+CUST01467,Saanvi Nair,customer1467.saanvi.nair@sample.org,+918185627615,Hyderabad,Telangana,Retail,Active,2024-04-21 04:35:30,2026-11-14 14:44:02
+CUST01468,Aadhya Sen,customer1468.aadhya.sen@demo.net,+916833023024,Chennai,Tamil Nadu,Small Business,Active,2026-03-11 08:42:24,2026-11-22 03:47:20
+CUST01469,Ira Chatterjee,customer1469.ira.chatterjee@example.com,+919781380591,Chennai,Tamil Nadu,Enterprise,Prospect,2026-01-13 06:11:50,2026-12-03 09:29:50
+CUST01470,Aditya Mehta,customer1470.aditya.mehta@sample.org,+917658616881,Delhi,Delhi,Retail,Inactive,2026-03-21 12:34:21,2026-11-19 18:52:00
+CUST01471,Aarohi Iyer,customer1471.aarohi.iyer@demo.net,+919220140621,Chennai,Tamil Nadu,Corporate,Prospect,2025-04-01 07:39:53,2026-11-29 17:08:38
+CUST01472,Saanvi Jain,customer1472.saanvi.jain@example.com,+917011403663,Kolkata,West Bengal,Corporate,Inactive,2025-06-03 21:45:43,2026-11-05 07:27:43
+CUST01473,Ishaan Nair,customer1473.ishaan.nair@sample.org,+918455778098,Lucknow,Uttar Pradesh,Retail,Prospect,2023-02-20 18:20:52,2026-11-17 11:30:59
+CUST01474,Aarohi Iyer,customer1474.aarohi.iyer@demo.net,+917999832650,Ahmedabad,Gujarat,Small Business,Active,2026-02-25 05:16:33,2026-11-30 02:01:07
+CUST01475,Arjun Sen,customer1475.arjun.sen@example.com,+916037936579,Bhubaneswar,Odisha,Retail,Prospect,2025-03-17 03:40:05,2026-11-24 22:33:31
+CUST01476,Aarav Dutta,customer1476.aarav.dutta@sample.org,+918078732710,Bhubaneswar,Odisha,Small Business,Active,2025-12-23 02:15:38,2026-11-29 16:35:33
+CUST01477,Myra Roy,customer1477.myra.roy@demo.net,+918131925707,Pune,Maharashtra,Retail,Active,2024-01-23 15:16:13,2026-11-12 08:10:04
+CUST01478,Myra Chatterjee,customer1478.myra.chatterjee@example.com,+918399463935,Pune,Maharashtra,Corporate,Inactive,2024-01-16 04:12:03,2026-11-07 15:41:42
+CUST01479,Aditya Chatterjee,customer1479.aditya.chatterjee@sample.org,+917064484226,Pune,Maharashtra,Small Business,Inactive,2024-03-09 11:37:06,2026-11-12 22:51:38
+CUST01480,Ishaan Kapoor,customer1480.ishaan.kapoor@demo.net,+918056328856,Bengaluru,Karnataka,Enterprise,Active,2024-11-11 10:36:28,2026-12-05 15:35:34
+CUST01481,Krishna Mehta,customer1481.krishna.mehta@example.com,+918917413807,Kolkata,West Bengal,Corporate,Active,2026-03-14 10:33:39,2026-11-18 00:11:45
+CUST01482,Ishaan Roy,customer1482.ishaan.roy@sample.org,+919994089665,Chennai,Tamil Nadu,Retail,Prospect,2026-08-14 15:05:49,2026-11-07 00:49:49
+CUST01483,Sai Banerjee,customer1483.sai.banerjee@demo.net,+919400675342,Pune,Maharashtra,Retail,Active,2024-10-15 22:12:03,2026-11-02 16:58:33
+CUST01484,Ishaan Singh,customer1484.ishaan.singh@example.com,+918968567654,Jaipur,Rajasthan,Retail,Inactive,2023-02-09 09:27:54,2026-11-28 08:32:43
+CUST01485,Priya Sen,customer1485.priya.sen@sample.org,+918611070214,Bengaluru,Karnataka,Retail,Inactive,2024-10-25 06:23:53,2026-11-01 09:30:00
+CUST01486,Ananya Mukherjee,customer1486.ananya.mukherjee@demo.net,+916100004835,Hyderabad,Telangana,Enterprise,Active,2025-06-21 22:23:10,2026-11-01 02:26:41
+CUST01487,Ayaan Iyer,customer1487.ayaan.iyer@example.com,+918069831288,Pune,Maharashtra,Retail,Active,2024-07-15 20:06:34,2026-11-24 15:53:34
+CUST01488,Aarohi Singh,customer1488.aarohi.singh@sample.org,+919002474623,Hyderabad,Telangana,Retail,Inactive,2026-11-11 00:13:20,2026-11-13 10:57:31
+CUST01489,Saanvi Jain,customer1489.saanvi.jain@demo.net,+918005451892,Bengaluru,Karnataka,Retail,Active,2023-01-24 05:26:19,2026-12-01 23:33:21
+CUST01490,Diya Singh,customer1490.diya.singh@example.com,+919044213132,Jaipur,Rajasthan,Enterprise,Inactive,2023-07-18 17:13:00,2026-12-01 18:31:27
+CUST01491,Ayaan Roy,customer1491.ayaan.roy@sample.org,+918973563343,Delhi,Delhi,Enterprise,Prospect,2024-10-27 13:58:40,2026-11-28 05:31:43
+CUST01492,Aditya Mehta,customer1492.aditya.mehta@demo.net,+918207643841,Bengaluru,Karnataka,Corporate,Active,2026-08-11 14:39:09,2026-11-22 22:29:05
+CUST01493,Aarohi Rao,customer1493.aarohi.rao@example.com,+919016223329,Lucknow,Uttar Pradesh,Corporate,Active,2024-03-13 08:54:41,2026-11-28 13:09:42
+CUST01494,Diya Sharma,customer1494.diya.sharma@sample.org,+916122860673,Lucknow,Uttar Pradesh,Retail,Active,2025-10-14 07:56:09,2026-11-12 08:05:57
+CUST01495,Saanvi Jain,customer1495.saanvi.jain@demo.net,+918525232173,Ahmedabad,Gujarat,Corporate,Inactive,2026-06-25 08:48:05,2026-12-04 07:42:45
+CUST01496,Kavya Mukherjee,customer1496.kavya.mukherjee@example.com,+916586455381,Kochi,Kerala,Small Business,Inactive,2025-06-12 05:24:45,2026-11-09 20:23:19
+CUST01497,Aditya Chatterjee,customer1497.aditya.chatterjee@sample.org,+917071071079,Hyderabad,Telangana,Corporate,Active,2025-12-01 06:56:56,2026-11-19 03:55:14
+CUST01498,Arjun Mukherjee,customer1498.arjun.mukherjee@demo.net,+918278359103,Pune,Maharashtra,Enterprise,Active,2024-09-21 19:25:45,2026-11-13 04:22:52
+CUST01499,Aditya Mehta,customer1499.aditya.mehta@example.com,+918751037504,Jaipur,Rajasthan,Corporate,Active,2024-06-23 19:33:10,2026-11-15 15:58:05
+CUST01500,Ira Roy,customer1500.ira.roy@sample.org,+919020568125,Ahmedabad,Gujarat,Small Business,Active,2026-11-01 09:52:46,2026-11-08 13:55:11
+CUST01501,Saanvi Sharma,customer1501.saanvi.sharma@demo.net,+916426258549,Hyderabad,Telangana,Corporate,Inactive,2025-01-01 12:00:39,2026-11-19 16:55:41
+CUST01502,Riya Gupta,customer1502.riya.gupta@example.com,+916210164004,Mumbai,Maharashtra,Corporate,Active,2023-10-24 22:41:50,2026-11-30 00:54:40
+CUST01503,Arjun Reddy,customer1503.arjun.reddy@sample.org,+918754518390,Bhubaneswar,Odisha,Retail,Active,2026-06-27 18:32:00,2026-11-27 16:03:14
+CUST01504,Krishna Roy,customer1504.krishna.roy@demo.net,+918324910707,Bengaluru,Karnataka,Corporate,Prospect,2026-06-11 17:29:29,2026-12-01 09:45:45
+CUST01505,Aarohi Roy,customer1505.aarohi.roy@example.com,+918661544829,Jaipur,Rajasthan,Small Business,Active,2023-04-15 08:44:16,2026-11-10 05:32:35
+CUST01506,Ira Patel,customer1506.ira.patel@sample.org,+918548584589,Chennai,Tamil Nadu,Enterprise,Active,2023-01-29 01:01:49,2026-11-23 17:13:15
+CUST01507,Ananya Sharma,customer1507.ananya.sharma@demo.net,+916780479697,Kolkata,West Bengal,Corporate,Active,2026-10-16 16:11:34,2026-11-13 05:08:17
+CUST01508,Saanvi Banerjee,customer1508.saanvi.banerjee@example.com,+918864796636,Chennai,Tamil Nadu,Enterprise,Inactive,2023-01-15 13:10:40,2026-11-10 04:32:07
+CUST01509,Aarav Jain,customer1509.aarav.jain@sample.org,+919338848388,Kochi,Kerala,Small Business,Active,2024-08-09 12:09:21,2026-11-12 06:30:10
+CUST01510,Sai Reddy,customer1510.sai.reddy@demo.net,+918348250591,Kochi,Kerala,Small Business,Active,2025-12-13 11:52:40,2026-11-19 17:07:35
+CUST01511,Arjun Khan,customer1511.arjun.khan@example.com,+916687619306,Chennai,Tamil Nadu,Enterprise,Active,2025-11-22 15:34:38,2026-11-12 12:24:36
+CUST01512,Aditya Jain,customer1512.aditya.jain@sample.org,+916196943098,Jaipur,Rajasthan,Corporate,Active,2025-05-01 05:34:54,2026-12-01 01:34:04
+CUST01513,Sai Sen,customer1513.sai.sen@demo.net,+916294091329,Pune,Maharashtra,Enterprise,Prospect,2024-10-30 14:47:11,2026-11-26 05:55:47
+CUST01514,Reyansh Khan,customer1514.reyansh.khan@example.com,+918910575392,Kolkata,West Bengal,Retail,Active,2024-11-19 16:53:37,2026-12-02 10:19:16
+CUST01515,Krishna Rao,customer1515.krishna.rao@sample.org,+917205795565,Lucknow,Uttar Pradesh,Enterprise,Inactive,2023-12-21 10:20:40,2026-11-13 23:17:04
+CUST01516,Krishna Gupta,customer1516.krishna.gupta@demo.net,+918287547321,Lucknow,Uttar Pradesh,Small Business,Active,2024-07-29 09:33:12,2026-11-28 04:17:10
+CUST01517,Aditya Jain,customer1517.aditya.jain@example.com,+917429347581,Ahmedabad,Gujarat,Retail,Active,2025-08-11 03:35:25,2026-11-01 19:46:53
+CUST01518,Aarohi Singh,customer1518.aarohi.singh@sample.org,+916065767477,Chennai,Tamil Nadu,Small Business,Inactive,2025-10-27 18:15:42,2026-11-26 16:41:21
+CUST01519,Krishna Gupta,customer1519.krishna.gupta@demo.net,+917814853321,Hyderabad,Telangana,Corporate,Active,2025-11-28 07:22:52,2026-11-29 16:13:27
+CUST01520,Ayaan Das,customer1520.ayaan.das@example.com,+919427129318,Mumbai,Maharashtra,Enterprise,Active,2026-09-21 01:08:31,2026-11-06 14:41:39
+CUST01521,Aarav Sen,customer1521.aarav.sen@sample.org,+916854834325,Bhubaneswar,Odisha,Enterprise,Active,2024-01-02 19:14:29,2026-11-10 01:22:51
+CUST01522,Aditya Chatterjee,customer1522.aditya.chatterjee@demo.net,+919301605128,Delhi,Delhi,Enterprise,Active,2025-11-12 08:17:16,2026-11-19 00:37:47
+CUST01523,Krishna Reddy,customer1523.krishna.reddy@example.com,+919985027569,Hyderabad,Telangana,Retail,Active,2024-10-13 06:17:44,2026-11-22 01:56:39
+CUST01524,Aarohi Nair,customer1524.aarohi.nair@sample.org,+916401542387,Hyderabad,Telangana,Small Business,Prospect,2026-05-08 21:10:55,2026-11-16 02:13:35
+CUST01525,Vihaan Kapoor,customer1525.vihaan.kapoor@demo.net,+918187248839,Lucknow,Uttar Pradesh,Retail,Inactive,2024-02-12 23:08:47,2026-11-02 02:16:12
+CUST01526,Ishaan Rao,customer1526.ishaan.rao@example.com,+918216147275,Mumbai,Maharashtra,Small Business,Active,2025-08-04 18:31:19,2026-11-13 07:09:38
+CUST01527,Myra Mukherjee,customer1527.myra.mukherjee@sample.org,+916590560533,Ahmedabad,Gujarat,Corporate,Active,2024-09-25 03:08:03,2026-11-27 06:25:53
+CUST01528,Aarohi Das,customer1528.aarohi.das@demo.net,+918877762876,Jaipur,Rajasthan,Small Business,Active,2024-01-02 02:30:20,2026-11-10 12:42:08
+CUST01529,Sai Iyer,customer1529.sai.iyer@example.com,+917710818970,Chennai,Tamil Nadu,Retail,Active,2024-10-12 19:33:46,2026-11-16 04:45:42
+CUST01530,Vivaan Kapoor,customer1530.vivaan.kapoor@sample.org,+919834505558,Mumbai,Maharashtra,Retail,Active,2026-07-05 04:27:20,2026-11-16 01:38:47
+CUST01531,Ananya Khan,customer1531.ananya.khan@demo.net,+919648820888,Jaipur,Rajasthan,Corporate,Active,2023-10-27 23:41:01,2026-11-22 06:08:02
+CUST01532,Vihaan Roy,customer1532.vihaan.roy@example.com,+918476639458,Bhubaneswar,Odisha,Small Business,Prospect,2025-08-25 22:53:38,2026-11-10 13:40:00
+CUST01533,Vivaan Sharma,customer1533.vivaan.sharma@sample.org,+916663789075,Ahmedabad,Gujarat,Corporate,Active,2026-05-26 13:24:18,2026-11-16 05:20:52
+CUST01534,Aarohi Rao,customer1534.aarohi.rao@demo.net,+917338102229,Delhi,Delhi,Small Business,Active,2026-11-07 10:14:40,2026-11-28 11:34:47
+CUST01535,Ayaan Banerjee,customer1535.ayaan.banerjee@example.com,+917410221700,Hyderabad,Telangana,Corporate,Prospect,2024-02-14 05:38:21,2026-11-21 09:14:25
+CUST01536,Myra Singh,customer1536.myra.singh@sample.org,+916765153878,Pune,Maharashtra,Enterprise,Active,2023-08-20 05:56:14,2026-12-02 11:03:28
+CUST01537,Myra Dutta,customer1537.myra.dutta@demo.net,+919820211968,Kochi,Kerala,Small Business,Active,2025-07-07 12:42:53,2026-12-05 17:48:45
+CUST01538,Sai Rao,customer1538.sai.rao@example.com,+916814657993,Delhi,Delhi,Enterprise,Prospect,2026-04-14 18:54:34,2026-12-03 05:08:29
+CUST01539,Diya Mehta,customer1539.diya.mehta@sample.org,+918104402076,Hyderabad,Telangana,Corporate,Active,2025-01-31 03:07:14,2026-11-05 05:01:03
+CUST01540,Aditya Mukherjee,customer1540.aditya.mukherjee@demo.net,+918137411140,Hyderabad,Telangana,Enterprise,Active,2026-01-21 15:05:46,2026-11-26 07:26:56
+CUST01541,Aarav Gupta,customer1541.aarav.gupta@example.com,+916893326855,Ahmedabad,Gujarat,Enterprise,Active,2025-03-02 09:49:01,2026-11-04 15:24:50
+CUST01542,Aarohi Sharma,customer1542.aarohi.sharma@sample.org,+918629651615,Jaipur,Rajasthan,Enterprise,Active,2024-09-11 10:26:01,2026-11-27 21:34:14
+CUST01543,Diya Rao,customer1543.diya.rao@demo.net,+919300316646,Delhi,Delhi,Enterprise,Active,2023-07-25 00:43:29,2026-11-23 22:13:10
+CUST01544,Ananya Gupta,customer1544.ananya.gupta@example.com,+918144160795,Ahmedabad,Gujarat,Small Business,Inactive,2026-06-14 09:23:17,2026-11-11 18:00:17
+CUST01545,Kavya Mukherjee,customer1545.kavya.mukherjee@sample.org,+917958468464,Lucknow,Uttar Pradesh,Retail,Active,2025-02-05 00:22:22,2026-11-02 08:02:48
+CUST01546,Aarohi Sharma,customer1546.aarohi.sharma@demo.net,+917712471965,Delhi,Delhi,Small Business,Prospect,2023-11-17 18:33:09,2026-11-09 04:28:38
+CUST01547,Aarohi Sen,customer1547.aarohi.sen@example.com,+919840060871,Kochi,Kerala,Retail,Active,2025-08-24 06:50:01,2026-11-25 20:01:44
+CUST01548,Saanvi Dutta,customer1548.saanvi.dutta@sample.org,+917068880947,Bengaluru,Karnataka,Corporate,Active,2025-03-11 11:20:19,2026-11-12 12:37:29
+CUST01549,Aarohi Sharma,customer1549.aarohi.sharma@demo.net,+919184464667,Chennai,Tamil Nadu,Retail,Active,2023-08-19 14:42:52,2026-11-16 16:43:35
+CUST01550,Arjun Mukherjee,customer1550.arjun.mukherjee@example.com,+919075003204,Jaipur,Rajasthan,Retail,Inactive,2024-09-21 19:25:55,2026-11-15 11:04:10
+CUST01551,Riya Chatterjee,customer1551.riya.chatterjee@sample.org,+919076668852,Hyderabad,Telangana,Retail,Inactive,2024-05-30 07:10:39,2026-11-13 23:24:53
+CUST01552,Aadhya Dutta,customer1552.aadhya.dutta@demo.net,+918728133721,Lucknow,Uttar Pradesh,Corporate,Prospect,2026-01-20 02:06:39,2026-11-25 05:29:31
+CUST01553,Vihaan Iyer,customer1553.vihaan.iyer@example.com,+917314973661,Hyderabad,Telangana,Retail,Active,2023-12-09 00:54:02,2026-11-24 03:38:03
+CUST01554,Aadhya Chatterjee,customer1554.aadhya.chatterjee@sample.org,+917665299295,Hyderabad,Telangana,Enterprise,Active,2024-12-01 11:30:56,2026-11-30 12:37:20
+CUST01555,Ira Patel,customer1555.ira.patel@demo.net,+918596894234,Kolkata,West Bengal,Enterprise,Inactive,2025-05-30 01:06:02,2026-11-10 07:28:36
+CUST01556,Ira Nair,customer1556.ira.nair@example.com,+917608487159,Ahmedabad,Gujarat,Enterprise,Active,2024-09-05 23:02:18,2026-11-06 13:30:22
+CUST01557,Aadhya Singh,customer1557.aadhya.singh@sample.org,+918982735618,Delhi,Delhi,Retail,Active,2025-04-03 22:07:31,2026-11-07 19:36:03
+CUST01558,Riya Khan,customer1558.riya.khan@demo.net,+916151021872,Ahmedabad,Gujarat,Retail,Prospect,2025-12-07 11:33:03,2026-11-11 01:26:32
+CUST01559,Myra Jain,customer1559.myra.jain@example.com,+918924870159,Chennai,Tamil Nadu,Enterprise,Active,2024-04-28 18:36:59,2026-11-13 00:33:29
+CUST01560,Priya Khan,customer1560.priya.khan@sample.org,+916441489415,Kochi,Kerala,Enterprise,Active,2024-01-22 12:15:14,2026-11-14 09:27:19
+CUST01561,Arjun Reddy,customer1561.arjun.reddy@demo.net,+917911097673,Mumbai,Maharashtra,Retail,Active,2025-01-17 10:51:02,2026-11-01 19:01:08
+CUST01562,Saanvi Singh,customer1562.saanvi.singh@example.com,+917544016956,Hyderabad,Telangana,Retail,Prospect,2023-05-10 18:23:42,2026-11-15 18:45:03
+CUST01563,Ira Singh,customer1563.ira.singh@sample.org,+916769590540,Kochi,Kerala,Corporate,Active,2023-07-19 04:31:59,2026-12-04 02:33:10
+CUST01564,Ananya Gupta,customer1564.ananya.gupta@demo.net,+917556548575,Chennai,Tamil Nadu,Retail,Inactive,2023-08-15 04:46:07,2026-11-16 06:51:49
+CUST01565,Ananya Verma,customer1565.ananya.verma@example.com,+919117156440,Kochi,Kerala,Retail,Prospect,2023-10-29 18:05:31,2026-11-28 12:35:21
+CUST01566,Saanvi Mukherjee,customer1566.saanvi.mukherjee@sample.org,+918626333657,Bengaluru,Karnataka,Enterprise,Active,2026-02-15 09:07:04,2026-11-27 20:00:33
+CUST01567,Aditya Mehta,customer1567.aditya.mehta@demo.net,+917727067504,Delhi,Delhi,Corporate,Active,2024-03-28 11:38:15,2026-11-22 12:23:26
+CUST01568,Vivaan Roy,customer1568.vivaan.roy@example.com,+918661500557,Mumbai,Maharashtra,Corporate,Active,2025-01-04 02:55:28,2026-11-08 06:24:20
+CUST01569,Diya Nair,customer1569.diya.nair@sample.org,+917908577204,Kochi,Kerala,Enterprise,Active,2024-08-01 05:27:10,2026-11-24 14:18:19
+CUST01570,Vivaan Jain,customer1570.vivaan.jain@demo.net,+916588953734,Jaipur,Rajasthan,Enterprise,Active,2025-11-21 11:58:17,2026-11-13 00:03:35
+CUST01571,Vivaan Mukherjee,customer1571.vivaan.mukherjee@example.com,+918541239915,Bhubaneswar,Odisha,Corporate,Active,2026-10-24 04:11:57,2026-11-15 20:39:37
+CUST01572,Priya Mukherjee,customer1572.priya.mukherjee@sample.org,+917204111773,Kochi,Kerala,Small Business,Active,2025-08-12 15:02:38,2026-11-29 08:19:58
+CUST01573,Sai Gupta,customer1573.sai.gupta@demo.net,+917788786473,Jaipur,Rajasthan,Small Business,Active,2026-11-14 01:48:14,2026-11-08 09:15:50
+CUST01574,Priya Chatterjee,customer1574.priya.chatterjee@example.com,+919397321276,Ahmedabad,Gujarat,Enterprise,Inactive,2026-05-20 09:01:54,2026-12-01 09:28:53
+CUST01575,Myra Sharma,customer1575.myra.sharma@sample.org,+918518930993,Kolkata,West Bengal,Retail,Prospect,2023-07-21 18:33:43,2026-12-04 17:16:48
+CUST01576,Aarav Sharma,customer1576.aarav.sharma@demo.net,+918104364392,Delhi,Delhi,Retail,Prospect,2024-12-06 23:01:36,2026-11-09 18:47:01
+CUST01577,Krishna Khan,customer1577.krishna.khan@example.com,+916056969837,Delhi,Delhi,Small Business,Active,2024-05-22 19:49:00,2026-11-13 02:09:44
+CUST01578,Aditya Rao,customer1578.aditya.rao@sample.org,+918866995079,Bhubaneswar,Odisha,Corporate,Active,2024-11-13 17:46:44,2026-11-20 02:41:31
+CUST01579,Vihaan Khan,customer1579.vihaan.khan@demo.net,+917646405667,Kochi,Kerala,Enterprise,Inactive,2025-08-17 23:29:15,2026-11-04 17:42:21
+CUST01580,Vihaan Nair,customer1580.vihaan.nair@example.com,+919777411195,Delhi,Delhi,Enterprise,Active,2023-10-12 13:18:55,2026-11-08 11:01:46
+CUST01581,Aditya Patel,customer1581.aditya.patel@sample.org,+918141346959,Mumbai,Maharashtra,Corporate,Active,2025-03-31 03:29:18,2026-11-26 09:05:54
+CUST01582,Aarohi Patel,customer1582.aarohi.patel@demo.net,+918413274012,Kochi,Kerala,Corporate,Inactive,2023-09-13 11:13:30,2026-11-24 00:59:03
+CUST01583,Krishna Patel,customer1583.krishna.patel@example.com,+916973153466,Kolkata,West Bengal,Retail,Active,2024-02-13 12:08:19,2026-11-28 12:21:38
+CUST01584,Aarohi Khan,customer1584.aarohi.khan@sample.org,+916913709197,Kolkata,West Bengal,Small Business,Active,2025-04-18 05:46:26,2026-11-21 22:59:57
+CUST01585,Arjun Jain,customer1585.arjun.jain@demo.net,+917448769296,Mumbai,Maharashtra,Retail,Active,2026-02-18 16:30:07,2026-12-02 08:40:22
+CUST01586,Ananya Banerjee,customer1586.ananya.banerjee@example.com,+916280790934,Delhi,Delhi,Retail,Prospect,2023-03-22 20:08:14,2026-12-03 19:27:43
+CUST01587,Aadhya Kapoor,customer1587.aadhya.kapoor@sample.org,+917704104357,Pune,Maharashtra,Small Business,Prospect,2023-01-10 18:27:09,2026-11-05 19:19:05
+CUST01588,Aarohi Sen,customer1588.aarohi.sen@demo.net,+919379969953,Kochi,Kerala,Small Business,Active,2023-11-29 06:34:16,2026-11-28 02:26:17
+CUST01589,Aadhya Roy,customer1589.aadhya.roy@example.com,+918719335019,Chennai,Tamil Nadu,Enterprise,Active,2026-03-16 18:07:52,2026-11-24 13:32:05
+CUST01590,Aarohi Das,customer1590.aarohi.das@sample.org,+918063751709,Delhi,Delhi,Enterprise,Prospect,2023-05-06 03:06:15,2026-11-16 03:51:33
+CUST01591,Ayaan Reddy,customer1591.ayaan.reddy@demo.net,+916182307296,Lucknow,Uttar Pradesh,Enterprise,Prospect,2025-05-19 11:15:29,2026-11-26 06:46:28
+CUST01592,Aditya Mehta,customer1592.aditya.mehta@example.com,+919195180437,Jaipur,Rajasthan,Small Business,Active,2023-02-15 05:41:00,2026-11-17 13:06:59
+CUST01593,Diya Chatterjee,customer1593.diya.chatterjee@sample.org,+917864870782,Hyderabad,Telangana,Small Business,Active,2026-03-31 00:58:50,2026-11-22 12:29:38
+CUST01594,Ananya Banerjee,customer1594.ananya.banerjee@demo.net,+918809038325,Kochi,Kerala,Enterprise,Active,2026-08-12 15:44:22,2026-11-28 00:10:04
+CUST01595,Krishna Rao,customer1595.krishna.rao@example.com,+917270447314,Mumbai,Maharashtra,Enterprise,Active,2024-02-04 10:35:04,2026-11-11 00:41:44
+CUST01596,Priya Sharma,customer1596.priya.sharma@sample.org,+918286235022,Lucknow,Uttar Pradesh,Small Business,Prospect,2023-06-07 01:52:12,2026-11-15 08:02:50
+CUST01597,Ananya Dutta,customer1597.ananya.dutta@demo.net,+918420192707,Mumbai,Maharashtra,Corporate,Active,2025-10-16 07:57:44,2026-11-14 18:02:11
+CUST01598,Vivaan Verma,customer1598.vivaan.verma@example.com,+919198207615,Bengaluru,Karnataka,Corporate,Prospect,2025-05-21 02:57:42,2026-11-07 15:50:11
+CUST01599,Arjun Patel,customer1599.arjun.patel@sample.org,+918793255929,Jaipur,Rajasthan,Retail,Prospect,2023-07-27 06:02:08,2026-11-22 14:48:26
+CUST01600,Riya Mukherjee,customer1600.riya.mukherjee@demo.net,+919478141539,Hyderabad,Telangana,Enterprise,Prospect,2024-10-22 19:45:05,2026-11-06 15:10:49
+CUST01601,Krishna Sharma,customer1601.krishna.sharma@example.com,+919179672613,Hyderabad,Telangana,Corporate,Active,2025-06-29 09:17:04,2026-11-16 14:09:21
+CUST01602,Aarohi Chatterjee,customer1602.aarohi.chatterjee@sample.org,+917038864065,Pune,Maharashtra,Enterprise,Active,2025-06-01 02:39:04,2026-11-17 18:59:05
+CUST01603,Aarohi Singh,customer1603.aarohi.singh@demo.net,+919981433769,Ahmedabad,Gujarat,Retail,Active,2025-08-21 17:29:11,2026-11-06 18:24:20
+CUST01604,Ira Patel,customer1604.ira.patel@example.com,+919135572215,Mumbai,Maharashtra,Small Business,Prospect,2023-01-26 21:56:24,2026-11-03 16:26:26
+CUST01605,Ananya Roy,customer1605.ananya.roy@sample.org,+917986134506,Kolkata,West Bengal,Retail,Active,2026-10-31 00:55:45,2026-11-12 20:32:56
+CUST01606,Ira Dutta,customer1606.ira.dutta@demo.net,+917520846394,Delhi,Delhi,Retail,Active,2026-09-18 06:37:54,2026-11-02 09:44:21
+CUST01607,Ananya Singh,customer1607.ananya.singh@example.com,+916451350217,Chennai,Tamil Nadu,Retail,Inactive,2023-01-19 22:35:09,2026-11-21 15:39:59
+CUST01608,Ishaan Singh,customer1608.ishaan.singh@sample.org,+917066549244,Kolkata,West Bengal,Small Business,Active,2026-01-20 21:39:42,2026-12-04 04:54:20
+CUST01609,Vivaan Khan,customer1609.vivaan.khan@demo.net,+919361156388,Delhi,Delhi,Enterprise,Active,2025-05-21 23:57:21,2026-11-18 20:15:01
+CUST01610,Reyansh Sharma,customer1610.reyansh.sharma@example.com,+916800567114,Mumbai,Maharashtra,Retail,Active,2025-08-07 20:26:45,2026-12-04 17:44:43
+CUST01611,Ira Gupta,customer1611.ira.gupta@sample.org,+919350871245,Pune,Maharashtra,Retail,Inactive,2026-05-16 14:39:08,2026-11-06 01:42:02
+CUST01612,Priya Mukherjee,customer1612.priya.mukherjee@demo.net,+918722997283,Chennai,Tamil Nadu,Corporate,Inactive,2023-04-11 09:33:00,2026-11-03 15:37:05
+CUST01613,Arjun Roy,customer1613.arjun.roy@example.com,+918815988335,Mumbai,Maharashtra,Enterprise,Active,2024-09-18 21:24:05,2026-11-01 06:54:45
+CUST01614,Aarav Patel,customer1614.aarav.patel@sample.org,+916273258208,Lucknow,Uttar Pradesh,Retail,Active,2023-12-04 15:24:39,2026-11-24 04:15:29
+CUST01615,Ananya Banerjee,customer1615.ananya.banerjee@demo.net,+916721453299,Chennai,Tamil Nadu,Small Business,Active,2024-05-02 19:56:10,2026-11-28 09:36:26
+CUST01616,Vivaan Kapoor,customer1616.vivaan.kapoor@example.com,+916049432868,Pune,Maharashtra,Corporate,Active,2023-10-03 07:10:00,2026-11-20 17:44:26
+CUST01617,Vihaan Kapoor,customer1617.vihaan.kapoor@sample.org,+918834397050,Chennai,Tamil Nadu,Enterprise,Prospect,2025-01-31 13:23:38,2026-12-05 10:02:56
+CUST01618,Ananya Verma,customer1618.ananya.verma@demo.net,+918569394107,Bengaluru,Karnataka,Corporate,Inactive,2024-12-20 14:48:24,2026-11-14 21:10:11
+CUST01619,Ayaan Chatterjee,customer1619.ayaan.chatterjee@example.com,+919029341310,Bengaluru,Karnataka,Retail,Prospect,2023-03-11 09:23:18,2026-12-03 17:40:43
+CUST01620,Aarav Chatterjee,customer1620.aarav.chatterjee@sample.org,+919118547132,Kolkata,West Bengal,Retail,Prospect,2025-11-08 04:35:37,2026-11-04 10:28:10
+CUST01621,Ira Patel,customer1621.ira.patel@demo.net,+916401760528,Delhi,Delhi,Small Business,Active,2025-05-27 16:01:53,2026-11-15 08:37:19
+CUST01622,Riya Nair,customer1622.riya.nair@example.com,+917689603355,Bhubaneswar,Odisha,Corporate,Active,2025-02-07 01:21:19,2026-11-13 04:52:11
+CUST01623,Ayaan Roy,customer1623.ayaan.roy@sample.org,+919085505910,Lucknow,Uttar Pradesh,Small Business,Active,2025-08-09 03:31:58,2026-11-03 00:57:56
+CUST01624,Diya Jain,customer1624.diya.jain@demo.net,+919111323501,Pune,Maharashtra,Retail,Active,2025-01-02 08:17:55,2026-12-01 04:23:32
+CUST01625,Ira Iyer,customer1625.ira.iyer@example.com,+916460324443,Mumbai,Maharashtra,Corporate,Active,2023-03-30 06:25:12,2026-11-16 19:07:25
+CUST01626,Aarav Gupta,customer1626.aarav.gupta@sample.org,+919365490883,Pune,Maharashtra,Small Business,Active,2026-04-25 20:54:47,2026-11-23 10:40:27
+CUST01627,Krishna Nair,customer1627.krishna.nair@demo.net,+916867398670,Hyderabad,Telangana,Enterprise,Active,2026-01-25 02:53:16,2026-11-04 08:26:40
+CUST01628,Krishna Nair,customer1628.krishna.nair@example.com,+918092853892,Ahmedabad,Gujarat,Enterprise,Prospect,2026-05-06 19:53:35,2026-11-25 05:39:16
+CUST01629,Ananya Dutta,customer1629.ananya.dutta@sample.org,+918339749528,Ahmedabad,Gujarat,Enterprise,Active,2024-11-11 21:02:44,2026-11-21 16:29:50
+CUST01630,Ananya Nair,customer1630.ananya.nair@demo.net,+918849494884,Lucknow,Uttar Pradesh,Retail,Prospect,2023-12-01 05:58:42,2026-11-14 13:59:20
+CUST01631,Ira Jain,customer1631.ira.jain@example.com,+918753700183,Pune,Maharashtra,Small Business,Active,2026-06-24 01:21:44,2026-11-10 06:40:17
+CUST01632,Kavya Sharma,customer1632.kavya.sharma@sample.org,+918707060665,Lucknow,Uttar Pradesh,Enterprise,Prospect,2025-04-19 09:33:36,2026-12-03 04:28:24
+CUST01633,Ira Mehta,customer1633.ira.mehta@demo.net,+916712036535,Chennai,Tamil Nadu,Corporate,Inactive,2023-11-16 07:26:22,2026-12-03 14:26:58
+CUST01634,Myra Mukherjee,customer1634.myra.mukherjee@example.com,+919436518010,Ahmedabad,Gujarat,Corporate,Active,2024-02-19 03:59:30,2026-11-30 15:31:49
+CUST01635,Kavya Dutta,customer1635.kavya.dutta@sample.org,+917473194060,Kochi,Kerala,Enterprise,Inactive,2023-08-19 22:54:09,2026-11-28 02:42:13
+CUST01636,Ayaan Nair,customer1636.ayaan.nair@demo.net,+917723302828,Lucknow,Uttar Pradesh,Small Business,Active,2023-08-27 12:36:34,2026-11-08 23:03:55
+CUST01637,Ishaan Rao,customer1637.ishaan.rao@example.com,+919125514977,Pune,Maharashtra,Enterprise,Prospect,2026-11-22 21:08:18,2026-12-04 16:15:38
+CUST01638,Aditya Jain,customer1638.aditya.jain@sample.org,+916173939358,Kochi,Kerala,Small Business,Active,2024-04-29 15:31:45,2026-11-25 16:42:31
+CUST01639,Priya Reddy,customer1639.priya.reddy@demo.net,+916137725747,Mumbai,Maharashtra,Enterprise,Prospect,2025-08-30 04:06:45,2026-11-28 21:35:36
+CUST01640,Priya Nair,customer1640.priya.nair@example.com,+917288354100,Chennai,Tamil Nadu,Enterprise,Prospect,2026-04-02 12:34:08,2026-11-22 00:45:43
+CUST01641,Sai Banerjee,customer1641.sai.banerjee@sample.org,+917459809938,Ahmedabad,Gujarat,Small Business,Active,2025-08-09 12:44:54,2026-11-19 02:49:36
+CUST01642,Diya Reddy,customer1642.diya.reddy@demo.net,+919441320183,Mumbai,Maharashtra,Enterprise,Inactive,2025-07-12 22:12:54,2026-11-11 22:25:15
+CUST01643,Aarohi Jain,customer1643.aarohi.jain@example.com,+919326986688,Ahmedabad,Gujarat,Corporate,Active,2024-10-06 10:24:47,2026-11-01 11:07:50
+CUST01644,Kavya Reddy,customer1644.kavya.reddy@sample.org,+917050705170,Lucknow,Uttar Pradesh,Retail,Active,2023-12-15 18:19:30,2026-11-23 09:18:33
+CUST01645,Aadhya Banerjee,customer1645.aadhya.banerjee@demo.net,+916379681157,Lucknow,Uttar Pradesh,Corporate,Active,2024-11-29 22:26:56,2026-11-25 01:51:29
+CUST01646,Aarohi Mehta,customer1646.aarohi.mehta@example.com,+916178435211,Ahmedabad,Gujarat,Retail,Inactive,2024-10-22 01:34:30,2026-11-03 23:08:58
+CUST01647,Ishaan Mehta,customer1647.ishaan.mehta@sample.org,+919504989540,Delhi,Delhi,Enterprise,Prospect,2023-10-25 13:38:02,2026-11-21 07:36:49
+CUST01648,Reyansh Reddy,customer1648.reyansh.reddy@demo.net,+917164843820,Pune,Maharashtra,Retail,Inactive,2026-05-03 14:49:06,2026-11-29 07:09:37
+CUST01649,Reyansh Das,customer1649.reyansh.das@example.com,+919823864874,Kochi,Kerala,Small Business,Inactive,2023-02-25 21:02:45,2026-11-27 18:54:19
+CUST01650,Aarav Mukherjee,customer1650.aarav.mukherjee@sample.org,+917837989103,Delhi,Delhi,Corporate,Active,2026-10-02 03:49:56,2026-11-15 12:33:50
+CUST01651,Riya Banerjee,customer1651.riya.banerjee@demo.net,+917423392103,Jaipur,Rajasthan,Retail,Prospect,2023-04-08 00:40:58,2026-11-15 15:52:07
+CUST01652,Vihaan Roy,customer1652.vihaan.roy@example.com,+916782796269,Kochi,Kerala,Retail,Inactive,2025-06-24 23:03:26,2026-11-27 02:36:26
+CUST01653,Reyansh Nair,customer1653.reyansh.nair@sample.org,+918006489857,Lucknow,Uttar Pradesh,Enterprise,Inactive,2026-09-28 03:15:34,2026-11-12 16:12:50
+CUST01654,Diya Iyer,customer1654.diya.iyer@demo.net,+918762667261,Hyderabad,Telangana,Retail,Active,2025-07-13 21:08:39,2026-11-24 16:03:13
+CUST01655,Aadhya Khan,customer1655.aadhya.khan@example.com,+918723333461,Pune,Maharashtra,Enterprise,Active,2025-10-24 01:50:17,2026-11-04 20:46:26
+CUST01656,Aarav Khan,customer1656.aarav.khan@sample.org,+919970524321,Chennai,Tamil Nadu,Enterprise,Active,2023-10-20 01:26:20,2026-12-04 22:22:04
+CUST01657,Ira Das,customer1657.ira.das@demo.net,+918941278064,Ahmedabad,Gujarat,Small Business,Inactive,2026-10-15 13:14:11,2026-11-03 19:55:00
+CUST01658,Diya Chatterjee,customer1658.diya.chatterjee@example.com,+919759045088,Ahmedabad,Gujarat,Enterprise,Active,2023-04-12 12:10:34,2026-11-11 17:24:39
+CUST01659,Krishna Reddy,customer1659.krishna.reddy@sample.org,+919386742699,Bhubaneswar,Odisha,Retail,Prospect,2025-11-15 19:47:55,2026-11-20 16:47:02
+CUST01660,Aarav Banerjee,customer1660.aarav.banerjee@demo.net,+916910382142,Lucknow,Uttar Pradesh,Small Business,Active,2025-04-20 23:13:16,2026-11-24 18:21:17
+CUST01661,Sai Verma,customer1661.sai.verma@example.com,+919288704299,Chennai,Tamil Nadu,Small Business,Active,2024-05-06 04:05:28,2026-11-20 15:12:03
+CUST01662,Vivaan Mehta,customer1662.vivaan.mehta@sample.org,+916095499164,Bengaluru,Karnataka,Corporate,Inactive,2026-03-06 05:48:48,2026-11-01 19:50:15
+CUST01663,Reyansh Chatterjee,customer1663.reyansh.chatterjee@demo.net,+919797975654,Delhi,Delhi,Enterprise,Prospect,2025-08-21 14:02:47,2026-11-01 01:26:52
+CUST01664,Ananya Mukherjee,customer1664.ananya.mukherjee@example.com,+916173935951,Delhi,Delhi,Small Business,Inactive,2024-09-11 20:50:14,2026-11-10 04:45:20
+CUST01665,Aarohi Dutta,customer1665.aarohi.dutta@sample.org,+919830211366,Ahmedabad,Gujarat,Enterprise,Prospect,2024-08-03 08:13:06,2026-11-16 19:45:11
+CUST01666,Vivaan Das,customer1666.vivaan.das@demo.net,+917821590720,Delhi,Delhi,Small Business,Inactive,2023-02-16 01:17:05,2026-11-27 08:50:02
+CUST01667,Ishaan Mehta,customer1667.ishaan.mehta@example.com,+919084300085,Pune,Maharashtra,Enterprise,Active,2025-06-23 10:47:09,2026-11-23 11:26:55
+CUST01668,Ira Dutta,customer1668.ira.dutta@sample.org,+919102661837,Ahmedabad,Gujarat,Corporate,Prospect,2023-10-10 07:54:11,2026-11-29 14:26:53
+CUST01669,Myra Singh,customer1669.myra.singh@demo.net,+918129281404,Hyderabad,Telangana,Enterprise,Active,2026-03-05 19:17:13,2026-11-03 19:27:51
+CUST01670,Aarohi Sen,customer1670.aarohi.sen@example.com,+919728813254,Hyderabad,Telangana,Retail,Prospect,2023-06-07 19:25:00,2026-11-02 14:29:47
+CUST01671,Sai Dutta,customer1671.sai.dutta@sample.org,+919023464763,Ahmedabad,Gujarat,Small Business,Active,2023-06-07 04:33:08,2026-11-27 19:12:02
+CUST01672,Vivaan Verma,customer1672.vivaan.verma@demo.net,+916544794604,Hyderabad,Telangana,Enterprise,Prospect,2023-10-07 22:19:02,2026-11-20 03:04:38
+CUST01673,Aarav Banerjee,customer1673.aarav.banerjee@example.com,+919787127173,Kolkata,West Bengal,Enterprise,Active,2024-02-15 04:14:11,2026-11-08 05:31:49
+CUST01674,Krishna Sharma,customer1674.krishna.sharma@sample.org,+917313588581,Kochi,Kerala,Corporate,Active,2023-09-22 04:55:13,2026-11-12 09:25:39
+CUST01675,Aarohi Iyer,customer1675.aarohi.iyer@demo.net,+919505155584,Ahmedabad,Gujarat,Corporate,Inactive,2023-06-16 22:45:35,2026-11-13 14:33:04
+CUST01676,Aarav Mehta,customer1676.aarav.mehta@example.com,+917222720586,Mumbai,Maharashtra,Corporate,Prospect,2025-11-01 23:17:12,2026-11-03 20:00:19
+CUST01677,Kavya Jain,customer1677.kavya.jain@sample.org,+918652106087,Jaipur,Rajasthan,Corporate,Inactive,2024-01-28 02:49:00,2026-12-02 02:37:09
+CUST01678,Aarav Roy,customer1678.aarav.roy@demo.net,+917586205302,Ahmedabad,Gujarat,Retail,Active,2026-09-09 07:30:42,2026-12-05 10:15:36
+CUST01679,Vihaan Das,customer1679.vihaan.das@example.com,+916695898267,Kolkata,West Bengal,Corporate,Prospect,2025-06-16 03:12:41,2026-11-20 22:01:41
+CUST01680,Reyansh Reddy,customer1680.reyansh.reddy@sample.org,+917854077004,Kolkata,West Bengal,Small Business,Active,2023-04-22 05:28:40,2026-11-18 19:27:50
+CUST01681,Ayaan Banerjee,customer1681.ayaan.banerjee@demo.net,+917638394478,Ahmedabad,Gujarat,Retail,Active,2024-05-27 21:47:45,2026-11-25 01:23:38
+CUST01682,Ananya Rao,customer1682.ananya.rao@example.com,+917120567070,Bengaluru,Karnataka,Corporate,Active,2023-03-08 10:51:10,2026-11-21 06:41:40
+CUST01683,Riya Nair,customer1683.riya.nair@sample.org,+918142026598,Chennai,Tamil Nadu,Small Business,Prospect,2026-07-18 09:44:13,2026-11-11 18:57:24
+CUST01684,Arjun Nair,customer1684.arjun.nair@demo.net,+918775798498,Ahmedabad,Gujarat,Small Business,Active,2025-12-29 01:54:27,2026-11-24 15:37:47
+CUST01685,Kavya Kapoor,customer1685.kavya.kapoor@example.com,+917234544264,Delhi,Delhi,Enterprise,Active,2023-06-30 03:26:37,2026-11-01 08:14:13
+CUST01686,Ishaan Patel,customer1686.ishaan.patel@sample.org,+919811992263,Hyderabad,Telangana,Small Business,Prospect,2024-08-10 00:07:00,2026-12-04 20:49:03
+CUST01687,Aadhya Gupta,customer1687.aadhya.gupta@demo.net,+918107942641,Ahmedabad,Gujarat,Retail,Prospect,2023-10-19 20:29:39,2026-11-02 13:41:52
+CUST01688,Diya Roy,customer1688.diya.roy@example.com,+916247623430,Bengaluru,Karnataka,Small Business,Active,2025-03-24 17:25:52,2026-11-07 12:28:06
+CUST01689,Arjun Khan,customer1689.arjun.khan@sample.org,+916944873110,Kolkata,West Bengal,Corporate,Active,2026-01-31 16:00:09,2026-11-23 01:07:07
+CUST01690,Ira Patel,customer1690.ira.patel@demo.net,+919721680629,Mumbai,Maharashtra,Corporate,Active,2023-08-24 11:17:37,2026-11-17 16:00:01
+CUST01691,Saanvi Gupta,customer1691.saanvi.gupta@example.com,+918710938424,Bengaluru,Karnataka,Corporate,Prospect,2023-05-09 09:12:21,2026-11-24 11:32:51
+CUST01692,Diya Reddy,customer1692.diya.reddy@sample.org,+916725455204,Kochi,Kerala,Enterprise,Active,2024-10-27 18:20:04,2026-11-27 18:34:24
+CUST01693,Sai Jain,customer1693.sai.jain@demo.net,+917035494702,Bengaluru,Karnataka,Corporate,Prospect,2023-04-13 17:33:43,2026-12-04 11:05:02
+CUST01694,Ira Roy,customer1694.ira.roy@example.com,+916155878155,Bengaluru,Karnataka,Retail,Prospect,2025-06-22 05:52:23,2026-11-15 22:55:01
+CUST01695,Ananya Dutta,customer1695.ananya.dutta@sample.org,+917935622279,Kochi,Kerala,Corporate,Active,2023-03-26 19:09:26,2026-11-16 06:58:49
+CUST01696,Ishaan Verma,customer1696.ishaan.verma@demo.net,+917182651522,Jaipur,Rajasthan,Retail,Inactive,2025-03-20 02:49:30,2026-11-02 09:16:31
+CUST01697,Ayaan Gupta,customer1697.ayaan.gupta@example.com,+919590798709,Ahmedabad,Gujarat,Small Business,Prospect,2025-11-13 22:40:26,2026-11-20 05:16:15
+CUST01698,Ananya Rao,customer1698.ananya.rao@sample.org,+917733058527,Lucknow,Uttar Pradesh,Corporate,Active,2025-06-11 03:36:50,2026-11-12 12:44:09
+CUST01699,Vihaan Chatterjee,customer1699.vihaan.chatterjee@demo.net,+916705088837,Bhubaneswar,Odisha,Retail,Inactive,2025-06-15 11:16:30,2026-11-08 10:02:49
+CUST01700,Reyansh Das,customer1700.reyansh.das@example.com,+919129660108,Lucknow,Uttar Pradesh,Small Business,Active,2026-07-15 14:44:29,2026-11-03 18:18:06
+CUST01701,Ayaan Iyer,customer1701.ayaan.iyer@sample.org,+916143636744,Chennai,Tamil Nadu,Retail,Inactive,2024-07-24 00:15:35,2026-11-11 22:47:11
+CUST01702,Ira Khan,customer1702.ira.khan@demo.net,+917958827599,Kolkata,West Bengal,Retail,Prospect,2026-04-20 10:58:26,2026-11-24 16:06:20
+CUST01703,Aarohi Nair,customer1703.aarohi.nair@example.com,+918039905842,Jaipur,Rajasthan,Corporate,Active,2023-08-07 01:55:57,2026-12-01 04:17:07
+CUST01704,Riya Banerjee,customer1704.riya.banerjee@sample.org,+917396770180,Mumbai,Maharashtra,Small Business,Active,2026-04-16 02:45:52,2026-11-28 03:50:09
+CUST01705,Riya Sharma,customer1705.riya.sharma@demo.net,+918241085919,Kolkata,West Bengal,Small Business,Active,2024-12-17 17:52:11,2026-11-13 06:29:36
+CUST01706,Sai Sen,customer1706.sai.sen@example.com,+918422193464,Jaipur,Rajasthan,Retail,Active,2026-01-12 09:45:50,2026-11-25 01:02:33
+CUST01707,Kavya Sharma,customer1707.kavya.sharma@sample.org,+919817280845,Delhi,Delhi,Enterprise,Active,2025-02-24 11:06:32,2026-11-22 11:48:43
+CUST01708,Arjun Banerjee,customer1708.arjun.banerjee@demo.net,+918368116546,Ahmedabad,Gujarat,Retail,Prospect,2024-07-20 23:32:42,2026-11-25 11:28:28
+CUST01709,Krishna Iyer,customer1709.krishna.iyer@example.com,+917771095192,Pune,Maharashtra,Corporate,Active,2024-05-06 00:56:17,2026-11-28 22:11:30
+CUST01710,Reyansh Dutta,customer1710.reyansh.dutta@sample.org,+916006974351,Kochi,Kerala,Enterprise,Active,2023-01-31 14:20:45,2026-11-24 01:25:35
+CUST01711,Arjun Banerjee,customer1711.arjun.banerjee@demo.net,+918283001186,Mumbai,Maharashtra,Enterprise,Prospect,2025-05-09 09:32:03,2026-11-03 15:58:30
+CUST01712,Ananya Mukherjee,customer1712.ananya.mukherjee@example.com,+918296367450,Kochi,Kerala,Small Business,Active,2026-04-20 22:28:20,2026-12-03 21:29:26
+CUST01713,Aarav Sharma,customer1713.aarav.sharma@sample.org,+916416519062,Mumbai,Maharashtra,Enterprise,Inactive,2023-06-24 13:16:17,2026-11-05 10:30:05
+CUST01714,Ishaan Jain,customer1714.ishaan.jain@demo.net,+916455613352,Jaipur,Rajasthan,Retail,Prospect,2025-10-28 05:25:36,2026-12-02 15:06:55
+CUST01715,Vivaan Patel,customer1715.vivaan.patel@example.com,+917952578214,Kochi,Kerala,Enterprise,Active,2025-01-14 12:17:34,2026-11-14 17:19:14
+CUST01716,Priya Roy,customer1716.priya.roy@sample.org,+916232526464,Mumbai,Maharashtra,Small Business,Active,2023-11-01 18:11:04,2026-12-04 14:00:58
+CUST01717,Aarav Verma,customer1717.aarav.verma@demo.net,+918827263933,Delhi,Delhi,Corporate,Active,2023-11-25 06:45:55,2026-11-28 01:29:04
+CUST01718,Ira Banerjee,customer1718.ira.banerjee@example.com,+917381686381,Bengaluru,Karnataka,Small Business,Prospect,2023-12-16 15:21:49,2026-11-23 11:09:23
+CUST01719,Krishna Sharma,customer1719.krishna.sharma@sample.org,+919244922072,Bhubaneswar,Odisha,Retail,Active,2026-10-19 15:15:39,2026-11-27 08:44:37
+CUST01720,Riya Rao,customer1720.riya.rao@demo.net,+916116320154,Bengaluru,Karnataka,Corporate,Active,2026-06-05 23:57:24,2026-11-03 09:05:13
+CUST01721,Saanvi Chatterjee,customer1721.saanvi.chatterjee@example.com,+916087065026,Delhi,Delhi,Enterprise,Inactive,2023-11-13 07:35:43,2026-11-26 12:08:08
+CUST01722,Aarav Chatterjee,customer1722.aarav.chatterjee@sample.org,+919646462759,Lucknow,Uttar Pradesh,Small Business,Active,2024-06-14 17:46:29,2026-11-14 19:36:38
+CUST01723,Ishaan Nair,customer1723.ishaan.nair@demo.net,+916897599965,Delhi,Delhi,Small Business,Inactive,2024-02-07 20:42:24,2026-11-28 11:51:48
+CUST01724,Arjun Dutta,customer1724.arjun.dutta@example.com,+916934785584,Jaipur,Rajasthan,Corporate,Prospect,2024-11-13 06:54:33,2026-11-24 20:40:17
+CUST01725,Aadhya Singh,customer1725.aadhya.singh@sample.org,+918950410738,Kolkata,West Bengal,Small Business,Active,2024-11-09 03:04:26,2026-11-09 05:38:24
+CUST01726,Arjun Rao,customer1726.arjun.rao@demo.net,+917918372535,Chennai,Tamil Nadu,Corporate,Inactive,2023-05-01 05:21:52,2026-11-27 05:05:35
+CUST01727,Krishna Sen,customer1727.krishna.sen@example.com,+918640142471,Chennai,Tamil Nadu,Small Business,Active,2026-01-10 08:51:39,2026-11-14 12:20:58
+CUST01728,Myra Reddy,customer1728.myra.reddy@sample.org,+919169524172,Bhubaneswar,Odisha,Corporate,Active,2024-05-27 17:35:14,2026-11-19 00:44:20
+CUST01729,Krishna Reddy,customer1729.krishna.reddy@demo.net,+917263431222,Delhi,Delhi,Corporate,Active,2024-08-07 04:50:45,2026-11-08 09:54:26
+CUST01730,Ayaan Sen,customer1730.ayaan.sen@example.com,+916024262511,Kochi,Kerala,Corporate,Active,2024-08-14 08:29:00,2026-11-10 07:46:51
+CUST01731,Arjun Dutta,customer1731.arjun.dutta@sample.org,+919261529399,Mumbai,Maharashtra,Corporate,Prospect,2026-02-08 12:27:45,2026-11-09 10:45:28
+CUST01732,Riya Gupta,customer1732.riya.gupta@demo.net,+917373795232,Ahmedabad,Gujarat,Retail,Active,2024-04-12 22:24:47,2026-12-02 09:09:24
+CUST01733,Ayaan Chatterjee,customer1733.ayaan.chatterjee@example.com,+919912852749,Pune,Maharashtra,Small Business,Active,2024-09-20 15:35:48,2026-11-22 03:45:10
+CUST01734,Aarohi Singh,customer1734.aarohi.singh@sample.org,+918235509604,Kochi,Kerala,Enterprise,Active,2023-06-17 21:22:47,2026-11-27 23:33:16
+CUST01735,Sai Chatterjee,customer1735.sai.chatterjee@demo.net,+918856910699,Lucknow,Uttar Pradesh,Small Business,Active,2024-07-28 07:22:15,2026-11-18 07:19:14
+CUST01736,Aarav Khan,customer1736.aarav.khan@example.com,+918178274298,Kochi,Kerala,Enterprise,Active,2026-08-15 22:52:12,2026-11-26 22:31:12
+CUST01737,Aarav Iyer,customer1737.aarav.iyer@sample.org,+916808565373,Chennai,Tamil Nadu,Enterprise,Active,2023-05-11 18:37:28,2026-11-24 11:54:56
+CUST01738,Aarav Banerjee,customer1738.aarav.banerjee@demo.net,+918558859036,Bhubaneswar,Odisha,Retail,Inactive,2023-07-01 08:33:16,2026-11-19 11:45:55
+CUST01739,Kavya Iyer,customer1739.kavya.iyer@example.com,+918982940203,Delhi,Delhi,Enterprise,Inactive,2024-02-19 19:29:08,2026-12-02 10:36:27
+CUST01740,Ayaan Patel,customer1740.ayaan.patel@sample.org,+917273005844,Bhubaneswar,Odisha,Retail,Active,2023-09-16 12:58:18,2026-11-13 03:26:29
+CUST01741,Aarohi Patel,customer1741.aarohi.patel@demo.net,+918323362196,Delhi,Delhi,Small Business,Active,2023-01-01 16:22:52,2026-11-25 08:48:59
+CUST01742,Riya Chatterjee,customer1742.riya.chatterjee@example.com,+916216818826,Kolkata,West Bengal,Retail,Prospect,2025-11-11 00:15:06,2026-11-24 19:37:57
+CUST01743,Aarav Khan,customer1743.aarav.khan@sample.org,+916344930559,Bhubaneswar,Odisha,Enterprise,Inactive,2026-04-26 22:26:46,2026-11-08 13:27:11
+CUST01744,Riya Gupta,customer1744.riya.gupta@demo.net,+919772122738,Mumbai,Maharashtra,Retail,Active,2023-10-28 08:11:36,2026-11-25 11:14:05
+CUST01745,Aadhya Verma,customer1745.aadhya.verma@example.com,+916422029925,Lucknow,Uttar Pradesh,Retail,Active,2026-01-28 09:13:58,2026-11-21 12:05:53
+CUST01746,Aarav Sen,customer1746.aarav.sen@sample.org,+917665788133,Kochi,Kerala,Corporate,Active,2026-08-18 12:05:15,2026-11-26 10:48:47
+CUST01747,Ira Das,customer1747.ira.das@demo.net,+916545733271,Bhubaneswar,Odisha,Small Business,Active,2024-10-29 20:36:13,2026-11-24 10:52:03
+CUST01748,Diya Mehta,customer1748.diya.mehta@example.com,+918988513940,Kochi,Kerala,Retail,Active,2026-10-25 16:00:37,2026-11-30 00:23:18
+CUST01749,Saanvi Patel,customer1749.saanvi.patel@sample.org,+916867763489,Ahmedabad,Gujarat,Retail,Active,2026-04-14 08:36:40,2026-11-26 04:06:34
+CUST01750,Ananya Reddy,customer1750.ananya.reddy@demo.net,+919016918778,Mumbai,Maharashtra,Small Business,Inactive,2023-11-10 07:45:59,2026-11-29 02:28:29
+CUST01751,Sai Das,customer1751.sai.das@example.com,+916447234254,Ahmedabad,Gujarat,Enterprise,Inactive,2024-05-02 18:57:47,2026-11-11 23:18:57
+CUST01752,Myra Verma,customer1752.myra.verma@sample.org,+917941119620,Kochi,Kerala,Small Business,Inactive,2025-07-11 22:44:31,2026-11-05 05:21:46
+CUST01753,Ira Banerjee,customer1753.ira.banerjee@demo.net,+918563245052,Lucknow,Uttar Pradesh,Small Business,Prospect,2025-03-06 11:23:29,2026-11-19 05:07:04
+CUST01754,Priya Sen,customer1754.priya.sen@example.com,+919001399374,Kochi,Kerala,Enterprise,Prospect,2023-05-11 04:23:24,2026-12-05 12:50:31
+CUST01755,Arjun Rao,customer1755.arjun.rao@sample.org,+918026695944,Mumbai,Maharashtra,Small Business,Prospect,2025-09-02 10:44:00,2026-11-30 14:06:01
+CUST01756,Reyansh Nair,customer1756.reyansh.nair@demo.net,+916136750475,Jaipur,Rajasthan,Enterprise,Active,2026-11-20 10:42:47,2026-11-10 15:48:28
+CUST01757,Vihaan Sharma,customer1757.vihaan.sharma@example.com,+916388113039,Mumbai,Maharashtra,Corporate,Active,2025-08-29 20:01:01,2026-12-05 07:38:43
+CUST01758,Arjun Dutta,customer1758.arjun.dutta@sample.org,+917300795514,Mumbai,Maharashtra,Small Business,Inactive,2023-12-23 03:38:13,2026-11-11 22:25:44
+CUST01759,Myra Patel,customer1759.myra.patel@demo.net,+919324887037,Delhi,Delhi,Enterprise,Active,2026-10-02 01:56:31,2026-11-13 08:42:48
+CUST01760,Vivaan Verma,customer1760.vivaan.verma@example.com,+918275027249,Ahmedabad,Gujarat,Small Business,Active,2023-08-28 08:01:06,2026-11-10 00:47:58
+CUST01761,Aarav Nair,customer1761.aarav.nair@sample.org,+917434062960,Hyderabad,Telangana,Small Business,Active,2024-03-10 21:23:15,2026-11-16 23:21:39
+CUST01762,Riya Kapoor,customer1762.riya.kapoor@demo.net,+916983513779,Bengaluru,Karnataka,Enterprise,Active,2023-07-08 07:02:44,2026-11-02 08:57:10
+CUST01763,Ishaan Verma,customer1763.ishaan.verma@example.com,+918527819327,Kolkata,West Bengal,Small Business,Inactive,2025-08-07 19:38:45,2026-11-10 21:15:45
+CUST01764,Aditya Rao,customer1764.aditya.rao@sample.org,+919950969734,Hyderabad,Telangana,Enterprise,Active,2025-11-09 11:02:26,2026-11-04 13:11:51
+CUST01765,Vivaan Sharma,customer1765.vivaan.sharma@demo.net,+918842152355,Mumbai,Maharashtra,Small Business,Active,2023-09-15 03:18:32,2026-11-13 04:10:53
+CUST01766,Aarohi Nair,customer1766.aarohi.nair@example.com,+917334043488,Kochi,Kerala,Corporate,Active,2024-05-24 21:25:54,2026-11-18 09:45:36
+CUST01767,Priya Gupta,customer1767.priya.gupta@sample.org,+917253793015,Chennai,Tamil Nadu,Small Business,Prospect,2025-06-06 04:08:10,2026-11-07 11:16:15
+CUST01768,Aditya Reddy,customer1768.aditya.reddy@demo.net,+916941867030,Chennai,Tamil Nadu,Corporate,Active,2024-08-25 18:25:34,2026-11-19 00:11:08
+CUST01769,Vivaan Reddy,customer1769.vivaan.reddy@example.com,+917043886885,Bengaluru,Karnataka,Corporate,Inactive,2026-05-25 16:00:47,2026-11-20 03:57:30
+CUST01770,Arjun Singh,customer1770.arjun.singh@sample.org,+917011806978,Delhi,Delhi,Enterprise,Active,2025-09-16 18:45:39,2026-11-21 17:41:10
+CUST01771,Ananya Jain,customer1771.ananya.jain@demo.net,+918065492039,Lucknow,Uttar Pradesh,Small Business,Inactive,2026-04-22 19:42:00,2026-11-20 02:06:21
+CUST01772,Priya Khan,customer1772.priya.khan@example.com,+917185495177,Chennai,Tamil Nadu,Retail,Inactive,2025-02-01 04:11:34,2026-11-28 03:30:30
+CUST01773,Krishna Gupta,customer1773.krishna.gupta@sample.org,+917181871080,Mumbai,Maharashtra,Enterprise,Prospect,2025-08-13 04:41:11,2026-11-16 15:56:07
+CUST01774,Aarohi Patel,customer1774.aarohi.patel@demo.net,+917572394466,Bhubaneswar,Odisha,Enterprise,Inactive,2023-09-02 05:40:07,2026-11-01 12:33:45
+CUST01775,Krishna Kapoor,customer1775.krishna.kapoor@example.com,+916921938607,Pune,Maharashtra,Enterprise,Active,2023-12-11 21:15:10,2026-11-13 01:10:29
+CUST01776,Vivaan Mehta,customer1776.vivaan.mehta@sample.org,+917672116700,Ahmedabad,Gujarat,Corporate,Active,2024-04-21 10:13:35,2026-11-09 04:53:14
+CUST01777,Myra Mehta,customer1777.myra.mehta@demo.net,+919225052188,Kolkata,West Bengal,Corporate,Active,2025-01-24 08:25:48,2026-12-02 11:42:18
+CUST01778,Aadhya Gupta,customer1778.aadhya.gupta@example.com,+919310584788,Mumbai,Maharashtra,Small Business,Prospect,2025-04-18 06:30:26,2026-11-28 07:56:47
+CUST01779,Myra Khan,customer1779.myra.khan@sample.org,+916557634128,Delhi,Delhi,Corporate,Active,2024-08-29 17:57:12,2026-11-29 20:25:19
+CUST01780,Aditya Banerjee,customer1780.aditya.banerjee@demo.net,+916021802666,Bhubaneswar,Odisha,Enterprise,Inactive,2026-08-01 13:50:27,2026-11-14 11:40:38
+CUST01781,Vihaan Patel,customer1781.vihaan.patel@example.com,+917838768317,Chennai,Tamil Nadu,Corporate,Active,2023-11-26 07:28:25,2026-11-03 09:39:54
+CUST01782,Arjun Banerjee,customer1782.arjun.banerjee@sample.org,+918013849270,Bhubaneswar,Odisha,Retail,Active,2024-01-04 23:35:21,2026-11-26 02:30:11
+CUST01783,Reyansh Nair,customer1783.reyansh.nair@demo.net,+917006799340,Hyderabad,Telangana,Enterprise,Inactive,2026-08-28 19:01:05,2026-11-30 17:45:22
+CUST01784,Diya Patel,customer1784.diya.patel@example.com,+919116341324,Kochi,Kerala,Corporate,Active,2025-05-05 19:40:09,2026-11-19 00:11:32
+CUST01785,Sai Kapoor,customer1785.sai.kapoor@sample.org,+916194150813,Kochi,Kerala,Retail,Active,2024-07-21 03:46:45,2026-11-10 01:54:09
+CUST01786,Saanvi Mukherjee,customer1786.saanvi.mukherjee@demo.net,+916164978456,Lucknow,Uttar Pradesh,Corporate,Active,2024-02-26 01:16:05,2026-11-07 05:01:58
+CUST01787,Diya Das,customer1787.diya.das@example.com,+917734014092,Chennai,Tamil Nadu,Corporate,Active,2024-11-07 20:59:34,2026-11-02 13:50:05
+CUST01788,Aarav Jain,customer1788.aarav.jain@sample.org,+918689765085,Kochi,Kerala,Enterprise,Inactive,2024-10-07 02:05:25,2026-11-10 07:16:19
+CUST01789,Aarav Jain,customer1789.aarav.jain@demo.net,+918844101834,Kochi,Kerala,Enterprise,Inactive,2023-06-09 08:18:02,2026-11-13 09:10:22
+CUST01790,Aditya Kapoor,customer1790.aditya.kapoor@example.com,+918783737224,Jaipur,Rajasthan,Small Business,Active,2026-04-14 21:07:14,2026-11-27 16:10:39
+CUST01791,Riya Mukherjee,customer1791.riya.mukherjee@sample.org,+917153986442,Lucknow,Uttar Pradesh,Small Business,Active,2024-04-15 18:29:13,2026-11-30 05:44:42
+CUST01792,Ishaan Singh,customer1792.ishaan.singh@demo.net,+918869129624,Hyderabad,Telangana,Retail,Active,2025-03-11 14:20:43,2026-11-27 01:33:06
+CUST01793,Diya Rao,customer1793.diya.rao@example.com,+918372304089,Kochi,Kerala,Small Business,Inactive,2024-09-05 03:18:41,2026-11-30 21:43:59
+CUST01794,Krishna Rao,customer1794.krishna.rao@sample.org,+918620097482,Jaipur,Rajasthan,Corporate,Active,2024-12-28 17:14:12,2026-11-25 11:59:54
+CUST01795,Riya Gupta,customer1795.riya.gupta@demo.net,+919393360532,Delhi,Delhi,Corporate,Active,2023-01-21 17:17:42,2026-11-07 06:38:53
+CUST01796,Aadhya Sen,customer1796.aadhya.sen@example.com,+916602652438,Hyderabad,Telangana,Retail,Active,2026-05-27 07:27:20,2026-11-12 02:56:49
+CUST01797,Saanvi Nair,customer1797.saanvi.nair@sample.org,+916999431478,Jaipur,Rajasthan,Retail,Active,2025-07-11 16:56:23,2026-11-09 05:46:22
+CUST01798,Krishna Gupta,customer1798.krishna.gupta@demo.net,+916838153719,Pune,Maharashtra,Small Business,Prospect,2023-05-08 15:18:59,2026-11-09 19:15:20
+CUST01799,Ayaan Khan,customer1799.ayaan.khan@example.com,+917837630734,Mumbai,Maharashtra,Retail,Active,2023-09-24 20:54:41,2026-12-02 14:47:34
+CUST01800,Reyansh Nair,customer1800.reyansh.nair@sample.org,+917929496663,Jaipur,Rajasthan,Retail,Active,2025-04-30 13:19:09,2026-11-26 06:12:54
+CUST01801,Krishna Mehta,customer1801.krishna.mehta@demo.net,+916272802277,Kochi,Kerala,Small Business,Active,2024-12-10 13:13:51,2026-11-28 22:26:29
+CUST01802,Saanvi Sharma,customer1802.saanvi.sharma@example.com,+918071510053,Mumbai,Maharashtra,Small Business,Prospect,2026-10-21 07:27:34,2026-11-11 18:55:37
+CUST01803,Kavya Gupta,customer1803.kavya.gupta@sample.org,+917416146962,Kochi,Kerala,Corporate,Active,2025-09-10 02:44:50,2026-11-16 18:11:55
+CUST01804,Sai Mehta,customer1804.sai.mehta@demo.net,+917487866816,Kolkata,West Bengal,Enterprise,Prospect,2025-09-29 03:10:50,2026-11-20 17:29:04
+CUST01805,Diya Kapoor,customer1805.diya.kapoor@example.com,+918571093442,Lucknow,Uttar Pradesh,Corporate,Prospect,2023-08-30 08:28:51,2026-11-07 02:32:06
+CUST01806,Aditya Verma,customer1806.aditya.verma@sample.org,+918860033772,Jaipur,Rajasthan,Retail,Active,2026-06-23 02:58:05,2026-11-11 13:28:19
+CUST01807,Riya Mukherjee,customer1807.riya.mukherjee@demo.net,+919474967972,Chennai,Tamil Nadu,Corporate,Active,2023-12-24 22:36:58,2026-11-04 19:44:54
+CUST01808,Priya Dutta,customer1808.priya.dutta@example.com,+918689376707,Ahmedabad,Gujarat,Enterprise,Inactive,2025-03-25 20:18:29,2026-11-04 04:05:13
+CUST01809,Sai Kapoor,customer1809.sai.kapoor@sample.org,+916491757757,Ahmedabad,Gujarat,Small Business,Prospect,2023-03-18 09:43:32,2026-11-18 15:14:30
+CUST01810,Vivaan Iyer,customer1810.vivaan.iyer@demo.net,+918186770906,Kolkata,West Bengal,Small Business,Inactive,2024-12-15 20:26:05,2026-11-06 09:27:45
+CUST01811,Vivaan Kapoor,customer1811.vivaan.kapoor@example.com,+916873745008,Ahmedabad,Gujarat,Corporate,Inactive,2026-02-12 16:44:52,2026-11-04 23:48:02
+CUST01812,Aarohi Banerjee,customer1812.aarohi.banerjee@sample.org,+918843300317,Chennai,Tamil Nadu,Retail,Active,2024-05-18 12:56:32,2026-11-24 07:44:57
+CUST01813,Vihaan Nair,customer1813.vihaan.nair@demo.net,+919594060097,Kolkata,West Bengal,Enterprise,Prospect,2024-08-21 16:00:15,2026-11-06 11:11:58
+CUST01814,Sai Rao,customer1814.sai.rao@example.com,+917879907240,Hyderabad,Telangana,Small Business,Prospect,2024-11-08 02:51:11,2026-11-05 23:08:52
+CUST01815,Ishaan Singh,customer1815.ishaan.singh@sample.org,+916898986249,Chennai,Tamil Nadu,Enterprise,Active,2026-04-22 18:01:35,2026-12-03 16:45:34
+CUST01816,Arjun Jain,customer1816.arjun.jain@demo.net,+918915409576,Hyderabad,Telangana,Retail,Active,2023-03-11 03:36:32,2026-11-25 08:46:40
+CUST01817,Riya Banerjee,customer1817.riya.banerjee@example.com,+919936520360,Chennai,Tamil Nadu,Enterprise,Inactive,2023-04-07 05:52:15,2026-12-05 03:45:41
+CUST01818,Arjun Roy,customer1818.arjun.roy@sample.org,+916406263968,Bengaluru,Karnataka,Corporate,Active,2026-01-25 17:32:28,2026-11-26 14:08:28
+CUST01819,Arjun Gupta,customer1819.arjun.gupta@demo.net,+917926429416,Mumbai,Maharashtra,Retail,Active,2024-12-08 01:58:33,2026-11-08 07:45:03
+CUST01820,Diya Sen,customer1820.diya.sen@example.com,+919490162695,Mumbai,Maharashtra,Corporate,Prospect,2023-03-17 23:42:52,2026-11-30 05:45:33
+CUST01821,Ananya Mehta,customer1821.ananya.mehta@sample.org,+919294401588,Bengaluru,Karnataka,Corporate,Prospect,2025-01-28 17:06:28,2026-11-28 20:55:19
+CUST01822,Aditya Chatterjee,customer1822.aditya.chatterjee@demo.net,+916872729671,Kolkata,West Bengal,Enterprise,Inactive,2025-11-22 21:02:17,2026-11-28 10:19:26
+CUST01823,Saanvi Verma,customer1823.saanvi.verma@example.com,+919361855710,Jaipur,Rajasthan,Corporate,Inactive,2025-04-13 05:27:49,2026-11-25 03:30:14
+CUST01824,Vivaan Nair,customer1824.vivaan.nair@sample.org,+919043009494,Bengaluru,Karnataka,Small Business,Active,2026-01-13 07:29:18,2026-11-08 10:45:57
+CUST01825,Diya Mehta,customer1825.diya.mehta@demo.net,+919433811423,Kochi,Kerala,Corporate,Inactive,2025-04-03 00:34:31,2026-12-03 23:26:35
+CUST01826,Aarav Nair,customer1826.aarav.nair@example.com,+916810840681,Bhubaneswar,Odisha,Retail,Prospect,2024-03-14 19:13:49,2026-12-01 18:47:49
+CUST01827,Riya Patel,customer1827.riya.patel@sample.org,+916248406999,Hyderabad,Telangana,Corporate,Active,2023-01-21 00:22:42,2026-12-04 18:05:30
+CUST01828,Vihaan Sharma,customer1828.vihaan.sharma@demo.net,+919061981572,Kolkata,West Bengal,Enterprise,Inactive,2025-01-01 21:05:16,2026-12-01 07:54:45
+CUST01829,Ira Kapoor,customer1829.ira.kapoor@example.com,+918068012227,Ahmedabad,Gujarat,Enterprise,Inactive,2024-12-06 14:34:16,2026-12-01 13:05:00
+CUST01830,Arjun Chatterjee,customer1830.arjun.chatterjee@sample.org,+916618079130,Bengaluru,Karnataka,Enterprise,Prospect,2024-11-23 01:20:26,2026-11-11 15:27:04
+CUST01831,Aadhya Rao,customer1831.aadhya.rao@demo.net,+917671318638,Bengaluru,Karnataka,Corporate,Prospect,2023-11-28 11:52:25,2026-11-19 06:06:40
+CUST01832,Vivaan Jain,customer1832.vivaan.jain@example.com,+918648931176,Pune,Maharashtra,Corporate,Active,2024-09-28 19:00:15,2026-11-04 12:00:41
+CUST01833,Saanvi Rao,customer1833.saanvi.rao@sample.org,+918789784833,Bhubaneswar,Odisha,Enterprise,Active,2026-10-16 07:51:07,2026-11-03 16:54:58
+CUST01834,Kavya Chatterjee,customer1834.kavya.chatterjee@demo.net,+918434013566,Pune,Maharashtra,Small Business,Active,2023-06-15 05:10:55,2026-11-20 00:20:38
+CUST01835,Aarohi Patel,customer1835.aarohi.patel@example.com,+917612255181,Delhi,Delhi,Enterprise,Active,2025-05-20 00:28:56,2026-11-11 06:29:13
+CUST01836,Priya Sharma,customer1836.priya.sharma@sample.org,+916759039443,Jaipur,Rajasthan,Corporate,Active,2024-04-13 11:00:31,2026-11-24 09:29:21
+CUST01837,Diya Sharma,customer1837.diya.sharma@demo.net,+919711083485,Bengaluru,Karnataka,Enterprise,Inactive,2024-07-20 11:36:46,2026-11-09 03:26:40
+CUST01838,Aarohi Kapoor,customer1838.aarohi.kapoor@example.com,+919218837607,Pune,Maharashtra,Small Business,Active,2024-09-09 20:55:09,2026-11-05 19:17:14
+CUST01839,Vivaan Kapoor,customer1839.vivaan.kapoor@sample.org,+919222723428,Bhubaneswar,Odisha,Enterprise,Inactive,2025-02-22 02:41:53,2026-11-13 06:20:33
+CUST01840,Vivaan Gupta,customer1840.vivaan.gupta@demo.net,+916805818682,Bengaluru,Karnataka,Corporate,Active,2025-06-07 17:44:30,2026-11-24 10:20:58
+CUST01841,Ayaan Banerjee,customer1841.ayaan.banerjee@example.com,+918377880042,Ahmedabad,Gujarat,Small Business,Prospect,2026-01-11 06:08:36,2026-11-10 17:21:35
+CUST01842,Kavya Gupta,customer1842.kavya.gupta@sample.org,+916507212419,Pune,Maharashtra,Enterprise,Active,2023-11-18 05:49:29,2026-11-02 21:16:24
+CUST01843,Aarav Patel,customer1843.aarav.patel@demo.net,+917902236648,Ahmedabad,Gujarat,Small Business,Prospect,2025-06-21 18:48:50,2026-12-04 01:39:16
+CUST01844,Arjun Das,customer1844.arjun.das@example.com,+917377768406,Hyderabad,Telangana,Retail,Active,2025-05-19 12:36:54,2026-11-10 02:06:57
+CUST01845,Aadhya Patel,customer1845.aadhya.patel@sample.org,+916463759271,Kolkata,West Bengal,Small Business,Prospect,2025-11-05 05:41:03,2026-11-16 11:57:23
+CUST01846,Aadhya Verma,customer1846.aadhya.verma@demo.net,+916187430009,Kolkata,West Bengal,Corporate,Active,2024-08-03 04:50:28,2026-11-13 23:30:16
+CUST01847,Diya Khan,customer1847.diya.khan@example.com,+916033529550,Bhubaneswar,Odisha,Enterprise,Active,2024-06-29 07:48:46,2026-11-08 19:13:25
+CUST01848,Arjun Sharma,customer1848.arjun.sharma@sample.org,+916999204716,Mumbai,Maharashtra,Corporate,Prospect,2024-02-24 09:31:38,2026-12-03 02:56:12
+CUST01849,Aarohi Das,customer1849.aarohi.das@demo.net,+917001377743,Hyderabad,Telangana,Enterprise,Active,2026-05-19 18:22:01,2026-11-04 20:13:39
+CUST01850,Sai Khan,customer1850.sai.khan@example.com,+919933887945,Ahmedabad,Gujarat,Enterprise,Active,2024-12-21 23:59:28,2026-11-26 03:57:34
+CUST01851,Myra Patel,customer1851.myra.patel@sample.org,+918574759800,Mumbai,Maharashtra,Retail,Prospect,2024-08-03 01:34:20,2026-11-17 15:09:25
+CUST01852,Myra Nair,customer1852.myra.nair@demo.net,+917850781689,Chennai,Tamil Nadu,Enterprise,Active,2026-01-06 02:19:40,2026-11-02 12:05:13
+CUST01853,Vivaan Verma,customer1853.vivaan.verma@example.com,+917309707016,Jaipur,Rajasthan,Small Business,Prospect,2023-11-24 15:25:09,2026-11-24 01:01:51
+CUST01854,Ira Dutta,customer1854.ira.dutta@sample.org,+919954275434,Chennai,Tamil Nadu,Retail,Prospect,2025-03-23 22:22:31,2026-11-13 01:33:07
+CUST01855,Aarav Patel,customer1855.aarav.patel@demo.net,+916318767161,Kolkata,West Bengal,Enterprise,Active,2024-12-06 23:33:06,2026-11-20 01:39:13
+CUST01856,Aadhya Sen,customer1856.aadhya.sen@example.com,+916666453499,Pune,Maharashtra,Small Business,Active,2026-04-09 13:18:35,2026-11-06 20:34:58
+CUST01857,Vivaan Verma,customer1857.vivaan.verma@sample.org,+919048383916,Hyderabad,Telangana,Retail,Active,2026-05-19 03:37:28,2026-11-13 20:27:29
+CUST01858,Aarav Iyer,customer1858.aarav.iyer@demo.net,+919606960621,Bhubaneswar,Odisha,Retail,Active,2024-09-01 11:38:01,2026-11-07 12:56:19
+CUST01859,Vivaan Das,customer1859.vivaan.das@example.com,+919434808713,Pune,Maharashtra,Corporate,Active,2023-06-23 10:00:36,2026-11-23 09:16:18
+CUST01860,Aadhya Dutta,customer1860.aadhya.dutta@sample.org,+916888685726,Pune,Maharashtra,Small Business,Active,2026-01-12 05:51:33,2026-11-17 02:15:05
+CUST01861,Krishna Iyer,customer1861.krishna.iyer@demo.net,+919168479037,Bhubaneswar,Odisha,Enterprise,Inactive,2023-02-03 17:50:32,2026-11-02 09:42:16
+CUST01862,Priya Sen,customer1862.priya.sen@example.com,+919939624779,Chennai,Tamil Nadu,Corporate,Inactive,2023-11-30 04:17:03,2026-12-01 08:39:28
+CUST01863,Ayaan Banerjee,customer1863.ayaan.banerjee@sample.org,+917774789302,Jaipur,Rajasthan,Corporate,Active,2024-07-18 18:34:38,2026-11-08 11:10:50
+CUST01864,Ayaan Chatterjee,customer1864.ayaan.chatterjee@demo.net,+919346246833,Kolkata,West Bengal,Small Business,Active,2023-09-24 12:42:48,2026-12-03 10:30:40
+CUST01865,Vivaan Singh,customer1865.vivaan.singh@example.com,+916360387122,Ahmedabad,Gujarat,Corporate,Active,2025-12-27 05:47:43,2026-11-05 00:08:41
+CUST01866,Priya Kapoor,customer1866.priya.kapoor@sample.org,+919335130251,Mumbai,Maharashtra,Corporate,Prospect,2024-05-24 16:58:45,2026-11-05 03:53:21
+CUST01867,Ananya Gupta,customer1867.ananya.gupta@demo.net,+917288727387,Chennai,Tamil Nadu,Small Business,Prospect,2023-09-05 11:38:58,2026-12-04 17:42:51
+CUST01868,Kavya Mehta,customer1868.kavya.mehta@example.com,+917356241992,Bengaluru,Karnataka,Enterprise,Inactive,2026-07-19 18:53:59,2026-11-21 05:13:56
+CUST01869,Kavya Mehta,customer1869.kavya.mehta@sample.org,+916556883443,Hyderabad,Telangana,Small Business,Active,2023-07-26 03:11:51,2026-11-12 11:04:41
+CUST01870,Sai Patel,customer1870.sai.patel@demo.net,+919215328397,Lucknow,Uttar Pradesh,Corporate,Active,2026-07-31 00:03:42,2026-12-03 14:35:22
+CUST01871,Myra Kapoor,customer1871.myra.kapoor@example.com,+919991761684,Kolkata,West Bengal,Enterprise,Active,2024-11-14 03:58:18,2026-11-16 08:33:39
+CUST01872,Ayaan Rao,customer1872.ayaan.rao@sample.org,+917035515781,Mumbai,Maharashtra,Enterprise,Prospect,2025-12-05 23:58:46,2026-11-03 04:37:56
+CUST01873,Krishna Chatterjee,customer1873.krishna.chatterjee@demo.net,+918782737977,Delhi,Delhi,Enterprise,Active,2023-02-07 01:42:59,2026-11-12 14:47:42
+CUST01874,Kavya Verma,customer1874.kavya.verma@example.com,+918816527308,Lucknow,Uttar Pradesh,Enterprise,Inactive,2025-06-28 16:07:13,2026-11-26 14:48:29
+CUST01875,Riya Nair,customer1875.riya.nair@sample.org,+917953413111,Hyderabad,Telangana,Retail,Prospect,2024-08-16 18:32:22,2026-11-11 21:19:12
+CUST01876,Sai Sharma,customer1876.sai.sharma@demo.net,+916614783270,Mumbai,Maharashtra,Small Business,Active,2025-05-21 02:39:59,2026-11-16 12:37:39
+CUST01877,Ayaan Sen,customer1877.ayaan.sen@example.com,+916810747370,Kolkata,West Bengal,Enterprise,Inactive,2023-02-08 18:17:00,2026-11-18 00:41:15
+CUST01878,Vihaan Jain,customer1878.vihaan.jain@sample.org,+917036981848,Delhi,Delhi,Corporate,Prospect,2026-05-30 15:13:26,2026-11-05 18:48:46
+CUST01879,Reyansh Kapoor,customer1879.reyansh.kapoor@demo.net,+919240477753,Hyderabad,Telangana,Enterprise,Inactive,2026-06-07 06:38:59,2026-11-30 14:34:45
+CUST01880,Myra Khan,customer1880.myra.khan@example.com,+918124662023,Pune,Maharashtra,Enterprise,Active,2024-10-28 03:25:19,2026-11-29 23:31:15
+CUST01881,Aditya Rao,customer1881.aditya.rao@sample.org,+917179745005,Delhi,Delhi,Enterprise,Active,2024-10-14 04:09:56,2026-11-12 00:22:36
+CUST01882,Aarav Nair,customer1882.aarav.nair@demo.net,+916514811633,Lucknow,Uttar Pradesh,Small Business,Prospect,2025-04-05 07:57:10,2026-12-03 14:37:31
+CUST01883,Saanvi Jain,customer1883.saanvi.jain@example.com,+919468128139,Mumbai,Maharashtra,Enterprise,Active,2023-12-12 21:23:49,2026-11-17 07:36:57
+CUST01884,Ishaan Khan,customer1884.ishaan.khan@sample.org,+919688468043,Bhubaneswar,Odisha,Enterprise,Active,2026-02-09 19:04:08,2026-12-02 05:01:42
+CUST01885,Vivaan Rao,customer1885.vivaan.rao@demo.net,+918197431716,Pune,Maharashtra,Small Business,Active,2024-04-24 04:09:29,2026-11-07 20:57:58
+CUST01886,Reyansh Das,customer1886.reyansh.das@example.com,+916452341638,Bengaluru,Karnataka,Retail,Active,2025-12-07 12:09:51,2026-11-02 13:22:15
+CUST01887,Kavya Jain,customer1887.kavya.jain@sample.org,+918154611988,Bengaluru,Karnataka,Enterprise,Active,2025-07-18 05:18:58,2026-11-07 11:05:39
+CUST01888,Aarohi Sharma,customer1888.aarohi.sharma@demo.net,+918012101570,Kochi,Kerala,Enterprise,Active,2026-03-23 02:01:48,2026-11-19 04:43:44
+CUST01889,Aditya Gupta,customer1889.aditya.gupta@example.com,+916680124485,Hyderabad,Telangana,Retail,Active,2026-11-25 07:06:50,2026-11-08 21:28:31
+CUST01890,Saanvi Nair,customer1890.saanvi.nair@sample.org,+917886482806,Bengaluru,Karnataka,Retail,Active,2025-04-09 22:13:22,2026-11-28 18:09:33
+CUST01891,Vivaan Jain,customer1891.vivaan.jain@demo.net,+916175932944,Hyderabad,Telangana,Retail,Prospect,2026-06-11 23:24:30,2026-11-22 10:00:31
+CUST01892,Ananya Roy,customer1892.ananya.roy@example.com,+919746002241,Kochi,Kerala,Enterprise,Active,2024-07-29 06:25:19,2026-11-12 00:57:36
+CUST01893,Arjun Roy,customer1893.arjun.roy@sample.org,+916470073167,Chennai,Tamil Nadu,Retail,Inactive,2026-11-16 17:51:08,2026-11-21 19:55:24
+CUST01894,Aditya Kapoor,customer1894.aditya.kapoor@demo.net,+916376474602,Bengaluru,Karnataka,Enterprise,Prospect,2023-03-21 09:08:14,2026-12-01 02:07:38
+CUST01895,Ayaan Sen,customer1895.ayaan.sen@example.com,+916208984272,Hyderabad,Telangana,Enterprise,Active,2024-04-25 03:28:21,2026-11-30 00:01:07
+CUST01896,Ishaan Gupta,customer1896.ishaan.gupta@sample.org,+917479191261,Delhi,Delhi,Small Business,Active,2024-12-30 04:38:14,2026-11-19 00:10:35
+CUST01897,Ananya Sen,customer1897.ananya.sen@demo.net,+918764927432,Kochi,Kerala,Enterprise,Active,2025-06-15 08:18:12,2026-12-01 15:43:19
+CUST01898,Sai Chatterjee,customer1898.sai.chatterjee@example.com,+917624795972,Lucknow,Uttar Pradesh,Small Business,Active,2024-03-07 13:22:14,2026-12-04 15:50:34
+CUST01899,Aditya Roy,customer1899.aditya.roy@sample.org,+919788756190,Ahmedabad,Gujarat,Enterprise,Active,2023-02-05 08:43:18,2026-11-30 17:02:47
+CUST01900,Ira Khan,customer1900.ira.khan@demo.net,+916083245588,Hyderabad,Telangana,Small Business,Active,2023-02-21 21:37:53,2026-11-13 10:50:57
+CUST01901,Vivaan Sharma,customer1901.vivaan.sharma@example.com,+917034055675,Chennai,Tamil Nadu,Enterprise,Active,2025-05-26 02:01:36,2026-11-30 02:02:33
+CUST01902,Kavya Sen,customer1902.kavya.sen@sample.org,+919287873594,Chennai,Tamil Nadu,Retail,Active,2026-05-16 22:02:24,2026-11-08 15:13:58
+CUST01903,Sai Dutta,customer1903.sai.dutta@demo.net,+916561463144,Ahmedabad,Gujarat,Small Business,Active,2025-04-26 15:05:15,2026-11-16 10:31:07
+CUST01904,Ayaan Sharma,customer1904.ayaan.sharma@example.com,+916705381413,Hyderabad,Telangana,Small Business,Active,2023-07-10 17:16:12,2026-11-09 20:49:56
+CUST01905,Aarohi Reddy,customer1905.aarohi.reddy@sample.org,+918570612632,Mumbai,Maharashtra,Retail,Prospect,2025-04-16 19:09:51,2026-11-25 00:31:07
+CUST01906,Sai Gupta,customer1906.sai.gupta@demo.net,+918564303286,Ahmedabad,Gujarat,Small Business,Prospect,2026-09-06 17:59:19,2026-12-03 18:49:48
+CUST01907,Ananya Iyer,customer1907.ananya.iyer@example.com,+916554162602,Kochi,Kerala,Small Business,Prospect,2023-02-06 12:00:25,2026-11-16 06:04:56
+CUST01908,Ayaan Gupta,customer1908.ayaan.gupta@sample.org,+916805073524,Hyderabad,Telangana,Retail,Active,2023-03-27 20:08:45,2026-11-01 20:30:15
+CUST01909,Ishaan Roy,customer1909.ishaan.roy@demo.net,+919114883374,Hyderabad,Telangana,Enterprise,Prospect,2023-05-01 18:31:29,2026-11-09 07:02:05
+CUST01910,Myra Dutta,customer1910.myra.dutta@example.com,+918518115664,Bhubaneswar,Odisha,Small Business,Inactive,2025-11-22 10:13:10,2026-11-28 22:49:34
+CUST01911,Saanvi Reddy,customer1911.saanvi.reddy@sample.org,+918208515698,Bengaluru,Karnataka,Small Business,Inactive,2025-04-01 00:27:37,2026-11-18 13:39:03
+CUST01912,Priya Singh,customer1912.priya.singh@demo.net,+917619752139,Pune,Maharashtra,Small Business,Active,2024-09-09 01:50:55,2026-11-22 22:02:08
+CUST01913,Arjun Sharma,customer1913.arjun.sharma@example.com,+917785797544,Mumbai,Maharashtra,Small Business,Active,2024-06-20 12:00:02,2026-11-18 07:15:52
+CUST01914,Vihaan Jain,customer1914.vihaan.jain@sample.org,+917117726508,Jaipur,Rajasthan,Corporate,Prospect,2024-11-26 08:15:46,2026-11-21 05:51:29
+CUST01915,Ishaan Mehta,customer1915.ishaan.mehta@demo.net,+918787832359,Bengaluru,Karnataka,Enterprise,Active,2024-12-24 21:16:32,2026-11-25 06:10:42
+CUST01916,Riya Singh,customer1916.riya.singh@example.com,+918896019042,Lucknow,Uttar Pradesh,Corporate,Active,2023-08-03 11:18:58,2026-12-02 05:43:53
+CUST01917,Saanvi Dutta,customer1917.saanvi.dutta@sample.org,+917146208565,Kochi,Kerala,Small Business,Active,2026-07-25 04:17:21,2026-11-16 16:37:49
+CUST01918,Sai Patel,customer1918.sai.patel@demo.net,+917673424380,Chennai,Tamil Nadu,Small Business,Inactive,2026-05-03 12:17:54,2026-11-06 06:55:25
+CUST01919,Aditya Singh,customer1919.aditya.singh@example.com,+916319948779,Jaipur,Rajasthan,Small Business,Prospect,2024-04-25 15:28:23,2026-11-20 22:00:02
+CUST01920,Myra Singh,customer1920.myra.singh@sample.org,+919916839378,Chennai,Tamil Nadu,Small Business,Active,2023-01-27 16:41:37,2026-11-18 20:53:38
+CUST01921,Vivaan Sen,customer1921.vivaan.sen@demo.net,+918409441110,Pune,Maharashtra,Enterprise,Active,2025-02-11 12:38:18,2026-12-05 19:55:43
+CUST01922,Arjun Banerjee,customer1922.arjun.banerjee@example.com,+918940774470,Lucknow,Uttar Pradesh,Retail,Active,2026-03-12 01:13:32,2026-11-05 15:04:36
+CUST01923,Ayaan Singh,customer1923.ayaan.singh@sample.org,+916086822316,Hyderabad,Telangana,Corporate,Prospect,2025-05-19 08:23:54,2026-11-24 15:58:32
+CUST01924,Reyansh Roy,customer1924.reyansh.roy@demo.net,+918308701866,Kolkata,West Bengal,Corporate,Active,2025-04-28 13:47:34,2026-11-06 01:54:47
+CUST01925,Krishna Roy,customer1925.krishna.roy@example.com,+919082134255,Kochi,Kerala,Enterprise,Inactive,2023-04-04 14:29:01,2026-11-19 17:32:20
+CUST01926,Reyansh Mehta,customer1926.reyansh.mehta@sample.org,+916940574632,Kochi,Kerala,Corporate,Prospect,2025-11-26 07:42:35,2026-11-03 05:25:39
+CUST01927,Vivaan Roy,customer1927.vivaan.roy@demo.net,+916452722317,Bhubaneswar,Odisha,Corporate,Inactive,2024-08-25 18:30:24,2026-11-25 09:36:14
+CUST01928,Aarohi Roy,customer1928.aarohi.roy@example.com,+918742774156,Bhubaneswar,Odisha,Retail,Inactive,2023-06-18 03:36:11,2026-12-01 09:46:09
+CUST01929,Riya Banerjee,customer1929.riya.banerjee@sample.org,+917464792634,Delhi,Delhi,Corporate,Active,2025-08-12 05:23:51,2026-11-05 19:01:04
+CUST01930,Diya Roy,customer1930.diya.roy@demo.net,+916632932616,Ahmedabad,Gujarat,Corporate,Active,2024-12-25 04:13:42,2026-11-25 19:45:20
+CUST01931,Krishna Rao,customer1931.krishna.rao@example.com,+918738721716,Hyderabad,Telangana,Enterprise,Inactive,2023-04-07 05:15:49,2026-11-28 16:42:22
+CUST01932,Vihaan Patel,customer1932.vihaan.patel@sample.org,+916572371258,Chennai,Tamil Nadu,Corporate,Active,2026-06-11 18:30:09,2026-12-05 23:25:44
+CUST01933,Vivaan Iyer,customer1933.vivaan.iyer@demo.net,+916519793971,Pune,Maharashtra,Corporate,Active,2024-07-15 21:34:07,2026-11-02 02:42:35
+CUST01934,Ayaan Rao,customer1934.ayaan.rao@example.com,+919974019074,Chennai,Tamil Nadu,Retail,Prospect,2026-08-25 12:11:50,2026-11-08 17:11:56
+CUST01935,Reyansh Banerjee,customer1935.reyansh.banerjee@sample.org,+918169063525,Mumbai,Maharashtra,Retail,Inactive,2023-08-30 03:30:11,2026-11-18 19:36:35
+CUST01936,Kavya Mehta,customer1936.kavya.mehta@demo.net,+917108347256,Ahmedabad,Gujarat,Corporate,Active,2026-07-07 08:43:28,2026-11-21 21:30:30
+CUST01937,Vivaan Roy,customer1937.vivaan.roy@example.com,+917302538455,Hyderabad,Telangana,Corporate,Active,2025-10-17 08:17:45,2026-12-03 22:20:16
+CUST01938,Riya Sen,customer1938.riya.sen@sample.org,+916747106172,Jaipur,Rajasthan,Small Business,Active,2026-07-20 03:26:44,2026-12-02 06:52:37
+CUST01939,Ishaan Das,customer1939.ishaan.das@demo.net,+916507058205,Kolkata,West Bengal,Corporate,Active,2025-03-29 04:27:54,2026-11-11 01:59:36
+CUST01940,Priya Das,customer1940.priya.das@example.com,+918696023325,Mumbai,Maharashtra,Small Business,Inactive,2026-02-05 13:37:41,2026-11-18 22:39:47
+CUST01941,Krishna Roy,customer1941.krishna.roy@sample.org,+917021888629,Kochi,Kerala,Enterprise,Active,2023-10-12 04:16:33,2026-11-20 03:07:13
+CUST01942,Aarohi Gupta,customer1942.aarohi.gupta@demo.net,+916605902089,Lucknow,Uttar Pradesh,Enterprise,Active,2026-10-15 19:06:40,2026-12-02 00:55:17
+CUST01943,Ira Roy,customer1943.ira.roy@example.com,+917724876626,Bengaluru,Karnataka,Enterprise,Active,2023-04-19 14:37:38,2026-11-02 06:26:03
+CUST01944,Ira Reddy,customer1944.ira.reddy@sample.org,+916106311792,Mumbai,Maharashtra,Corporate,Active,2026-08-05 20:47:05,2026-11-09 12:23:00
+CUST01945,Ira Iyer,customer1945.ira.iyer@demo.net,+918712002577,Mumbai,Maharashtra,Retail,Prospect,2024-08-20 01:35:10,2026-11-15 02:07:58
+CUST01946,Riya Mukherjee,customer1946.riya.mukherjee@example.com,+916055952948,Bengaluru,Karnataka,Corporate,Prospect,2026-11-15 19:26:14,2026-12-02 15:52:47
+CUST01947,Aditya Patel,customer1947.aditya.patel@sample.org,+919075893567,Pune,Maharashtra,Small Business,Inactive,2025-05-19 09:06:26,2026-11-04 08:09:47
+CUST01948,Aarohi Dutta,customer1948.aarohi.dutta@demo.net,+917169626619,Ahmedabad,Gujarat,Enterprise,Prospect,2026-10-15 19:58:42,2026-11-20 07:59:13
+CUST01949,Vivaan Chatterjee,customer1949.vivaan.chatterjee@example.com,+919657239564,Kolkata,West Bengal,Corporate,Active,2026-02-04 18:35:11,2026-11-22 09:47:54
+CUST01950,Myra Rao,customer1950.myra.rao@sample.org,+916489381117,Chennai,Tamil Nadu,Enterprise,Active,2025-12-21 10:32:53,2026-11-10 11:39:36
+CUST01951,Aadhya Reddy,customer1951.aadhya.reddy@demo.net,+916577428058,Ahmedabad,Gujarat,Retail,Prospect,2024-04-25 06:19:28,2026-11-10 01:42:02
+CUST01952,Vivaan Singh,customer1952.vivaan.singh@example.com,+916410509078,Kolkata,West Bengal,Retail,Active,2023-12-14 14:38:17,2026-12-02 03:01:29
+CUST01953,Myra Banerjee,customer1953.myra.banerjee@sample.org,+916567001270,Kochi,Kerala,Corporate,Active,2025-12-14 05:56:37,2026-12-04 16:58:13
+CUST01954,Ishaan Gupta,customer1954.ishaan.gupta@demo.net,+919334606407,Ahmedabad,Gujarat,Enterprise,Active,2024-02-07 16:57:56,2026-11-09 16:24:18
+CUST01955,Aditya Nair,customer1955.aditya.nair@example.com,+916551187598,Chennai,Tamil Nadu,Enterprise,Active,2026-11-15 11:07:23,2026-11-15 19:56:42
+CUST01956,Aarav Iyer,customer1956.aarav.iyer@sample.org,+918939585011,Ahmedabad,Gujarat,Corporate,Active,2023-12-07 18:42:51,2026-11-15 08:07:55
+CUST01957,Ishaan Reddy,customer1957.ishaan.reddy@demo.net,+919811129257,Bhubaneswar,Odisha,Small Business,Inactive,2024-09-27 09:44:41,2026-11-17 08:27:03
+CUST01958,Myra Patel,customer1958.myra.patel@example.com,+917413974024,Kochi,Kerala,Enterprise,Active,2025-03-03 03:27:14,2026-12-02 21:48:51
+CUST01959,Arjun Roy,customer1959.arjun.roy@sample.org,+918592246970,Kochi,Kerala,Enterprise,Inactive,2024-07-22 11:09:47,2026-11-12 19:22:16
+CUST01960,Arjun Banerjee,customer1960.arjun.banerjee@demo.net,+918243271354,Jaipur,Rajasthan,Corporate,Active,2025-02-21 22:18:34,2026-11-14 10:20:34
+CUST01961,Ira Roy,customer1961.ira.roy@example.com,+918986631624,Bengaluru,Karnataka,Corporate,Prospect,2023-11-10 11:00:19,2026-12-02 05:55:25
+CUST01962,Aadhya Jain,customer1962.aadhya.jain@sample.org,+916150979681,Kolkata,West Bengal,Corporate,Inactive,2026-06-22 10:13:09,2026-11-07 15:59:51
+CUST01963,Vihaan Iyer,customer1963.vihaan.iyer@demo.net,+919334256656,Chennai,Tamil Nadu,Retail,Inactive,2026-06-09 00:50:22,2026-12-05 19:21:59
+CUST01964,Kavya Dutta,customer1964.kavya.dutta@example.com,+919150876306,Pune,Maharashtra,Retail,Active,2023-04-11 01:50:17,2026-11-15 10:50:00
+CUST01965,Arjun Jain,customer1965.arjun.jain@sample.org,+917171840581,Chennai,Tamil Nadu,Corporate,Active,2024-03-03 01:11:11,2026-12-01 19:26:30
+CUST01966,Myra Sen,customer1966.myra.sen@demo.net,+916060262655,Bhubaneswar,Odisha,Small Business,Prospect,2026-07-08 13:28:27,2026-11-12 09:40:05
+CUST01967,Arjun Gupta,customer1967.arjun.gupta@example.com,+917669725231,Bhubaneswar,Odisha,Retail,Active,2024-03-29 17:46:05,2026-11-02 15:32:09
+CUST01968,Aditya Das,customer1968.aditya.das@sample.org,+917713635783,Ahmedabad,Gujarat,Corporate,Active,2024-01-21 07:53:13,2026-11-05 17:42:23
+CUST01969,Myra Banerjee,customer1969.myra.banerjee@demo.net,+919033061230,Bengaluru,Karnataka,Corporate,Active,2025-02-05 09:48:42,2026-11-14 02:04:43
+CUST01970,Ayaan Mehta,customer1970.ayaan.mehta@example.com,+919756501384,Ahmedabad,Gujarat,Enterprise,Inactive,2024-03-06 01:17:38,2026-11-27 03:12:22
+CUST01971,Arjun Patel,customer1971.arjun.patel@sample.org,+917305180804,Kochi,Kerala,Small Business,Prospect,2024-02-11 11:00:07,2026-11-04 12:07:23
+CUST01972,Krishna Jain,customer1972.krishna.jain@demo.net,+917923797883,Bengaluru,Karnataka,Enterprise,Active,2024-11-29 23:18:07,2026-11-26 10:03:29
+CUST01973,Ananya Gupta,customer1973.ananya.gupta@example.com,+917113960986,Kochi,Kerala,Retail,Prospect,2024-05-02 16:10:26,2026-11-24 12:59:51
+CUST01974,Krishna Iyer,customer1974.krishna.iyer@sample.org,+919601393566,Chennai,Tamil Nadu,Enterprise,Active,2023-05-12 04:53:55,2026-11-24 01:56:29
+CUST01975,Vihaan Chatterjee,customer1975.vihaan.chatterjee@demo.net,+918508901395,Bhubaneswar,Odisha,Enterprise,Prospect,2024-12-04 05:44:51,2026-11-28 10:27:38
+CUST01976,Saanvi Mehta,customer1976.saanvi.mehta@example.com,+917024418155,Bengaluru,Karnataka,Retail,Active,2025-05-07 20:13:55,2026-11-28 23:02:59
+CUST01977,Riya Singh,customer1977.riya.singh@sample.org,+919153533038,Ahmedabad,Gujarat,Small Business,Active,2023-07-16 12:11:26,2026-11-28 00:44:36
+CUST01978,Ayaan Khan,customer1978.ayaan.khan@demo.net,+917621973183,Delhi,Delhi,Corporate,Active,2024-04-09 08:58:30,2026-11-29 14:17:08
+CUST01979,Sai Sharma,customer1979.sai.sharma@example.com,+917204211031,Hyderabad,Telangana,Small Business,Inactive,2023-08-19 08:32:57,2026-11-05 21:49:12
+CUST01980,Ananya Patel,customer1980.ananya.patel@sample.org,+918015595874,Jaipur,Rajasthan,Corporate,Active,2023-04-16 04:03:15,2026-11-01 10:54:10
+CUST01981,Saanvi Gupta,customer1981.saanvi.gupta@demo.net,+919336730405,Lucknow,Uttar Pradesh,Small Business,Inactive,2025-03-04 09:06:45,2026-12-03 01:47:42
+CUST01982,Ayaan Mehta,customer1982.ayaan.mehta@example.com,+917990836576,Bengaluru,Karnataka,Retail,Active,2023-06-24 11:39:20,2026-11-14 13:30:02
+CUST01983,Ayaan Chatterjee,customer1983.ayaan.chatterjee@sample.org,+919475024172,Lucknow,Uttar Pradesh,Small Business,Prospect,2025-07-27 05:27:56,2026-11-21 16:05:53
+CUST01984,Riya Patel,customer1984.riya.patel@demo.net,+918621081457,Kolkata,West Bengal,Enterprise,Active,2026-11-16 00:17:21,2026-12-02 16:48:35
+CUST01985,Ananya Patel,customer1985.ananya.patel@example.com,+917717381294,Kolkata,West Bengal,Retail,Active,2023-06-24 13:26:57,2026-11-08 02:25:49
+CUST01986,Aarohi Gupta,customer1986.aarohi.gupta@sample.org,+919232091752,Mumbai,Maharashtra,Small Business,Active,2026-09-22 13:26:28,2026-11-12 10:36:55
+CUST01987,Kavya Nair,customer1987.kavya.nair@demo.net,+919049538692,Lucknow,Uttar Pradesh,Corporate,Active,2024-09-22 23:03:58,2026-11-17 18:08:28
+CUST01988,Aarav Sen,customer1988.aarav.sen@example.com,+917423696862,Lucknow,Uttar Pradesh,Retail,Active,2025-04-30 22:50:01,2026-11-17 00:09:08
+CUST01989,Sai Nair,customer1989.sai.nair@sample.org,+917958833551,Mumbai,Maharashtra,Enterprise,Active,2025-06-11 15:11:19,2026-11-13 10:51:32
+CUST01990,Arjun Singh,customer1990.arjun.singh@demo.net,+918624657002,Lucknow,Uttar Pradesh,Enterprise,Active,2024-08-02 06:14:24,2026-11-10 07:09:22
+CUST01991,Diya Gupta,customer1991.diya.gupta@example.com,+918837827611,Delhi,Delhi,Retail,Prospect,2025-07-30 12:25:50,2026-11-29 18:13:20
+CUST01992,Ayaan Mukherjee,customer1992.ayaan.mukherjee@sample.org,+919468556406,Chennai,Tamil Nadu,Retail,Active,2025-11-05 20:38:40,2026-12-02 06:37:22
+CUST01993,Ira Patel,customer1993.ira.patel@demo.net,+918847207414,Lucknow,Uttar Pradesh,Enterprise,Active,2024-02-06 06:35:55,2026-12-01 19:47:45
+CUST01994,Ishaan Gupta,customer1994.ishaan.gupta@example.com,+917333500395,Lucknow,Uttar Pradesh,Corporate,Prospect,2024-10-02 09:32:38,2026-11-24 13:16:24
+CUST01995,Aditya Iyer,customer1995.aditya.iyer@sample.org,+916279612740,Bhubaneswar,Odisha,Corporate,Active,2026-06-05 22:47:13,2026-11-01 01:39:08
+CUST01996,Saanvi Mukherjee,customer1996.saanvi.mukherjee@demo.net,+916773039189,Pune,Maharashtra,Enterprise,Active,2024-09-16 10:12:36,2026-12-02 21:52:03
+CUST01997,Aarav Dutta,customer1997.aarav.dutta@example.com,+917375801295,Bengaluru,Karnataka,Corporate,Inactive,2025-01-27 11:33:17,2026-11-03 00:00:37
+CUST01998,Ira Iyer,customer1998.ira.iyer@sample.org,+919172548943,Bhubaneswar,Odisha,Retail,Prospect,2023-04-27 03:44:12,2026-11-20 19:23:41
+CUST01999,Priya Jain,customer1999.priya.jain@demo.net,+916762548698,Chennai,Tamil Nadu,Small Business,Prospect,2026-09-22 15:35:58,2026-11-10 11:31:32
+CUST02000,Sai Mehta,customer2000.sai.mehta@example.com,+919285145697,Delhi,Delhi,Enterprise,Inactive,2025-10-02 06:13:34,2026-11-14 15:07:45
+CUST02001,Reyansh Jain,customer2001.reyansh.jain@sample.org,+919355058398,Ahmedabad,Gujarat,Small Business,Prospect,2025-04-12 19:25:33,2026-11-20 11:20:59
+CUST02002,Vivaan Reddy,customer2002.vivaan.reddy@demo.net,+918357508330,Kolkata,West Bengal,Retail,Inactive,2024-03-19 17:08:18,2026-11-09 16:11:07
+CUST02003,Ishaan Rao,customer2003.ishaan.rao@example.com,+919751513899,Bengaluru,Karnataka,Small Business,Active,2025-05-09 01:54:16,2026-12-04 09:40:09
+CUST02004,Aditya Iyer,customer2004.aditya.iyer@sample.org,+919951356520,Lucknow,Uttar Pradesh,Small Business,Prospect,2025-08-12 19:11:40,2026-11-02 14:25:09
+CUST02005,Aarav Sen,customer2005.aarav.sen@demo.net,+916970041808,Mumbai,Maharashtra,Enterprise,Active,2024-09-12 08:50:19,2026-11-23 16:36:40
+CUST02006,Ishaan Khan,customer2006.ishaan.khan@example.com,+916328856487,Hyderabad,Telangana,Corporate,Prospect,2025-07-08 21:09:42,2026-11-27 04:23:05
+CUST02007,Aadhya Khan,customer2007.aadhya.khan@sample.org,+916441228708,Ahmedabad,Gujarat,Retail,Active,2025-06-08 23:38:11,2026-11-17 23:21:39
+CUST02008,Ayaan Rao,customer2008.ayaan.rao@demo.net,+917578322146,Delhi,Delhi,Corporate,Inactive,2023-02-09 04:21:20,2026-11-14 05:12:13
+CUST02009,Ayaan Nair,customer2009.ayaan.nair@example.com,+918674004215,Kolkata,West Bengal,Retail,Prospect,2023-03-17 21:40:50,2026-11-12 09:26:32
+CUST02010,Reyansh Mukherjee,customer2010.reyansh.mukherjee@sample.org,+917985471662,Jaipur,Rajasthan,Small Business,Active,2023-03-23 03:58:48,2026-11-24 04:28:14
+CUST02011,Arjun Sen,customer2011.arjun.sen@demo.net,+917226573475,Ahmedabad,Gujarat,Small Business,Inactive,2023-06-18 03:03:43,2026-11-28 06:57:08
+CUST02012,Ayaan Chatterjee,customer2012.ayaan.chatterjee@example.com,+919991297836,Lucknow,Uttar Pradesh,Retail,Prospect,2025-05-17 18:46:44,2026-11-03 03:22:08
+CUST02013,Sai Banerjee,customer2013.sai.banerjee@sample.org,+919334106842,Kochi,Kerala,Small Business,Active,2025-09-23 14:22:25,2026-11-03 13:08:36
+CUST02014,Myra Dutta,customer2014.myra.dutta@demo.net,+917458128898,Delhi,Delhi,Enterprise,Active,2023-01-06 14:17:41,2026-12-04 07:33:28
+CUST02015,Priya Jain,customer2015.priya.jain@example.com,+918184761271,Kochi,Kerala,Corporate,Inactive,2023-04-06 09:17:43,2026-11-04 00:56:46
+CUST02016,Ira Banerjee,customer2016.ira.banerjee@sample.org,+919497282494,Ahmedabad,Gujarat,Small Business,Active,2025-12-25 23:17:21,2026-11-04 22:31:25
+CUST02017,Vivaan Iyer,customer2017.vivaan.iyer@demo.net,+917850886856,Bengaluru,Karnataka,Corporate,Inactive,2025-08-20 16:06:46,2026-11-12 02:17:08
+CUST02018,Myra Banerjee,customer2018.myra.banerjee@example.com,+917175302035,Bengaluru,Karnataka,Corporate,Active,2025-01-18 11:16:22,2026-11-07 14:51:13
+CUST02019,Vihaan Gupta,customer2019.vihaan.gupta@sample.org,+918766700710,Kochi,Kerala,Retail,Prospect,2026-08-08 00:34:14,2026-11-20 21:23:09
+CUST02020,Reyansh Mehta,customer2020.reyansh.mehta@demo.net,+919203766268,Hyderabad,Telangana,Retail,Active,2024-03-31 19:37:06,2026-11-23 12:04:12
+CUST02021,Reyansh Das,customer2021.reyansh.das@example.com,+918616012882,Delhi,Delhi,Small Business,Active,2023-07-20 08:14:29,2026-11-21 21:12:41
+CUST02022,Aarav Mukherjee,customer2022.aarav.mukherjee@sample.org,+916922445743,Kolkata,West Bengal,Corporate,Inactive,2023-02-05 06:31:31,2026-11-01 08:23:18
+CUST02023,Aarav Sen,customer2023.aarav.sen@demo.net,+918344089188,Bengaluru,Karnataka,Retail,Active,2023-02-06 18:47:52,2026-11-08 05:36:41
+CUST02024,Aadhya Reddy,customer2024.aadhya.reddy@example.com,+917512876352,Bengaluru,Karnataka,Small Business,Inactive,2026-02-22 13:14:52,2026-11-03 03:29:55
+CUST02025,Krishna Singh,customer2025.krishna.singh@sample.org,+916882290857,Mumbai,Maharashtra,Small Business,Active,2026-05-09 20:53:41,2026-11-26 01:02:29
+CUST02026,Krishna Singh,customer2026.krishna.singh@demo.net,+916566904953,Bhubaneswar,Odisha,Small Business,Inactive,2026-08-10 18:32:14,2026-11-11 22:56:36
+CUST02027,Priya Iyer,customer2027.priya.iyer@example.com,+917443177124,Pune,Maharashtra,Corporate,Inactive,2024-10-31 21:55:50,2026-11-06 17:02:00
+CUST02028,Ananya Jain,customer2028.ananya.jain@sample.org,+919949486942,Mumbai,Maharashtra,Corporate,Prospect,2025-03-19 15:34:10,2026-11-29 21:10:43
+CUST02029,Aarav Sharma,customer2029.aarav.sharma@demo.net,+918098803717,Mumbai,Maharashtra,Corporate,Active,2024-06-30 14:01:54,2026-11-27 19:51:36
+CUST02030,Priya Nair,customer2030.priya.nair@example.com,+917042618432,Kolkata,West Bengal,Enterprise,Active,2024-05-22 03:14:38,2026-11-01 04:50:52
+CUST02031,Saanvi Jain,customer2031.saanvi.jain@sample.org,+916271894822,Kochi,Kerala,Enterprise,Active,2023-08-07 03:42:13,2026-11-05 14:38:45
+CUST02032,Ishaan Verma,customer2032.ishaan.verma@demo.net,+919360270964,Bengaluru,Karnataka,Small Business,Active,2025-10-30 02:44:10,2026-11-26 11:40:42
+CUST02033,Vivaan Roy,customer2033.vivaan.roy@example.com,+917799841429,Mumbai,Maharashtra,Enterprise,Prospect,2025-12-07 23:44:26,2026-12-05 00:51:24
+CUST02034,Aarav Nair,customer2034.aarav.nair@sample.org,+917904202381,Kolkata,West Bengal,Small Business,Active,2026-04-27 03:37:04,2026-11-25 06:16:44
+CUST02035,Ira Jain,customer2035.ira.jain@demo.net,+919938265125,Hyderabad,Telangana,Small Business,Active,2023-08-04 11:06:36,2026-11-05 06:21:13
+CUST02036,Ananya Nair,customer2036.ananya.nair@example.com,+916691038205,Bengaluru,Karnataka,Corporate,Active,2026-03-01 14:43:37,2026-11-23 14:27:34
+CUST02037,Reyansh Chatterjee,customer2037.reyansh.chatterjee@sample.org,+917630239737,Lucknow,Uttar Pradesh,Retail,Active,2025-06-16 10:33:11,2026-11-04 22:26:11
+CUST02038,Ananya Dutta,customer2038.ananya.dutta@demo.net,+919879468573,Bengaluru,Karnataka,Retail,Prospect,2025-12-11 20:32:53,2026-11-30 01:52:15
+CUST02039,Vihaan Sharma,customer2039.vihaan.sharma@example.com,+918363316976,Jaipur,Rajasthan,Retail,Active,2025-12-03 05:32:23,2026-12-05 16:06:07
+CUST02040,Sai Kapoor,customer2040.sai.kapoor@sample.org,+919822011673,Lucknow,Uttar Pradesh,Small Business,Prospect,2025-09-25 04:26:15,2026-11-12 04:34:38
+CUST02041,Vihaan Das,customer2041.vihaan.das@demo.net,+916005080681,Kolkata,West Bengal,Corporate,Active,2023-07-19 21:19:48,2026-12-03 18:34:30
+CUST02042,Ira Kapoor,customer2042.ira.kapoor@example.com,+919025303880,Pune,Maharashtra,Retail,Active,2026-10-29 08:03:57,2026-11-07 22:52:02
+CUST02043,Vivaan Singh,customer2043.vivaan.singh@sample.org,+919495718593,Pune,Maharashtra,Retail,Inactive,2023-04-04 05:38:21,2026-12-01 02:21:34
+CUST02044,Kavya Kapoor,customer2044.kavya.kapoor@demo.net,+916216361505,Lucknow,Uttar Pradesh,Enterprise,Active,2026-10-25 09:16:10,2026-11-27 13:27:04
+CUST02045,Priya Sharma,customer2045.priya.sharma@example.com,+919647916332,Jaipur,Rajasthan,Small Business,Inactive,2024-08-13 13:23:31,2026-11-12 17:06:44
+CUST02046,Kavya Nair,customer2046.kavya.nair@sample.org,+916482572772,Delhi,Delhi,Small Business,Active,2024-09-14 14:46:22,2026-11-10 20:58:01
+CUST02047,Riya Patel,customer2047.riya.patel@demo.net,+918134688683,Hyderabad,Telangana,Enterprise,Inactive,2025-09-14 21:22:59,2026-11-22 15:17:25
+CUST02048,Sai Dutta,customer2048.sai.dutta@example.com,+917902247149,Pune,Maharashtra,Corporate,Inactive,2026-11-28 15:49:26,2026-11-03 11:13:07
+CUST02049,Krishna Mukherjee,customer2049.krishna.mukherjee@sample.org,+917716582630,Ahmedabad,Gujarat,Retail,Inactive,2023-12-01 22:16:29,2026-11-22 06:03:51
+CUST02050,Reyansh Jain,customer2050.reyansh.jain@demo.net,+916992489342,Pune,Maharashtra,Retail,Prospect,2026-04-04 22:56:44,2026-11-12 03:46:43
+CUST02051,Sai Dutta,customer2051.sai.dutta@example.com,+918361773451,Lucknow,Uttar Pradesh,Small Business,Active,2026-06-10 17:59:04,2026-11-09 20:29:39
+CUST02052,Diya Patel,customer2052.diya.patel@sample.org,+919476621696,Pune,Maharashtra,Small Business,Active,2025-09-24 03:20:20,2026-11-13 19:17:10
+CUST02053,Aarohi Patel,customer2053.aarohi.patel@demo.net,+917821376977,Lucknow,Uttar Pradesh,Small Business,Active,2025-08-27 21:00:51,2026-11-11 01:37:29
+CUST02054,Ira Mukherjee,customer2054.ira.mukherjee@example.com,+919546633641,Lucknow,Uttar Pradesh,Retail,Inactive,2025-08-16 18:53:15,2026-11-22 21:19:40
+CUST02055,Vihaan Singh,customer2055.vihaan.singh@sample.org,+917285444047,Kolkata,West Bengal,Corporate,Active,2025-08-02 07:25:28,2026-11-13 14:30:31
+CUST02056,Myra Roy,customer2056.myra.roy@demo.net,+917332465865,Ahmedabad,Gujarat,Enterprise,Inactive,2026-04-11 03:10:48,2026-11-25 13:57:43
+CUST02057,Reyansh Verma,customer2057.reyansh.verma@example.com,+918720803110,Bhubaneswar,Odisha,Small Business,Active,2026-09-16 18:53:28,2026-11-19 16:48:29
+CUST02058,Reyansh Roy,customer2058.reyansh.roy@sample.org,+917544833022,Delhi,Delhi,Retail,Active,2026-11-19 15:51:37,2026-11-18 18:45:37
+CUST02059,Saanvi Verma,customer2059.saanvi.verma@demo.net,+916469766188,Kolkata,West Bengal,Retail,Active,2026-08-11 03:40:50,2026-11-08 01:44:42
+CUST02060,Vivaan Reddy,customer2060.vivaan.reddy@example.com,+919568162208,Lucknow,Uttar Pradesh,Enterprise,Active,2024-11-23 04:45:18,2026-11-03 19:43:12
+CUST02061,Kavya Iyer,customer2061.kavya.iyer@sample.org,+917233708572,Jaipur,Rajasthan,Corporate,Active,2023-02-28 06:55:56,2026-11-27 12:59:01
+CUST02062,Diya Dutta,customer2062.diya.dutta@demo.net,+918741611463,Kochi,Kerala,Enterprise,Active,2025-05-25 14:10:14,2026-11-12 11:41:45
+CUST02063,Arjun Sen,customer2063.arjun.sen@example.com,+919743713306,Chennai,Tamil Nadu,Corporate,Active,2026-07-16 14:51:19,2026-11-30 16:21:56
+CUST02064,Diya Mukherjee,customer2064.diya.mukherjee@sample.org,+919556697892,Mumbai,Maharashtra,Small Business,Prospect,2023-03-31 07:33:39,2026-11-03 19:08:00
+CUST02065,Ayaan Jain,customer2065.ayaan.jain@demo.net,+916786398607,Delhi,Delhi,Small Business,Active,2025-08-01 23:07:32,2026-11-28 03:00:03
+CUST02066,Vihaan Kapoor,customer2066.vihaan.kapoor@example.com,+919928603649,Jaipur,Rajasthan,Corporate,Active,2026-01-02 19:38:56,2026-11-21 08:29:37
+CUST02067,Aadhya Khan,customer2067.aadhya.khan@sample.org,+919336183408,Lucknow,Uttar Pradesh,Corporate,Active,2026-02-20 20:35:32,2026-11-11 03:44:04
+CUST02068,Vivaan Mehta,customer2068.vivaan.mehta@demo.net,+916637018222,Kolkata,West Bengal,Enterprise,Prospect,2025-08-16 13:47:46,2026-11-01 06:39:27
+CUST02069,Ayaan Mehta,customer2069.ayaan.mehta@example.com,+917691869650,Kochi,Kerala,Small Business,Inactive,2026-11-24 00:22:41,2026-11-13 22:17:23
+CUST02070,Diya Das,customer2070.diya.das@sample.org,+918918330408,Kochi,Kerala,Corporate,Prospect,2023-04-08 08:40:22,2026-11-11 11:22:41
+CUST02071,Ishaan Banerjee,customer2071.ishaan.banerjee@demo.net,+917107255338,Pune,Maharashtra,Enterprise,Prospect,2024-03-25 09:08:59,2026-11-17 13:58:46
+CUST02072,Aarav Reddy,customer2072.aarav.reddy@example.com,+917460597345,Bengaluru,Karnataka,Small Business,Active,2026-10-02 00:51:02,2026-11-12 07:46:09
+CUST02073,Diya Verma,customer2073.diya.verma@sample.org,+919453062184,Pune,Maharashtra,Corporate,Prospect,2026-10-26 19:15:49,2026-11-27 21:24:51
+CUST02074,Vivaan Gupta,customer2074.vivaan.gupta@demo.net,+918499668099,Bhubaneswar,Odisha,Enterprise,Active,2024-10-28 00:28:34,2026-11-01 09:05:12
+CUST02075,Aarohi Reddy,customer2075.aarohi.reddy@example.com,+919445129449,Bhubaneswar,Odisha,Corporate,Inactive,2025-07-23 01:17:44,2026-11-17 06:39:48
+CUST02076,Myra Rao,customer2076.myra.rao@sample.org,+916383446086,Kolkata,West Bengal,Corporate,Active,2026-05-02 12:47:59,2026-11-09 06:06:30
+CUST02077,Krishna Reddy,customer2077.krishna.reddy@demo.net,+916148956541,Bengaluru,Karnataka,Retail,Active,2023-04-21 07:56:22,2026-11-16 01:00:51
+CUST02078,Reyansh Gupta,customer2078.reyansh.gupta@example.com,+918156141142,Hyderabad,Telangana,Small Business,Active,2024-05-15 07:36:34,2026-11-07 16:55:23
+CUST02079,Myra Rao,customer2079.myra.rao@sample.org,+918684179887,Ahmedabad,Gujarat,Retail,Inactive,2024-04-05 05:42:33,2026-11-01 13:14:56
+CUST02080,Vihaan Singh,customer2080.vihaan.singh@demo.net,+917867884178,Mumbai,Maharashtra,Small Business,Inactive,2026-06-02 13:16:59,2026-11-27 11:35:55
+CUST02081,Sai Singh,customer2081.sai.singh@example.com,+917742845067,Ahmedabad,Gujarat,Small Business,Active,2024-10-31 14:44:42,2026-11-30 02:33:35
+CUST02082,Ira Gupta,customer2082.ira.gupta@sample.org,+917432152171,Bengaluru,Karnataka,Corporate,Prospect,2025-07-30 16:31:55,2026-11-22 07:13:14
+CUST02083,Diya Singh,customer2083.diya.singh@demo.net,+916047982542,Ahmedabad,Gujarat,Small Business,Active,2025-02-27 12:29:04,2026-12-04 05:13:35
+CUST02084,Riya Verma,customer2084.riya.verma@example.com,+917352529251,Jaipur,Rajasthan,Enterprise,Prospect,2025-09-11 08:22:53,2026-12-01 17:50:28
+CUST02085,Vivaan Sen,customer2085.vivaan.sen@sample.org,+919190180437,Chennai,Tamil Nadu,Corporate,Inactive,2023-10-15 18:57:58,2026-11-05 23:10:01
+CUST02086,Aadhya Das,customer2086.aadhya.das@demo.net,+917574442397,Kolkata,West Bengal,Retail,Active,2023-08-17 03:36:03,2026-11-29 07:36:10
+CUST02087,Aadhya Das,customer2087.aadhya.das@example.com,+917991053802,Mumbai,Maharashtra,Enterprise,Inactive,2025-06-05 16:21:33,2026-11-10 01:02:01
+CUST02088,Vihaan Kapoor,customer2088.vihaan.kapoor@sample.org,+917732423152,Chennai,Tamil Nadu,Corporate,Active,2026-07-10 06:44:14,2026-11-10 18:47:30
+CUST02089,Aditya Dutta,customer2089.aditya.dutta@demo.net,+916587737587,Kolkata,West Bengal,Small Business,Inactive,2026-03-05 07:40:27,2026-11-17 11:34:04
+CUST02090,Reyansh Das,customer2090.reyansh.das@example.com,+918258477340,Ahmedabad,Gujarat,Retail,Active,2026-10-26 05:47:07,2026-11-06 08:45:57
+CUST02091,Ananya Kapoor,customer2091.ananya.kapoor@sample.org,+919599734822,Bengaluru,Karnataka,Retail,Prospect,2025-11-26 13:23:12,2026-11-08 11:55:29
+CUST02092,Aadhya Banerjee,customer2092.aadhya.banerjee@demo.net,+918644417918,Delhi,Delhi,Enterprise,Active,2024-04-03 23:26:56,2026-12-01 04:07:01
+CUST02093,Arjun Sharma,customer2093.arjun.sharma@example.com,+919478459449,Hyderabad,Telangana,Enterprise,Prospect,2026-04-16 16:27:41,2026-11-27 14:08:57
+CUST02094,Riya Banerjee,customer2094.riya.banerjee@sample.org,+916634051961,Kochi,Kerala,Enterprise,Active,2025-02-22 15:28:10,2026-12-02 19:13:35
+CUST02095,Ayaan Rao,customer2095.ayaan.rao@demo.net,+916631769213,Lucknow,Uttar Pradesh,Small Business,Active,2023-05-29 08:44:02,2026-11-28 11:12:05
+CUST02096,Ishaan Rao,customer2096.ishaan.rao@example.com,+917403856867,Kochi,Kerala,Small Business,Prospect,2024-07-27 01:05:19,2026-11-07 04:39:47
+CUST02097,Kavya Reddy,customer2097.kavya.reddy@sample.org,+917931807038,Kolkata,West Bengal,Enterprise,Active,2026-09-17 19:14:38,2026-11-30 13:48:43
+CUST02098,Ananya Singh,customer2098.ananya.singh@demo.net,+918647891920,Delhi,Delhi,Small Business,Active,2023-04-13 16:43:41,2026-11-23 16:30:24
+CUST02099,Riya Chatterjee,customer2099.riya.chatterjee@example.com,+918321372587,Kochi,Kerala,Small Business,Active,2026-05-30 00:52:18,2026-11-16 22:14:37
+CUST02100,Ananya Verma,customer2100.ananya.verma@sample.org,+918711057998,Kolkata,West Bengal,Enterprise,Active,2024-06-01 19:04:38,2026-12-02 13:55:46
+CUST02101,Aarav Rao,customer2101.aarav.rao@demo.net,+916672328468,Hyderabad,Telangana,Enterprise,Inactive,2026-01-28 20:23:29,2026-11-21 02:27:00
+CUST02102,Sai Banerjee,customer2102.sai.banerjee@example.com,+916439223180,Chennai,Tamil Nadu,Small Business,Active,2025-06-02 10:24:11,2026-12-03 03:05:19
+CUST02103,Vivaan Gupta,customer2103.vivaan.gupta@sample.org,+917961970546,Delhi,Delhi,Retail,Active,2025-03-21 22:14:38,2026-11-13 19:11:09
+CUST02104,Diya Gupta,customer2104.diya.gupta@demo.net,+918400353612,Lucknow,Uttar Pradesh,Retail,Active,2025-10-26 08:25:01,2026-12-03 19:43:22
+CUST02105,Ayaan Sharma,customer2105.ayaan.sharma@example.com,+917864895308,Jaipur,Rajasthan,Corporate,Active,2026-11-27 16:06:26,2026-11-17 07:39:14
+CUST02106,Saanvi Dutta,customer2106.saanvi.dutta@sample.org,+919383562324,Kolkata,West Bengal,Small Business,Inactive,2025-10-01 01:23:32,2026-11-02 18:05:23
+CUST02107,Vivaan Mukherjee,customer2107.vivaan.mukherjee@demo.net,+917054981661,Hyderabad,Telangana,Small Business,Inactive,2023-09-15 07:48:43,2026-11-02 03:40:55
+CUST02108,Vihaan Mehta,customer2108.vihaan.mehta@example.com,+919148024017,Kochi,Kerala,Enterprise,Active,2023-02-21 21:58:11,2026-11-24 21:42:52
+CUST02109,Ira Chatterjee,customer2109.ira.chatterjee@sample.org,+917919008262,Bhubaneswar,Odisha,Enterprise,Active,2026-04-25 14:58:04,2026-11-12 12:17:48
+CUST02110,Aadhya Rao,customer2110.aadhya.rao@demo.net,+919888851347,Mumbai,Maharashtra,Small Business,Active,2023-07-12 12:18:46,2026-12-01 13:03:44
+CUST02111,Sai Banerjee,customer2111.sai.banerjee@example.com,+918750631584,Mumbai,Maharashtra,Small Business,Active,2023-02-15 16:50:54,2026-12-05 09:20:30
+CUST02112,Reyansh Banerjee,customer2112.reyansh.banerjee@sample.org,+919816380743,Hyderabad,Telangana,Enterprise,Inactive,2026-04-26 06:40:19,2026-11-29 20:17:13
+CUST02113,Sai Dutta,customer2113.sai.dutta@demo.net,+917120076498,Lucknow,Uttar Pradesh,Small Business,Active,2023-03-17 06:09:02,2026-11-13 18:07:01
+CUST02114,Aarohi Rao,customer2114.aarohi.rao@example.com,+917414817637,Kochi,Kerala,Retail,Inactive,2025-03-03 10:17:38,2026-11-15 12:31:21
+CUST02115,Aditya Rao,customer2115.aditya.rao@sample.org,+917081972869,Delhi,Delhi,Small Business,Inactive,2023-05-14 13:45:44,2026-11-19 02:24:18
+CUST02116,Ishaan Jain,customer2116.ishaan.jain@demo.net,+919651911126,Bengaluru,Karnataka,Retail,Inactive,2023-06-17 19:55:48,2026-11-20 01:01:00
+CUST02117,Ishaan Kapoor,customer2117.ishaan.kapoor@example.com,+919327949020,Chennai,Tamil Nadu,Small Business,Active,2025-10-07 22:40:11,2026-11-05 12:09:52
+CUST02118,Arjun Banerjee,customer2118.arjun.banerjee@sample.org,+916890144124,Kolkata,West Bengal,Corporate,Active,2024-09-27 16:32:56,2026-11-19 02:37:04
+CUST02119,Arjun Kapoor,customer2119.arjun.kapoor@demo.net,+917359976945,Pune,Maharashtra,Retail,Active,2026-02-11 12:52:19,2026-11-26 22:54:59
+CUST02120,Ayaan Nair,customer2120.ayaan.nair@example.com,+919594460008,Bengaluru,Karnataka,Enterprise,Prospect,2025-03-05 01:57:37,2026-11-04 03:00:45
+CUST02121,Arjun Mehta,customer2121.arjun.mehta@sample.org,+919819328039,Bengaluru,Karnataka,Small Business,Inactive,2024-04-26 16:44:10,2026-11-03 20:09:39
+CUST02122,Vihaan Nair,customer2122.vihaan.nair@demo.net,+918558806142,Hyderabad,Telangana,Enterprise,Active,2025-03-19 19:13:36,2026-11-21 08:08:09
+CUST02123,Arjun Singh,customer2123.arjun.singh@example.com,+917438242166,Jaipur,Rajasthan,Enterprise,Active,2026-07-08 04:06:34,2026-11-25 14:04:13
+CUST02124,Ishaan Mehta,customer2124.ishaan.mehta@sample.org,+916876678585,Jaipur,Rajasthan,Corporate,Active,2024-11-20 00:57:07,2026-11-14 21:02:10
+CUST02125,Priya Chatterjee,customer2125.priya.chatterjee@demo.net,+919069258641,Kochi,Kerala,Enterprise,Inactive,2026-05-15 13:45:21,2026-12-05 14:16:59
+CUST02126,Aadhya Banerjee,customer2126.aadhya.banerjee@example.com,+919918566581,Delhi,Delhi,Enterprise,Active,2026-11-19 17:45:30,2026-11-06 02:58:46
+CUST02127,Ayaan Nair,customer2127.ayaan.nair@sample.org,+917398682817,Kochi,Kerala,Small Business,Active,2024-08-16 04:39:59,2026-12-01 23:49:02
+CUST02128,Ira Sharma,customer2128.ira.sharma@demo.net,+919117341743,Ahmedabad,Gujarat,Corporate,Active,2025-01-06 12:31:55,2026-11-03 20:48:08
+CUST02129,Vihaan Reddy,customer2129.vihaan.reddy@example.com,+917901358956,Mumbai,Maharashtra,Corporate,Active,2025-10-10 16:26:13,2026-11-02 08:42:00
+CUST02130,Priya Dutta,customer2130.priya.dutta@sample.org,+918033845435,Chennai,Tamil Nadu,Small Business,Active,2024-01-29 09:10:34,2026-11-09 09:33:27
+CUST02131,Ishaan Patel,customer2131.ishaan.patel@demo.net,+919679137660,Delhi,Delhi,Corporate,Inactive,2024-10-31 05:53:16,2026-12-04 23:12:55
+CUST02132,Myra Iyer,customer2132.myra.iyer@example.com,+919744020911,Pune,Maharashtra,Small Business,Prospect,2026-07-21 23:02:10,2026-12-04 01:33:24
+CUST02133,Kavya Jain,customer2133.kavya.jain@sample.org,+917494045184,Pune,Maharashtra,Enterprise,Active,2026-05-07 11:06:47,2026-11-03 00:38:13
+CUST02134,Ishaan Sen,customer2134.ishaan.sen@demo.net,+916094310530,Kochi,Kerala,Retail,Inactive,2026-03-13 02:28:03,2026-11-08 19:36:35
+CUST02135,Aarav Gupta,customer2135.aarav.gupta@example.com,+916726275602,Mumbai,Maharashtra,Enterprise,Inactive,2023-04-09 10:19:26,2026-11-17 12:28:38
+CUST02136,Reyansh Iyer,customer2136.reyansh.iyer@sample.org,+918322240431,Mumbai,Maharashtra,Corporate,Active,2024-09-28 22:31:37,2026-11-06 18:07:36
+CUST02137,Saanvi Mukherjee,customer2137.saanvi.mukherjee@demo.net,+918090273630,Jaipur,Rajasthan,Retail,Inactive,2026-08-21 13:09:57,2026-11-28 23:08:22
+CUST02138,Aditya Gupta,customer2138.aditya.gupta@example.com,+917245753640,Kochi,Kerala,Small Business,Prospect,2026-10-06 14:19:15,2026-12-04 11:28:25
+CUST02139,Aadhya Jain,customer2139.aadhya.jain@sample.org,+917681806589,Chennai,Tamil Nadu,Small Business,Inactive,2026-01-21 00:38:18,2026-11-05 12:46:34
+CUST02140,Ishaan Iyer,customer2140.ishaan.iyer@demo.net,+919713257301,Ahmedabad,Gujarat,Corporate,Active,2024-06-29 18:07:45,2026-11-08 05:38:33
+CUST02141,Aditya Banerjee,customer2141.aditya.banerjee@example.com,+916365320184,Bengaluru,Karnataka,Corporate,Active,2024-06-06 06:59:42,2026-11-05 07:43:13
+CUST02142,Ananya Kapoor,customer2142.ananya.kapoor@sample.org,+919172823828,Mumbai,Maharashtra,Small Business,Inactive,2026-01-31 08:36:50,2026-11-01 05:49:46
+CUST02143,Aarav Kapoor,customer2143.aarav.kapoor@demo.net,+918892485766,Bhubaneswar,Odisha,Small Business,Active,2025-04-29 03:21:05,2026-11-11 09:23:22
+CUST02144,Sai Sen,customer2144.sai.sen@example.com,+917890828911,Lucknow,Uttar Pradesh,Enterprise,Active,2025-07-26 06:43:41,2026-11-24 01:29:19
+CUST02145,Ira Khan,customer2145.ira.khan@sample.org,+916736254577,Bhubaneswar,Odisha,Retail,Active,2024-09-03 19:17:06,2026-11-06 10:23:46
+CUST02146,Myra Rao,customer2146.myra.rao@demo.net,+917809303376,Mumbai,Maharashtra,Retail,Active,2023-12-18 15:16:42,2026-11-05 03:10:34
+CUST02147,Aarav Khan,customer2147.aarav.khan@example.com,+916156727333,Delhi,Delhi,Small Business,Active,2025-11-22 16:50:08,2026-11-17 05:29:35
+CUST02148,Ananya Roy,customer2148.ananya.roy@sample.org,+917444021267,Bhubaneswar,Odisha,Retail,Inactive,2026-04-02 00:17:00,2026-11-20 18:09:12
+CUST02149,Diya Nair,customer2149.diya.nair@demo.net,+919822975621,Ahmedabad,Gujarat,Corporate,Inactive,2026-06-15 00:14:33,2026-11-16 14:41:20
+CUST02150,Sai Nair,customer2150.sai.nair@example.com,+917931134875,Delhi,Delhi,Enterprise,Active,2025-03-09 13:18:15,2026-12-02 09:21:28
+CUST02151,Diya Dutta,customer2151.diya.dutta@sample.org,+918259941690,Ahmedabad,Gujarat,Corporate,Active,2026-01-06 19:36:37,2026-11-21 13:03:28
+CUST02152,Aarohi Verma,customer2152.aarohi.verma@demo.net,+916079419112,Kolkata,West Bengal,Small Business,Prospect,2026-01-29 23:37:23,2026-11-28 10:28:25
+CUST02153,Priya Reddy,customer2153.priya.reddy@example.com,+918948091484,Lucknow,Uttar Pradesh,Enterprise,Active,2025-11-05 19:53:05,2026-11-06 10:31:47
+CUST02154,Arjun Dutta,customer2154.arjun.dutta@sample.org,+919312872906,Chennai,Tamil Nadu,Retail,Active,2024-08-05 03:19:34,2026-11-05 22:35:12
+CUST02155,Ayaan Roy,customer2155.ayaan.roy@demo.net,+919638700232,Delhi,Delhi,Retail,Inactive,2026-08-10 09:35:55,2026-11-28 14:30:28
+CUST02156,Aditya Reddy,customer2156.aditya.reddy@example.com,+917179532992,Kolkata,West Bengal,Corporate,Prospect,2025-08-10 11:12:30,2026-11-03 17:57:28
+CUST02157,Saanvi Das,customer2157.saanvi.das@sample.org,+917797952863,Hyderabad,Telangana,Small Business,Active,2026-11-02 17:44:01,2026-11-16 20:58:54
+CUST02158,Aditya Sharma,customer2158.aditya.sharma@demo.net,+916487898936,Mumbai,Maharashtra,Corporate,Inactive,2026-09-20 18:44:12,2026-11-15 19:45:21
+CUST02159,Vivaan Sen,customer2159.vivaan.sen@example.com,+916603118437,Bengaluru,Karnataka,Small Business,Inactive,2025-06-02 16:37:49,2026-12-01 09:07:30
+CUST02160,Ira Gupta,customer2160.ira.gupta@sample.org,+916935095240,Lucknow,Uttar Pradesh,Corporate,Inactive,2024-11-12 23:09:31,2026-11-03 14:05:16
+CUST02161,Aarohi Singh,customer2161.aarohi.singh@demo.net,+919490735438,Pune,Maharashtra,Enterprise,Active,2023-06-25 23:21:19,2026-12-05 05:46:32
+CUST02162,Sai Verma,customer2162.sai.verma@example.com,+916223079940,Pune,Maharashtra,Corporate,Active,2023-11-03 15:12:19,2026-11-16 18:45:01
+CUST02163,Arjun Mehta,customer2163.arjun.mehta@sample.org,+919041711066,Bengaluru,Karnataka,Small Business,Active,2026-09-02 10:43:58,2026-11-15 20:38:44
+CUST02164,Ananya Mukherjee,customer2164.ananya.mukherjee@demo.net,+917430826843,Kochi,Kerala,Corporate,Inactive,2026-02-24 12:43:38,2026-11-05 04:24:11
+CUST02165,Vivaan Rao,customer2165.vivaan.rao@example.com,+918680492859,Pune,Maharashtra,Small Business,Active,2023-10-05 22:17:15,2026-11-23 17:28:00
+CUST02166,Vihaan Chatterjee,customer2166.vihaan.chatterjee@sample.org,+918594822614,Mumbai,Maharashtra,Retail,Active,2023-11-03 12:58:32,2026-11-21 05:52:30
+CUST02167,Krishna Mehta,customer2167.krishna.mehta@demo.net,+917154948081,Kochi,Kerala,Enterprise,Inactive,2023-01-25 00:11:58,2026-11-25 19:47:28
+CUST02168,Sai Das,customer2168.sai.das@example.com,+917117569715,Bhubaneswar,Odisha,Retail,Active,2023-07-13 04:46:08,2026-11-05 10:05:50
+CUST02169,Saanvi Verma,customer2169.saanvi.verma@sample.org,+916320943727,Chennai,Tamil Nadu,Corporate,Inactive,2024-11-06 01:02:38,2026-11-08 00:20:38
+CUST02170,Arjun Singh,customer2170.arjun.singh@demo.net,+918676035049,Bhubaneswar,Odisha,Corporate,Inactive,2026-10-15 22:12:49,2026-11-04 06:16:53
+CUST02171,Sai Banerjee,customer2171.sai.banerjee@example.com,+917438012412,Ahmedabad,Gujarat,Small Business,Active,2023-12-28 21:45:17,2026-11-28 20:41:13
+CUST02172,Priya Iyer,customer2172.priya.iyer@sample.org,+918860001697,Bhubaneswar,Odisha,Small Business,Active,2023-07-31 06:38:57,2026-11-15 01:38:03
+CUST02173,Saanvi Nair,customer2173.saanvi.nair@demo.net,+919480742571,Kolkata,West Bengal,Retail,Prospect,2024-01-21 07:30:01,2026-11-02 17:50:44
+CUST02174,Riya Mehta,customer2174.riya.mehta@example.com,+919734576757,Ahmedabad,Gujarat,Corporate,Inactive,2024-08-19 01:40:14,2026-11-06 18:16:54
+CUST02175,Aditya Rao,customer2175.aditya.rao@sample.org,+918862497794,Mumbai,Maharashtra,Small Business,Active,2024-10-17 13:12:40,2026-11-06 09:37:52
+CUST02176,Saanvi Banerjee,customer2176.saanvi.banerjee@demo.net,+919782755950,Ahmedabad,Gujarat,Small Business,Prospect,2024-02-13 14:52:32,2026-11-16 04:13:52
+CUST02177,Reyansh Patel,customer2177.reyansh.patel@example.com,+919121346713,Bhubaneswar,Odisha,Small Business,Active,2024-02-04 17:18:50,2026-11-19 17:19:59
+CUST02178,Diya Rao,customer2178.diya.rao@sample.org,+919283790956,Kochi,Kerala,Enterprise,Inactive,2026-09-09 08:44:43,2026-11-14 09:22:29
+CUST02179,Ira Das,customer2179.ira.das@demo.net,+919396578048,Ahmedabad,Gujarat,Small Business,Inactive,2024-01-12 12:38:34,2026-11-01 22:50:42
+CUST02180,Reyansh Singh,customer2180.reyansh.singh@example.com,+918081123637,Delhi,Delhi,Enterprise,Active,2025-03-03 14:21:01,2026-11-08 04:21:00
+CUST02181,Aditya Nair,customer2181.aditya.nair@sample.org,+918302012687,Hyderabad,Telangana,Corporate,Active,2025-04-21 10:20:54,2026-11-14 00:25:11
+CUST02182,Ayaan Khan,customer2182.ayaan.khan@demo.net,+919786079159,Mumbai,Maharashtra,Small Business,Active,2023-09-24 11:56:43,2026-11-29 15:29:32
+CUST02183,Aarohi Singh,customer2183.aarohi.singh@example.com,+919840024166,Mumbai,Maharashtra,Corporate,Active,2023-03-27 08:01:31,2026-11-29 22:07:48
+CUST02184,Vivaan Jain,customer2184.vivaan.jain@sample.org,+919651637435,Pune,Maharashtra,Retail,Inactive,2026-08-24 01:44:23,2026-12-02 19:05:56
+CUST02185,Aarohi Khan,customer2185.aarohi.khan@demo.net,+916686217033,Delhi,Delhi,Small Business,Active,2024-08-03 18:59:33,2026-11-16 19:35:06
+CUST02186,Saanvi Singh,customer2186.saanvi.singh@example.com,+918720085725,Hyderabad,Telangana,Small Business,Inactive,2023-12-03 15:05:39,2026-11-14 02:12:17
+CUST02187,Aadhya Rao,customer2187.aadhya.rao@sample.org,+916624206497,Chennai,Tamil Nadu,Corporate,Inactive,2026-09-11 19:22:27,2026-11-22 19:08:24
+CUST02188,Reyansh Mehta,customer2188.reyansh.mehta@demo.net,+917835809649,Delhi,Delhi,Enterprise,Prospect,2025-06-14 05:30:51,2026-11-29 08:00:59
+CUST02189,Reyansh Sharma,customer2189.reyansh.sharma@example.com,+916307451624,Mumbai,Maharashtra,Corporate,Active,2023-11-27 15:21:42,2026-12-01 19:49:46
+CUST02190,Arjun Patel,customer2190.arjun.patel@sample.org,+919496378721,Chennai,Tamil Nadu,Enterprise,Inactive,2023-06-05 22:31:59,2026-11-25 04:37:46
+CUST02191,Sai Iyer,customer2191.sai.iyer@demo.net,+918399598910,Chennai,Tamil Nadu,Retail,Active,2024-10-02 19:09:16,2026-11-15 21:04:22
+CUST02192,Aarav Gupta,customer2192.aarav.gupta@example.com,+916926570984,Pune,Maharashtra,Retail,Prospect,2024-02-11 06:39:58,2026-11-30 20:39:30
+CUST02193,Vivaan Rao,customer2193.vivaan.rao@sample.org,+916027736164,Bengaluru,Karnataka,Small Business,Active,2024-08-06 00:49:41,2026-11-09 07:16:36
+CUST02194,Myra Das,customer2194.myra.das@demo.net,+918108571425,Mumbai,Maharashtra,Enterprise,Active,2026-01-10 03:59:48,2026-11-03 16:31:15
+CUST02195,Diya Khan,customer2195.diya.khan@example.com,+918501908704,Kolkata,West Bengal,Small Business,Active,2023-06-02 02:32:18,2026-11-25 01:18:07
+CUST02196,Ishaan Khan,customer2196.ishaan.khan@sample.org,+916463948961,Lucknow,Uttar Pradesh,Enterprise,Inactive,2023-01-30 03:17:26,2026-12-01 02:36:08
+CUST02197,Arjun Rao,customer2197.arjun.rao@demo.net,+919344799481,Chennai,Tamil Nadu,Enterprise,Active,2023-04-07 13:33:03,2026-11-15 03:43:04
+CUST02198,Riya Verma,customer2198.riya.verma@example.com,+919724077622,Kochi,Kerala,Enterprise,Prospect,2024-08-21 18:04:19,2026-11-05 13:14:37
+CUST02199,Sai Jain,customer2199.sai.jain@sample.org,+916197862859,Kolkata,West Bengal,Corporate,Prospect,2023-04-27 21:24:14,2026-11-12 19:21:35
+CUST02200,Ayaan Roy,customer2200.ayaan.roy@demo.net,+919978558257,Pune,Maharashtra,Small Business,Active,2025-07-29 16:38:08,2026-11-13 10:42:45
